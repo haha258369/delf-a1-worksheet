@@ -1,103 +1,207 @@
 1
-00:00:00,000 --> 00:00:14,333
-Chào mừng bạn đến với hướng dẫn chi tiết toàn bộ đề DELF A1!
+00:00:00,000 --> 00:00:06,652
+Chào mừng bạn! Hôm nay chúng ta sẽ đi từng bước qua toàn bộ đề thi DELF A1 Tout Public.
 
 2
-00:00:13,983 --> 00:00:21,843
-Phần 1, Bài 1: Nghe lời nhắn của Solange.
+00:00:06,652 --> 00:00:13,983
+Kể cả bạn là người mới bắt đầu, bạn sẽ hiểu rõ từng từ, từng thì và từng bẫy trong đề thi.
 
 3
-00:00:21,493 --> 00:00:42,693
-[Audio gốc FEI] Solange xác nhận bữa tối thứ Bảy lúc 20h, mang theo 2 bánh mì baguette.
+00:00:13,983 --> 00:00:19,155
+Phần 1, Bài 1: Bạn của bạn, Solange, để lại lời nhắn trên điện thoại.
 
 4
-00:00:42,343 --> 00:00:47,343
-Tạm dừng nếu cần — chọn 4 đáp án!
+00:00:19,155 --> 00:00:21,493
+Hãy lắng nghe đoạn băng ghi âm chính thức.
 
 5
-00:00:46,993 --> 00:00:59,593
-Câu 1: « confirmer le dîner » = xác nhận bữa tối → C. dîner.
+00:00:21,493 --> 00:00:28,365
+« Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »
 
 6
-00:00:59,243 --> 00:01:12,577
-Câu 2: samedi · Câu 3: C. 20:00 (khoảng 8 giờ tối).
+00:00:28,365 --> 00:00:34,691
+« Vous pouvez venir vers 20 h. Est-ce que vous pouvez apporter deux baguettes ? »
 
 7
-00:01:12,227 --> 00:01:25,893
-Câu 4: deux baguettes (bẫy: bánh táo là do Didier & Michelle mang).
+00:00:34,691 --> 00:00:42,343
+« Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »
 
 8
-00:01:25,543 --> 00:01:33,499
-Bài 2: Thông báo tại sân bay.
+00:00:42,343 --> 00:00:46,993
+Tạm dừng video nếu bạn cần thêm thời gian chọn 4 đáp án!
 
 9
-00:01:33,149 --> 00:02:04,483
-[Audio gốc FEI] Chuyến bay AF335 khởi hành từ Paris đi Nice lúc 15h40, cửa 28.
+00:00:46,993 --> 00:00:49,035
+Câu 1. Solange nói:
 
 10
-00:02:04,133 --> 00:02:09,133
-Chọn 4 đáp án của bạn!
+00:00:49,035 --> 00:00:53,363
+« Je t'appelle pour confirmer le dîner samedi soir. »
 
 11
-00:02:08,783 --> 00:02:29,183
-Câu 1: AF335 · Câu 2: C. Paris (Nice là điểm đến) · Câu 3: 15h40 · Câu 4: Porte 28.
+00:00:53,363 --> 00:00:59,243
+Nghĩa là: Mình gọi để xác nhận bữa tối. Vậy đáp án đúng là C, « dîner »!
 
 12
-00:02:28,833 --> 00:02:35,709
-Bài 3: Lịch làm việc ngày mai.
+00:00:59,243 --> 00:01:07,129
+Ở Câu 2, cô ấy nói « samedi soir » — tối thứ Bảy. Nhớ là thứ trong tuần tiếng Pháp viết thường.
 
 13
-00:02:35,359 --> 00:03:01,825
-[Audio gốc FEI] Thứ Ba: 11h nha sĩ, 12h30 ăn trưa tại Club des Arts, 16h họp Nysol.
+00:01:07,129 --> 00:01:12,227
+Ở Câu 3, « vers 20 heures » nghĩa là khoảng 20:00, tức 8 giờ tối.
 
 14
-00:03:01,475 --> 00:03:13,809
-Câu 1: mardi · Câu 2: chez le dentiste · Câu 3: au Club des Arts · Câu 4: 16 h.
+00:01:12,227 --> 00:01:14,732
+Câu 4 có một bẫy kinh điển. Hãy nghe:
 
 15
-00:03:13,459 --> 00:03:25,059
-Bài 4 (10đ): Nối 5 hội thoại với 6 bức tranh (1 tranh thừa).
+00:01:14,732 --> 00:01:20,533
+« Est-ce que vous pouvez apporter deux baguettes ? Ils apportent une tarte aux pommes. »
 
 16
-00:03:24,709 --> 00:05:41,775
-[Audio gốc FEI] 5 tình huống (Bài 4)
+00:01:20,533 --> 00:01:25,543
+BẠN phải mang « deux baguettes ». Didier và Michelle mới là người mang bánh táo!
 
 17
-00:05:41,425 --> 00:06:01,892
-Chuẩn bị Đọc Bài 1: garder, il faut, devoir, appelez-moi.
+00:01:25,543 --> 00:01:33,149
+Bài 2: Bạn đang ở sân bay Pháp. Hãy nghe kỹ số hiệu chuyến bay, nơi khởi hành, giờ bay và cửa ra.
 
 18
-00:06:01,542 --> 00:06:06,542
-Tạm dừng để làm Đọc hiểu Bài 1!
+00:01:33,149 --> 00:01:50,536
+« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. »
 
 19
-00:06:06,192 --> 00:06:19,525
-Đọc Bài 1: Câu 1 A · Câu 2 C · Câu 3 C · Câu 4 45 € · Câu 5 Gọi 06 45 08 52 49.
+00:01:50,536 --> 00:02:04,133
+« Nous invitons tous les passagers à se présenter porte 28. »
 
 20
-00:06:19,175 --> 00:06:36,709
-Chuẩn bị Đọc Bài 2: Chỉ đường & giờ mở cửa.
+00:02:04,133 --> 00:02:08,783
+Dành 5 giây để chọn 4 đáp án của bạn!
 
 21
-00:06:36,359 --> 00:06:48,827
-Đọc Bài 2: Câu 1 A · Câu 2 A · Câu 3 Vẽ đường + X · Câu 4 8h · Câu 5 le samedi.
+00:02:08,783 --> 00:02:11,216
+Chú ý cái bẫy ở Câu 2:
 
 22
-00:06:48,477 --> 00:06:58,377
-Đọc Bài 3: Câu 1 Bon appétit · Câu 2 3 tuần · Câu 3 30/5 · Câu 4 tháng 10 · Câu 5 B.
+00:02:11,216 --> 00:02:18,598
+« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. Porte 28. »
 
 23
-00:06:58,027 --> 00:07:07,807
-Chuẩn bị Đọc Bài 4: Thời tiết 'si', pouvoir và từ đồng nghĩa.
+00:02:18,598 --> 00:02:28,833
+« Au départ de Paris » nghĩa là khởi hành TỪ Paris, còn Nice là điểm đến. Giờ bay là 15h40, cửa ra là « Porte 28 ».
 
 24
-00:07:07,457 --> 00:07:24,057
-Đọc Bài 4: Câu 1 B · Câu 2 Carnavalet · Câu 3 A · Câu 4 B · Câu 5 phòng 127.
+00:02:28,833 --> 00:02:35,359
+Bài 3: Trợ lý của bạn để lại lời nhắn về lịch làm việc ngày mai. Hãy nghe kỹ.
 
 25
-00:07:23,707 --> 00:07:53,707
-Phần 3 Viết: Phiếu khách sạn (Ngày/Tháng/Năm) + Thư mời mẫu 58 từ.
+00:02:35,359 --> 00:02:48,548
+« Bonsoir. Je vous rappelle vos rendez-vous de demain, mardi. À 11 h, rendez-vous chez le dentiste. »
 
 26
-00:07:53,357 --> 00:08:08,757
-Chúc mừng bạn! Hãy ôn 2 bộ Quizlet và làm bài trên worksheet tương tác ở phần mô tả.
+00:02:48,548 --> 00:03:01,475
+« À 12 h 30, vous allez déjeuner au Club des Arts avec Madame Seguin. À 16 h, réunion avec Nysol. »
+
+27
+00:03:01,475 --> 00:03:09,051
+Thứ là « mardi », thứ Ba. Lúc 11h, « chez le dentiste » — « chez » + nghề nghiệp nghĩa là tại phòng khám.
+
+28
+00:03:09,051 --> 00:03:13,459
+Bữa trưa tại « au Club des Arts », và cuộc họp với Nysol lúc 16h.
+
+29
+00:03:13,459 --> 00:03:24,709
+Bài 4 chiếm 10 điểm! Nối 5 đoạn hội thoại ngắn với 5 trong 6 bức tranh. Có 1 bức tranh thừa.
+
+30
+00:03:24,709 --> 00:05:41,425
+« Exercice 4 : Cinq petits dialogues. » Hãy nghe từ khóa chỉ địa điểm và đồ vật!
+
+31
+00:05:41,425 --> 00:05:48,314
+Bây giờ sang Phần 2: Đọc hiểu! Trước Bài 1, hãy học ba cụm từ khóa quan trọng.
+
+32
+00:05:48,314 --> 00:05:54,028
+« Garder les enfants. Il faut être disponible. Vous devez. Appelez-moi. »
+
+33
+00:05:54,028 --> 00:06:01,542
+« Il faut » và « vous devez » đều nghĩa là bạn phải. « Appelez-moi » là dạng mệnh lệnh: Hãy gọi cho tôi!
+
+34
+00:06:01,542 --> 00:06:06,192
+Tạm dừng video và làm Đọc hiểu Bài 1 nhé!
+
+35
+00:06:06,192 --> 00:06:14,437
+Hình A là trông trẻ. Thứ Sáu, « vendredi », có trong danh sách. « Soir » nghĩa là buổi tối.
+
+36
+00:06:14,437 --> 00:06:19,175
+Thù lao là 45 euro, và bạn phải gọi số 06 45 08 52 49.
+
+37
+00:06:19,175 --> 00:06:24,243
+Ở Bài 2, bạn đang ở trong thư viện. Chú ý các động từ chỉ đường:
+
+38
+00:06:24,243 --> 00:06:28,440
+« Marchez jusqu'à l'accueil, puis tournez à gauche. »
+
+39
+00:06:28,440 --> 00:06:36,359
+Đi thẳng tới quầy lễ tân, rồi rẽ trái. Nhớ: ở Câu 3, bạn phải vẽ đủ đường đi VÀ đánh dấu X!
+
+40
+00:06:36,359 --> 00:06:44,000
+Trên sơ đồ, đi từ cầu thang tới « Accueil », rẽ trái qua nhà vệ sinh và đánh dấu X vào phòng thứ hai bên trái.
+
+41
+00:06:44,000 --> 00:06:48,477
+Còn ở Câu 5, chỉ có thứ Bảy (« le samedi ») là mở cửa vào buổi chiều!
+
+42
+00:06:48,477 --> 00:06:53,943
+Ở Bài 3, chú ý hai từ đồng nghĩa: « docteur » ở Câu 2 tương ứng với « médecin ».
+
+43
+00:06:53,943 --> 00:06:58,027
+Còn « club de sport » ở Câu 5 tương ứng với « club de football »!
+
+44
+00:06:58,027 --> 00:07:03,448
+Trước Bài 4, hãy nhớ ba cặp từ đồng nghĩa: « s'il y a du soleil » bằng « s'il fait beau »;
+
+45
+00:07:03,448 --> 00:07:07,457
+« un jardin » bằng « un parc », và « près de » bằng « à côté de ».
+
+46
+00:07:07,457 --> 00:07:16,707
+Ở Câu 1, đừng chọn đi thuyền — hoạt động đó vào buổi tối! Buổi chiều phải chọn B, đi công viên.
+
+47
+00:07:16,707 --> 00:07:23,707
+Câu 2 là bảo tàng Carnavalet, Câu 3 là Hình A nhà hát, Câu 4 là Champs-Élysées, Câu 5 là phòng 127.
+
+48
+00:07:23,707 --> 00:07:34,757
+Cuối cùng là Phần 3: Viết! Ở Bài 1, ngày kiểu Pháp viết Ngày-Tháng-Năm. Ở Bài 2, viết tối thiểu 40 từ mời bạn Pháp.
+
+49
+00:07:34,757 --> 00:07:42,073
+« Salut Paul, Comment ça va ? Cet été, je t'invite à venir au Vietnam pendant les vacances ! »
+
+50
+00:07:42,073 --> 00:07:53,357
+« Ensemble, nous pouvons visiter la vieille ville, manger des plats délicieux comme le phở et aller à la plage. Écris-moi vite ! Amitiés, Minh. »
+
+51
+00:07:53,357 --> 00:07:57,518
+Chúc mừng bạn đã hoàn thành toàn bộ đề thi DELF A1!
+
+52
+00:07:57,518 --> 00:08:08,407
+Hãy ôn kỹ hai bộ Quizlet Pháp-Anh và Pháp-Việt ở phần mô tả trước, rồi tự làm bài trên worksheet tương tác nhé. « À bientôt ! »

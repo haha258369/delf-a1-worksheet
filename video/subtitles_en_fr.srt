@@ -1,103 +1,207 @@
 1
-00:00:00,000 --> 00:00:14,333
-Welcome to our complete DELF A1 Tout Public walkthrough!
+00:00:00,000 --> 00:00:06,652
+Welcome! Today we are walking through the entire DELF A1 Tout Public exam, step by step.
 
 2
-00:00:13,983 --> 00:00:21,843
-Part 1, Ex 1: Listen to Solange's voicemail.
+00:00:06,652 --> 00:00:13,983
+Even if you are a complete beginner, you will understand every single word, tense, and exam trap.
 
 3
-00:00:21,493 --> 00:00:42,693
-[Official FEI Audio] Solange: « Je t'appelle pour confirmer le dîner samedi soir... »
+00:00:13,983 --> 00:00:19,155
+Part 1, Exercise 1: Your friend Solange leaves a voicemail on your phone.
 
 4
-00:00:42,343 --> 00:00:47,343
-Pause if needed — choose your 4 answers!
+00:00:19,155 --> 00:00:21,493
+Listen to the official recording.
 
 5
-00:00:46,993 --> 00:00:59,593
-Q1: « confirmer le dîner » = confirm dinner → C. dîner.
+00:00:21,493 --> 00:00:28,365
+« Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »
 
 6
-00:00:59,243 --> 00:01:12,577
-Q2: samedi · Q3: C. 20:00 (around 8 p.m.).
+00:00:28,365 --> 00:00:34,691
+« Vous pouvez venir vers 20 h. Est-ce que vous pouvez apporter deux baguettes ? »
 
 7
-00:01:12,227 --> 00:01:25,893
-Q4: deux baguettes (apple tart is brought by Didier & Michelle).
+00:00:34,691 --> 00:00:42,343
+« Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »
 
 8
-00:01:25,543 --> 00:01:33,499
-Ex 2: Airport announcement.
+00:00:42,343 --> 00:00:46,993
+Pause the video if you need time to choose your 4 answers!
 
 9
-00:01:33,149 --> 00:02:04,483
-[Official FEI Audio] « Vol AF335 au départ de Paris et à destination de Nice... »
+00:00:46,993 --> 00:00:49,035
+Question 1. Solange says:
 
 10
-00:02:04,133 --> 00:02:09,133
-Choose your 4 answers!
+00:00:49,035 --> 00:00:53,363
+« Je t'appelle pour confirmer le dîner samedi soir. »
 
 11
-00:02:08,783 --> 00:02:29,183
-Q1: AF335 · Q2: C. Paris · Q3: 15h40 · Q4: Porte 28.
+00:00:53,363 --> 00:00:59,243
+That means: I am calling to confirm dinner. So C, « dîner », is correct!
 
 12
-00:02:28,833 --> 00:02:35,709
-Ex 3: Work schedule voicemail.
+00:00:59,243 --> 00:01:07,129
+For Question 2, she says « samedi soir » — Saturday evening. Remember days are lowercase in French.
 
 13
-00:02:35,359 --> 00:03:01,825
-[Official FEI Audio] « Je vous rappelle vos rendez-vous de demain, mardi... »
+00:01:07,129 --> 00:01:12,227
+For Question 3, « vers 20 heures » means around 20:00, or 8 p.m.
 
 14
-00:03:01,475 --> 00:03:13,809
-Q1: mardi · Q2: chez le dentiste · Q3: au Club des Arts · Q4: 16 h.
+00:01:12,227 --> 00:01:14,732
+Question 4 has a classic trap. Listen:
 
 15
-00:03:13,459 --> 00:03:25,059
-Ex 4 (10 pts): Match 5 dialogues to 6 pictures.
+00:01:14,732 --> 00:01:20,533
+« Est-ce que vous pouvez apporter deux baguettes ? Ils apportent une tarte aux pommes. »
 
 16
-00:03:24,709 --> 00:05:41,775
-[Official FEI Audio] 5 Situations (Ex 4)
+00:01:20,533 --> 00:01:25,543
+YOU must bring « deux baguettes ». Didier and Michelle bring the apple tart!
 
 17
-00:05:41,425 --> 00:06:01,892
-Part 2 Reading Prep: garder, il faut, devoir, appelez-moi.
+00:01:25,543 --> 00:01:33,149
+Exercise 2: You are at a French airport. Listen for the flight number, departure city, time, and gate.
 
 18
-00:06:01,542 --> 00:06:06,542
-Pause & answer Reading Ex 1!
+00:01:33,149 --> 00:01:50,536
+« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. »
 
 19
-00:06:06,192 --> 00:06:19,525
-Reading Ex 1: Q1 A · Q2 C · Q3 C · Q4 45 € · Q5 Call 06 45 08 52 49.
+00:01:50,536 --> 00:02:04,133
+« Nous invitons tous les passagers à se présenter porte 28. »
 
 20
-00:06:19,175 --> 00:06:36,709
-Reading Ex 2 Prep: Directions & opening hours.
+00:02:04,133 --> 00:02:08,783
+Take 5 seconds to choose your 4 answers!
 
 21
-00:06:36,359 --> 00:06:48,827
-Reading Ex 2: Q1 A · Q2 A · Q3 Draw full path + X · Q4 8h · Q5 le samedi.
+00:02:08,783 --> 00:02:11,216
+Watch the trap in Question 2:
 
 22
-00:06:48,477 --> 00:06:58,377
-Reading Ex 3: Q1 Bon appétit · Q2 3 semaines · Q3 30 mai · Q4 octobre · Q5 B.
+00:02:11,216 --> 00:02:18,598
+« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. Porte 28. »
 
 23
-00:06:58,027 --> 00:07:07,807
-Reading Ex 4 Prep: Weather 'si', pouvoir, and synonyms.
+00:02:18,598 --> 00:02:28,833
+« Au départ de Paris » means departing FROM Paris, while Nice is the destination. Time is 15:40, and Gate is « Porte 28 ».
 
 24
-00:07:07,457 --> 00:07:24,057
-Reading Ex 4: Q1 B · Q2 Carnavalet · Q3 A · Q4 B · Q5 bureau 127.
+00:02:28,833 --> 00:02:35,359
+Exercise 3: Your assistant leaves a voicemail about tomorrow's schedule. Listen carefully.
 
 25
-00:07:23,707 --> 00:07:53,707
-Part 3 Writing: Hotel form (DD/MM/YYYY) + 58-word invitation letter model.
+00:02:35,359 --> 00:02:48,548
+« Bonsoir. Je vous rappelle vos rendez-vous de demain, mardi. À 11 h, rendez-vous chez le dentiste. »
 
 26
-00:07:53,357 --> 00:08:08,757
-Bravo! Study Quizlet & practice on the interactive worksheet below.
+00:02:48,548 --> 00:03:01,475
+« À 12 h 30, vous allez déjeuner au Club des Arts avec Madame Seguin. À 16 h, réunion avec Nysol. »
+
+27
+00:03:01,475 --> 00:03:09,051
+The day is « mardi », Tuesday. At 11, « chez le dentiste » — « chez » plus a profession means at their office.
+
+28
+00:03:09,051 --> 00:03:13,459
+Lunch is « au Club des Arts », and the Nysol meeting is at 16 h.
+
+29
+00:03:13,459 --> 00:03:24,709
+Exercise 4 is worth 10 points! Match the 5 short dialogues to 5 of the 6 pictures. One picture is unused.
+
+30
+00:03:24,709 --> 00:05:41,425
+« Exercice 4 : Cinq petits dialogues. » Listen for location and object keywords!
+
+31
+00:05:41,425 --> 00:05:48,314
+Now Part 2: Reading Comprehension! Before Exercise 1, let's learn three key expressions.
+
+32
+00:05:48,314 --> 00:05:54,028
+« Garder les enfants. Il faut être disponible. Vous devez. Appelez-moi. »
+
+33
+00:05:54,028 --> 00:06:01,542
+« Il faut » and « vous devez » both mean you must. « Appelez-moi » is the command form: Call me!
+
+34
+00:06:01,542 --> 00:06:06,192
+Pause the video and answer Reading Exercise 1!
+
+35
+00:06:06,192 --> 00:06:14,437
+Picture A is babysitting. Friday, « vendredi », is in the list. « Soir » means evening.
+
+36
+00:06:14,437 --> 00:06:19,175
+Pay is 45 euros, and you must call 06 45 08 52 49.
+
+37
+00:06:19,175 --> 00:06:24,243
+In Exercise 2, you are in a library. Notice the direction verbs:
+
+38
+00:06:24,243 --> 00:06:28,440
+« Marchez jusqu'à l'accueil, puis tournez à gauche. »
+
+39
+00:06:28,440 --> 00:06:36,359
+Walk to the reception desk, then turn left. Remember: in Q3, you must draw the full path AND mark X!
+
+40
+00:06:36,359 --> 00:06:44,000
+On the floor plan, walk from the stairs to « Accueil », turn left past the restrooms, and mark X in the second room on the left.
+
+41
+00:06:44,000 --> 00:06:48,477
+And for Question 5, only Saturday (« le samedi ») is open in the afternoon!
+
+42
+00:06:48,477 --> 00:06:53,943
+In Exercise 3, watch two smart synonyms: « docteur » in Question 2 matches « médecin ».
+
+43
+00:06:53,943 --> 00:06:58,027
+And « club de sport » in Question 5 matches « club de football »!
+
+44
+00:06:58,027 --> 00:07:03,448
+Before Exercise 4, remember these three pairs: « s'il y a du soleil » equals « s'il fait beau »;
+
+45
+00:07:03,448 --> 00:07:07,457
+« un jardin » equals « un parc », and « près de » equals « à côté de ».
+
+46
+00:07:07,457 --> 00:07:16,707
+In Question 1, don't pick the boat tour — that is in the evening! For the afternoon, choose B, going to a park.
+
+47
+00:07:16,707 --> 00:07:23,707
+Q2 is Carnavalet, Q3 is Image A theater, Q4 is Champs-Élysées, and Q5 is office 127.
+
+48
+00:07:23,707 --> 00:07:34,757
+Finally, Part 3: Writing! In Exercise 1, use Day-Month-Year for French dates. In Exercise 2, write at least 40 words inviting a French friend.
+
+49
+00:07:34,757 --> 00:07:42,073
+« Salut Paul, Comment ça va ? Cet été, je t'invite à venir au Vietnam pendant les vacances ! »
+
+50
+00:07:42,073 --> 00:07:53,357
+« Ensemble, nous pouvons visiter la vieille ville, manger des plats délicieux comme le phở et aller à la plage. Écris-moi vite ! Amitiés, Minh. »
+
+51
+00:07:53,357 --> 00:07:57,518
+Congratulations! You have completed the entire DELF A1 exam.
+
+52
+00:07:57,518 --> 00:08:08,407
+Study the French-English and French-Vietnamese Quizlet sets linked in the description first, then test yourself on the interactive worksheet. « À bientôt ! »
