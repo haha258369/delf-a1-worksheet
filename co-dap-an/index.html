@@ -49,9 +49,10 @@ body.gvpage .hero .kick{background:#E3A740;color:#1B3346}
 .mode b{letter-spacing:1px}
 body.gv .mode,body.res .mode,body.open .mode,body.gvpage .mode{display:block}
 body.open:not(.gv):not(.gvpage) .mode, body.res:not(.gv):not(.gvpage) .mode{background:var(--g)}
-.mode .sp{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
-.mode .sm{border:0;border-radius:8px;padding:6px 12px;font:700 12.5px/1 var(--f-body);cursor:pointer;background:rgba(255,255,255,.92);color:var(--ink)}
+.mode .sp{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.mode .sm{border:0;border-radius:8px;padding:6px 11px;font:700 12.5px/1 var(--f-body);cursor:pointer;background:rgba(255,255,255,.92);color:var(--ink)}
 .mode .sm:hover{background:#fff}
+.mode .sm.lang-on{background:var(--y);color:var(--ink)}
 
 /* ---------- INFO CARD ---------- */
 .info{margin:-22px auto 0;position:relative;z-index:3}
@@ -97,12 +98,15 @@ textarea.inp:focus{border-color:var(--y);background:#fff}
 body.gv.res .pscore,body.open.res .pscore{display:block}
 .pbody{background:var(--card);border-radius:0 0 20px 20px;padding:12px 24px 24px;box-shadow:0 10px 30px rgba(var(--sh),.08)}
 
-/* ---------- TEACHER GUIDE ---------- */
+/* ---------- TEACHER GUIDE (EN / VI) ---------- */
 .gvnote{display:none;margin:10px 0 14px;padding:12px 16px;border-radius:12px;background:#fff6e0;border-left:5px solid #d99b26;font-size:14px}
 body.gv .gvnote:not(:empty){display:block}
 .gvnote>b:first-child{display:block;font:800 11px var(--f-body);letter-spacing:1.4px;text-transform:uppercase;color:#8a5a00;margin-bottom:4px}
 .tnote{margin-top:8px;padding-top:6px;border-top:1px dashed #b9cfb2;font-size:13.5px;color:#5a4a1a}
 .tnote b{font:800 10.5px var(--f-body);letter-spacing:1.3px;text-transform:uppercase;color:#8a5a00;margin-right:6px}
+.t-en, .t-vi{display:block;margin-top:3px}
+body.gv-en .t-vi{display:none}
+body.gv-vi .t-en{display:none}
 
 /* ---------- EXERCISE BLOCK ---------- */
 .ex-head{margin:24px 0 12px;padding-top:18px;border-top:2px solid var(--gb)}
@@ -118,12 +122,12 @@ body.gv .gvnote:not(:empty){display:block}
 body.hide-en .en-help, body.hide-en .q-en{display:none}
 .q-en{display:block;font:500 13.5px/1.45 var(--f-body);color:var(--g);margin-top:3px}
 
-/* ---------- OFFICIAL AUDIO BOX ---------- */
+/* ---------- EMBEDDED AUDIO BOX ---------- */
 .aud-box{margin:10px 0 14px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#f6f8fa,#eef3f6);border:1.5px solid var(--gb)}
 .aud-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.aud-link{display:inline-flex;align-items:center;gap:6px;background:var(--g);color:#fff;text-decoration:none;border-radius:999px;padding:8px 15px;font:700 13px/1 var(--f-body);transition:background .15s}
-.aud-link:hover{background:#2d5570}
-.aud-file{height:36px;max-width:300px}
+.aud-file{flex:1;min-width:240px;max-width:460px;height:40px}
+.aud-fb{display:none;font-size:13px;color:var(--ink2)}
+.aud-fb a{color:var(--g);font-weight:700}
 .aud-btn{border:1.5px solid var(--gb);border-radius:999px;padding:7px 13px;font:700 12.5px/1 var(--f-body);cursor:pointer;background:#fff;color:var(--g)}
 .aud-btn.active{background:var(--y);color:#fff;border-color:var(--y)}
 .transcript{display:none;margin-top:10px;padding:10px 12px;background:#fff;border-radius:10px;border:1px dashed var(--gb);font-size:14px;line-height:1.6}
@@ -261,7 +265,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div><label for="fG">Team / Note</label><input class="inp" id="fG" placeholder="e.g. Group A"></div>
   </div>
   <div class="intro-strip">
-    <strong>Official Audio:</strong> Use the official France Éducation International audio tracks from <a href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">exemples-sujets (Niveau A1)</a> (or play local MP3s placed in <code>audio/</code>). Toggle <em>EN Helpers</em> anytime for English support.
+    <strong>Audio &amp; Helpers:</strong> Play the embedded MP3 tracks directly in Part 1. Toggle <em>EN Helpers</em> anytime for English translations and vocabulary clues.
   </div>
 </section>
 
@@ -296,7 +300,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
   </div>
   <div class="pbody">
     <div class="gvnote" data-gn="p1"></div>
-    <div class="en-help"><b>🇬🇧 Exam Tip:</b> In the real DELF A1 exam, you hear each official recording <strong>twice</strong> with 30 seconds to read and 30 seconds to answer.</div>
+    <div class="en-help"><b>🇬🇧 Exam Tip:</b> In the real DELF A1 exam, you hear each recording <strong>twice</strong> with 30 seconds to read and 30 seconds to answer.</div>
 
     <!-- EX 1 -->
     <div class="ex-head">
@@ -305,8 +309,8 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
       <div class="en-help"><b>🇬🇧 Context:</b> Your friend Solange leaves a voicemail message on your phone.</div>
       <div class="aud-box">
         <div class="aud-controls">
-          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 1)</a>
-          <audio class="aud-file" controls preload="none" src="../audio/ex1.mp3"></audio>
+          <audio class="aud-file" controls preload="metadata" src="../audio/ex1.mp3"></audio>
+          <span class="aud-fb">MP3 not in <code>audio/ex1.mp3</code> — <a href="https://www.france-education-international.fr/audio/917" target="_blank" rel="noopener">Direct FEI Track 1</a></span>
           <span class="tr-wrap"><button type="button" class="aud-btn" onclick="toggleTr(this)">📄 Transcript (Key)</button></span>
         </div>
         <div class="transcript">
@@ -355,8 +359,8 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
       <div class="en-help"><b>🇬🇧 Context:</b> You are in France and hear this announcement at an airport.</div>
       <div class="aud-box">
         <div class="aud-controls">
-          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 2)</a>
-          <audio class="aud-file" controls preload="none" src="../audio/ex2.mp3"></audio>
+          <audio class="aud-file" controls preload="metadata" src="../audio/ex2.mp3"></audio>
+          <span class="aud-fb">MP3 not in <code>audio/ex2.mp3</code> — <a href="https://www.france-education-international.fr/audio/918" target="_blank" rel="noopener">Direct FEI Track 2</a></span>
           <span class="tr-wrap"><button type="button" class="aud-btn" onclick="toggleTr(this)">📄 Transcript (Key)</button></span>
         </div>
         <div class="transcript">
@@ -405,8 +409,8 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
       <div class="en-help"><b>🇬🇧 Context:</b> You work in France. Your assistant leaves a voicemail reminding you of tomorrow's schedule.</div>
       <div class="aud-box">
         <div class="aud-controls">
-          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 3)</a>
-          <audio class="aud-file" controls preload="none" src="../audio/ex3.mp3"></audio>
+          <audio class="aud-file" controls preload="metadata" src="../audio/ex3.mp3"></audio>
+          <span class="aud-fb">MP3 not in <code>audio/ex3.mp3</code> — <a href="https://www.france-education-international.fr/audio/919" target="_blank" rel="noopener">Direct FEI Track 3</a></span>
           <span class="tr-wrap"><button type="button" class="aud-btn" onclick="toggleTr(this)">📄 Transcript (Key)</button></span>
         </div>
         <div class="transcript">
@@ -452,11 +456,11 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 4 · Cinq situations (Images A–F)</h3><span class="ex-pts">10 points</span></div>
       <p class="exd">Vous allez entendre cinq petits dialogues correspondant à cinq situations différentes. Notez, sous chaque image, le numéro du dialogue qui correspond. Attention, il y a six images (A, B, C, D, E et F) mais seulement cinq dialogues.</p>
-      <div class="en-help"><b>🇬🇧 Context:</b> Listen to the 5 official dialogues from FEI and match each image (A–F) to Situation n° 1–5. One image is unused.</div>
+      <div class="en-help"><b>🇬🇧 Context:</b> Listen to the 5 official dialogues and match each image (A–F) to Situation n° 1–5. One image is unused.</div>
       <div class="aud-box">
         <div class="aud-controls">
-          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 4)</a>
-          <audio class="aud-file" controls preload="none" src="../audio/ex4.mp3"></audio>
+          <audio class="aud-file" controls preload="metadata" src="../audio/ex4.mp3"></audio>
+          <span class="aud-fb">MP3 not in <code>audio/ex4.mp3</code> — <a href="https://www.france-education-international.fr/audio/923" target="_blank" rel="noopener">Direct FEI Track 4</a></span>
         </div>
       </div>
     </div>
@@ -832,7 +836,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
 <div class="toast" id="toast"></div>
 
 <script id="wsdef" type="application/json">{"id": "delf-a1-demo", "gv": false}</script>
-<script id="wskey" type="text/plain">open:eyJjbzFfMSI6IHsib2siOiAyLCAicHRzIjogMSwgImFucyI6ICI8Yj5DLiBkw65uZXI8L2I-IOKAlCBTaGUgc2F5cyA8ZW0-XCJjb25maXJtZXIgbGUgZMOubmVyIHNhbWVkaSBzb2lyXCI8L2VtPi4ifSwgImNvMV8yIjogeyJlcSI6IFsic2FtZWRpIiwgInNhbWVkaSBzb2lyIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPlNhbWVkaTwvYj4gKG9yIDxlbT5zYW1lZGkgc29pcjwvZW0-KS4ifSwgImNvMV8zIjogeyJvayI6IDIsICJwdHMiOiAxLCAiYW5zIjogIjxiPkMuIDIwOjAwPC9iPiDigJQgPGVtPlwiVm91cyBwb3V2ZXogdmVuaXIgdmVycyAyMCBoLlwiPC9lbT4ifSwgImNvMV80IjogeyJlcSI6IFsiZGV1eCBiYWd1ZXR0ZXMiLCAiMiBiYWd1ZXR0ZXMiLCAiYmFndWV0dGVzIiwgImR1IHBhaW4iXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-RGV1eCBiYWd1ZXR0ZXM8L2I-IChEaWRpZXIgJmFtcDsgTWljaGVsbGUgYnJpbmcgdGhlIGFwcGxlIHRhcnQpLiJ9LCAiY28yXzEiOiB7Im9rIjogMCwgInB0cyI6IDEsICJhbnMiOiAiPGI-QS4gQUYzMzU8L2I-LiJ9LCAiY28yXzIiOiB7Im9rIjogMiwgInB0cyI6IDEsICJhbnMiOiAiPGI-Qy4gUGFyaXM8L2I-IOKAlCA8ZW0-YXUgZMOpcGFydCBkZSBQYXJpczwvZW0-IChOaWNlIGlzIHRoZSBkZXN0aW5hdGlvbikuIn0sICJjbzJfMyI6IHsiZXEiOiBbIjE1aDQwIiwgIjE1IGggNDAiLCAiMTU6NDAiLCAiMTUgaGV1cmVzIDQwIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPjE1IGggNDA8L2I-LiJ9LCAiY28yXzQiOiB7ImVxIjogWyJwb3J0ZSAyOCIsICIyOCIsICJhIGxhIHBvcnRlIDI4IiwgIsOgIGxhIHBvcnRlIDI4Il0sICJwdHMiOiAyLCAiYW5zIjogIjxiPlBvcnRlIDI4PC9iPiAoR2F0ZSAyOCkuIn0sICJjbzNfMSI6IHsib2siOiAxLCAicHRzIjogMSwgImFucyI6ICI8Yj5CLiBtYXJkaTwvYj4g4oCUIDxlbT5cInZvcyByZW5kZXotdm91cyBkZSBkZW1haW4sIG1hcmRpLlwiPC9lbT4ifSwgImNvM18yIjogeyJvayI6IDEsICJwdHMiOiAxLCAiYW5zIjogIjxiPkIuIGNoZXogbGUgZGVudGlzdGU8L2I-LiJ9LCAiY28zXzMiOiB7ImVxIjogWyJjbHViIGRlcyBhcnRzIiwgImF1IGNsdWIgZGVzIGFydHMiXSwgInB0cyI6IDIsICJhbnMiOiAiPGI-QXUgQ2x1YiBkZXMgQXJ0czwvYj4uIn0sICJjbzNfNCI6IHsiZXEiOiBbIjE2aCIsICIxNiBoIiwgIjE2aDAwIiwgIjE2OjAwIiwgIjE2IGhldXJlcyJdLCAicHRzIjogMiwgImFucyI6ICI8Yj4xNiBoPC9iPiAoMTZoMDApLiJ9LCAiY280X2FsbCI6IHsibXAiOiB7IkEiOiAiNSIsICJCIjogIjEiLCAiQyI6ICIyIiwgIkQiOiAibm9uZSIsICJFIjogIjMiLCAiRiI6ICI0In0sICJwdHMiOiAxMCwgImFucyI6ICI8Yj5LZXkgKE9mZmljaWFsIEZFSSBBdWRpbyk6PC9iPiBDaGVjayBhZ2FpbnN0IHRoZSBvZmZpY2lhbCBGRUkgPGVtPkRvY3VtZW50IGNvcnJlY3RldXI8L2VtPi4ifSwgImNlMV8xIjogeyJvayI6IDAsICJwdHMiOiAxLCAiYW5zIjogIjxiPkltYWdlIEE8L2I-IOKAlCA8ZW0-XCJnYXJkZXIgbWVzIGVuZmFudHMgZGUgMSBldCA3IGFuc1wiPC9lbT4gPSBiYWJ5c2l0dGluZy4ifSwgImNlMV8yIjogeyJvayI6IDIsICJwdHMiOiAxLCAiYW5zIjogIjxiPkMuIExlIHZlbmRyZWRpPC9iPiDigJQgPGVtPmpldWRpcywgdmVuZHJlZGlzIGV0IHNhbWVkaXM8L2VtPi4ifSwgImNlMV8zIjogeyJvayI6IDIsICJwdHMiOiAxLCAiYW5zIjogIjxiPkMuIGxlIHNvaXI8L2I-IOKAlCA8ZW0-YXByw6hzIDE3IGhldXJlcyAvIHBvdXIgdW5lIHNvaXLDqWU8L2VtPi4ifSwgImNlMV80IjogeyJlcSI6IFsiNDUiLCAiNDXigqwiLCAiNDUg4oKsIiwgIjQ1IGV1cm9zIiwgInF1YXJhbnRlLWNpbnEgZXVyb3MiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-NDUg4oKsPC9iPi4ifSwgImNlMV81IjogeyJrdyI6IFsiMDYgNDUgMDggNTIgNDkiLCAiMDY0NTA4NTI0OSIsICJhcHBlbGVyIiwgInTDqWzDqXBob25lciIsICJ0ZWxlcGhvbmVyIl0sICJwdHMiOiAyLCAiYW5zIjogIjxiPkFwcGVsZXIgQW5uYSBMZW1hw650cmUgYXUgMDYgNDUgMDggNTIgNDk8L2I-LiJ9LCAiY2UyXzEiOiB7Im9rIjogMCwgInB0cyI6IDEsICJhbnMiOiAiPGI-QS4gYXUgcHJlbWllciDDqXRhZ2UsIGF2ZWMgbGVzIGpvdXJuYXV4LjwvYj4ifSwgImNlMl8yIjogeyJvayI6IDAsICJwdHMiOiAxLCAiYW5zIjogIjxiPkEuIHVuZSBjYWbDqXTDqXJpYS48L2I-In0sICJjZTJfMyI6IHsicHRzIjogMiwgImFucyI6ICI8Yj5Sb3V0ZTo8L2I-IFN0YWlycyDihpIgcmlnaHQgcGFzdCA8ZW0-TElWUkVTPC9lbT4gdG8gPGVtPkFDQ1VFSUw8L2VtPiDihpIgdHVybiBsZWZ0ICh1cCkgcGFzdCByZXN0cm9vbXMg4oaSIDxzdHJvbmc-Mm5kIHJvb20gb24gdGhlIGxlZnQ8L3N0cm9uZz4gKG1hcmsgPHN0cm9uZz5YPC9zdHJvbmc-KS4ifSwgImNlMl80IjogeyJlcSI6IFsiOGgiLCAiOCBoIiwgIjhoMDAiLCAiODowMCIsICI4IGhldXJlcyJdLCAicHRzIjogMSwgImFucyI6ICI8Yj44IGg8L2I-LiJ9LCAiY2UyXzUiOiB7ImVxIjogWyJzYW1lZGkiLCAibGUgc2FtZWRpIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPkxlIHNhbWVkaTwvYj4gKDggaCAtIDE5IGgpLiJ9LCAiY2UzXzEiOiB7Imt3IjogWyJib24gYXBww6l0aXQiLCAiYm9uIGFwcGV0aXQiLCAicmVzdGF1cmFudCJdLCAicHRzIjogMSwgImFucyI6ICI8Yj5MZSByZXN0YXVyYW50IMKrIEJvbiBhcHDDqXRpdCDCuzwvYj4uIn0sICJjZTNfMiI6IHsiZXEiOiBbIjMgc2VtYWluZXMiLCAidHJvaXMgc2VtYWluZXMiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-MyBzZW1haW5lczwvYj4gKDxlbT5kb2N0ZXVyPC9lbT4gPSA8ZW0-bcOpZGVjaW48L2VtPikuIn0sICJjZTNfMyI6IHsiZXEiOiBbIjMwIG1haSIsICJsZSAzMCBtYWkiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-TGUgMzAgbWFpPC9iPi4ifSwgImNlM180IjogeyJrdyI6IFsib2N0b2JyZSJdLCAicHRzIjogMSwgImFucyI6ICI8Yj5FbiBvY3RvYnJlIC8gw6AgcGFydGlyIGQnb2N0b2JyZTwvYj4uIn0sICJjZTNfNSI6IHsib2siOiAxLCAicHRzIjogMiwgImFucyI6ICI8Yj5CLiBkYW5zIHVuIGNsdWIgZGUgc3BvcnQ8L2I-ICg8ZW0-Y2x1YiBkZSBmb290YmFsbDwvZW0-KS4ifSwgImNlNF8xIjogeyJvayI6IDEsICJwdHMiOiAyLCAiYW5zIjogIjxiPkIuIGTigJlhbGxlciBkYW5zIHVuIHBhcmM8L2I-ICg8ZW0-amFyZGluIGR1IEx1eGVtYm91cmc8L2VtPikuIn0sICJjZTRfMiI6IHsia3ciOiBbImNhcm5hdmFsZXQiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-TGUgbXVzw6llIENhcm5hdmFsZXQ8L2I-LiJ9LCAiY2U0XzMiOiB7Im9rIjogMCwgInB0cyI6IDEsICJhbnMiOiAiPGI-SW1hZ2UgQTwvYj4g4oCUIDxlbT51bmUgcGnDqGNlIGRlIHRow6nDonRyZSDDoCBsYSBDb23DqWRpZS1GcmFuw6dhaXNlPC9lbT4uIn0sICJjZTRfNCI6IHsib2siOiAxLCAicHRzIjogMiwgImFucyI6ICI8Yj5CLiBkZXMgQ2hhbXBzLcOJbHlzw6llczwvYj4gKDxlbT5wcsOocyBkZXMgQ2hhbXBzIMOJbHlzw6llczwvZW0-KS4ifSwgImNlNF81IjogeyJrdyI6IFsiMTI3IiwgImJ1cmVhdSAxMjciXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-RGFucyBsZSBidXJlYXUgMTI3IGRlIGzigJl1bml2ZXJzaXTDqTwvYj4uIn0sICJwZTEiOiB7InB0cyI6IDEwLCAiYW5zIjogIjxiPkNoZWNrbGlzdCAoMSBwdC9maWVsZCk6PC9iPiBQcsOpbm9tLCBEYXRlIGRlIG5haXNzYW5jZSAoREQvTU0vWVlZWSksIE5hdGlvbmFsaXTDqSwgQ291cnJpZWwsIEFkcmVzc2UsIENvZGUgcG9zdGFsICg1IGRpZ2l0cyksIFBheXMsIFTDqWzDqXBob25lLCBQcm9mZXNzaW9uLCBEYXRlLiJ9LCAicGUyIjogeyJwdHMiOiAxNSwgImFucyI6ICI8Yj5TYW1wbGUgQTEgTGV0dGVyICg1OCB3b3Jkcyk6PC9iPjxicj48ZW0-U2FsdXQgUGF1bCw8YnI-Q29tbWVudCDDp2EgdmEgPyBDZXQgw6l0w6ksIGplIHQnaW52aXRlIMOgIHZlbmlyIGF1IFZpZXRuYW0gcGVuZGFudCBsZXMgdmFjYW5jZXMgISBUdSBwZXV4IGhhYml0ZXIgY2hleiBtb2kgw6AgSGFub8OvLiBFbnNlbWJsZSwgbm91cyBwb3V2b25zIHZpc2l0ZXIgbGEgdmllaWxsZSB2aWxsZSwgbWFuZ2VyIGRlcyBwbGF0cyBkw6lsaWNpZXV4IGNvbW1lIGxlIHBo4bufIGV0IGFsbGVyIMOgIGxhIHBsYWdlLiBMZSBzb2lyLCBvbiBwZXV0IHNlIHByb21lbmVyIGF1dG91ciBkdSBsYWMuPGJyPsOJY3Jpcy1tb2kgdml0ZSAhPGJyPkFtaXRpw6lzLCBNaW5oPC9lbT4ifX0</script>
+<script id="wskey" type="text/plain">open:eyJjbzFfMSI6IHsib2siOiAyLCAicHRzIjogMSwgImFucyI6ICI8Yj5DLiBkw65uZXI8L2I-IOKAlCBTaGUgc2F5cyA8ZW0-XCJjb25maXJtZXIgbGUgZMOubmVyIHNhbWVkaSBzb2lyXCI8L2VtPi4ifSwgImNvMV8yIjogeyJlcSI6IFsic2FtZWRpIiwgInNhbWVkaSBzb2lyIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPlNhbWVkaTwvYj4gKG9yIDxlbT5zYW1lZGkgc29pcjwvZW0-KS4ifSwgImNvMV8zIjogeyJvayI6IDIsICJwdHMiOiAxLCAiYW5zIjogIjxiPkMuIDIwOjAwPC9iPiDigJQgPGVtPlwiVm91cyBwb3V2ZXogdmVuaXIgdmVycyAyMCBoLlwiPC9lbT4ifSwgImNvMV80IjogeyJlcSI6IFsiZGV1eCBiYWd1ZXR0ZXMiLCAiMiBiYWd1ZXR0ZXMiLCAiYmFndWV0dGVzIiwgImR1IHBhaW4iXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-RGV1eCBiYWd1ZXR0ZXM8L2I-IChEaWRpZXIgJmFtcDsgTWljaGVsbGUgYnJpbmcgdGhlIGFwcGxlIHRhcnQpLiJ9LCAiY28yXzEiOiB7Im9rIjogMCwgInB0cyI6IDEsICJhbnMiOiAiPGI-QS4gQUYzMzU8L2I-LiJ9LCAiY28yXzIiOiB7Im9rIjogMiwgInB0cyI6IDEsICJhbnMiOiAiPGI-Qy4gUGFyaXM8L2I-IOKAlCA8ZW0-YXUgZMOpcGFydCBkZSBQYXJpczwvZW0-IChOaWNlIGlzIHRoZSBkZXN0aW5hdGlvbikuIn0sICJjbzJfMyI6IHsiZXEiOiBbIjE1aDQwIiwgIjE1IGggNDAiLCAiMTU6NDAiLCAiMTUgaGV1cmVzIDQwIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPjE1IGggNDA8L2I-LiJ9LCAiY28yXzQiOiB7ImVxIjogWyJwb3J0ZSAyOCIsICIyOCIsICJhIGxhIHBvcnRlIDI4IiwgIsOgIGxhIHBvcnRlIDI4Il0sICJwdHMiOiAyLCAiYW5zIjogIjxiPlBvcnRlIDI4PC9iPiAoR2F0ZSAyOCkuIn0sICJjbzNfMSI6IHsib2siOiAxLCAicHRzIjogMSwgImFucyI6ICI8Yj5CLiBtYXJkaTwvYj4g4oCUIDxlbT5cInZvcyByZW5kZXotdm91cyBkZSBkZW1haW4sIG1hcmRpLlwiPC9lbT4ifSwgImNvM18yIjogeyJvayI6IDEsICJwdHMiOiAxLCAiYW5zIjogIjxiPkIuIGNoZXogbGUgZGVudGlzdGU8L2I-LiJ9LCAiY28zXzMiOiB7ImVxIjogWyJjbHViIGRlcyBhcnRzIiwgImF1IGNsdWIgZGVzIGFydHMiXSwgInB0cyI6IDIsICJhbnMiOiAiPGI-QXUgQ2x1YiBkZXMgQXJ0czwvYj4uIn0sICJjbzNfNCI6IHsiZXEiOiBbIjE2aCIsICIxNiBoIiwgIjE2aDAwIiwgIjE2OjAwIiwgIjE2IGhldXJlcyJdLCAicHRzIjogMiwgImFucyI6ICI8Yj4xNiBoPC9iPiAoMTZoMDApLiJ9LCAiY280X2FsbCI6IHsibXAiOiB7IkEiOiAiNSIsICJCIjogIjEiLCAiQyI6ICIyIiwgIkQiOiAibm9uZSIsICJFIjogIjMiLCAiRiI6ICI0In0sICJwdHMiOiAxMCwgImFucyI6ICI8Yj5LZXk6PC9iPiBWZXJpZnkgYWdhaW5zdCB0aGUgb2ZmaWNpYWwgRkVJIDxlbT5Eb2N1bWVudCBjb3JyZWN0ZXVyPC9lbT4uIn0sICJjZTFfMSI6IHsib2siOiAwLCAicHRzIjogMSwgImFucyI6ICI8Yj5JbWFnZSBBPC9iPiDigJQgPGVtPlwiZ2FyZGVyIG1lcyBlbmZhbnRzIGRlIDEgZXQgNyBhbnNcIjwvZW0-ID0gYmFieXNpdHRpbmcuIn0sICJjZTFfMiI6IHsib2siOiAyLCAicHRzIjogMSwgImFucyI6ICI8Yj5DLiBMZSB2ZW5kcmVkaTwvYj4g4oCUIDxlbT5qZXVkaXMsIHZlbmRyZWRpcyBldCBzYW1lZGlzPC9lbT4uIn0sICJjZTFfMyI6IHsib2siOiAyLCAicHRzIjogMSwgImFucyI6ICI8Yj5DLiBsZSBzb2lyPC9iPiDigJQgPGVtPmFwcsOocyAxNyBoZXVyZXMgLyBwb3VyIHVuZSBzb2lyw6llPC9lbT4uIn0sICJjZTFfNCI6IHsiZXEiOiBbIjQ1IiwgIjQ14oKsIiwgIjQ1IOKCrCIsICI0NSBldXJvcyIsICJxdWFyYW50ZS1jaW5xIGV1cm9zIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPjQ1IOKCrDwvYj4uIn0sICJjZTFfNSI6IHsia3ciOiBbIjA2IDQ1IDA4IDUyIDQ5IiwgIjA2NDUwODUyNDkiLCAiYXBwZWxlciIsICJ0w6lsw6lwaG9uZXIiLCAidGVsZXBob25lciJdLCAicHRzIjogMiwgImFucyI6ICI8Yj5BcHBlbGVyIEFubmEgTGVtYcOudHJlIGF1IDA2IDQ1IDA4IDUyIDQ5PC9iPi4ifSwgImNlMl8xIjogeyJvayI6IDAsICJwdHMiOiAxLCAiYW5zIjogIjxiPkEuIGF1IHByZW1pZXIgw6l0YWdlLCBhdmVjIGxlcyBqb3VybmF1eC48L2I-In0sICJjZTJfMiI6IHsib2siOiAwLCAicHRzIjogMSwgImFucyI6ICI8Yj5BLiB1bmUgY2Fmw6l0w6lyaWEuPC9iPiJ9LCAiY2UyXzMiOiB7InB0cyI6IDIsICJhbnMiOiAiPGI-Um91dGU6PC9iPiBTdGFpcnMg4oaSIHJpZ2h0IHBhc3QgPGVtPkxJVlJFUzwvZW0-IHRvIDxlbT5BQ0NVRUlMPC9lbT4g4oaSIHR1cm4gbGVmdCAodXApIHBhc3QgcmVzdHJvb21zIOKGkiA8c3Ryb25nPjJuZCByb29tIG9uIHRoZSBsZWZ0PC9zdHJvbmc-IChtYXJrIDxzdHJvbmc-WDwvc3Ryb25nPikuIn0sICJjZTJfNCI6IHsiZXEiOiBbIjhoIiwgIjggaCIsICI4aDAwIiwgIjg6MDAiLCAiOCBoZXVyZXMiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-OCBoPC9iPi4ifSwgImNlMl81IjogeyJlcSI6IFsic2FtZWRpIiwgImxlIHNhbWVkaSJdLCAicHRzIjogMSwgImFucyI6ICI8Yj5MZSBzYW1lZGk8L2I-ICg4IGggLSAxOSBoKS4ifSwgImNlM18xIjogeyJrdyI6IFsiYm9uIGFwcMOpdGl0IiwgImJvbiBhcHBldGl0IiwgInJlc3RhdXJhbnQiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-TGUgcmVzdGF1cmFudCDCqyBCb24gYXBww6l0aXQgwrs8L2I-LiJ9LCAiY2UzXzIiOiB7ImVxIjogWyIzIHNlbWFpbmVzIiwgInRyb2lzIHNlbWFpbmVzIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPjMgc2VtYWluZXM8L2I-ICg8ZW0-ZG9jdGV1cjwvZW0-ID0gPGVtPm3DqWRlY2luPC9lbT4pLiJ9LCAiY2UzXzMiOiB7ImVxIjogWyIzMCBtYWkiLCAibGUgMzAgbWFpIl0sICJwdHMiOiAxLCAiYW5zIjogIjxiPkxlIDMwIG1haTwvYj4uIn0sICJjZTNfNCI6IHsia3ciOiBbIm9jdG9icmUiXSwgInB0cyI6IDEsICJhbnMiOiAiPGI-RW4gb2N0b2JyZSAvIMOgIHBhcnRpciBkJ29jdG9icmU8L2I-LiJ9LCAiY2UzXzUiOiB7Im9rIjogMSwgInB0cyI6IDIsICJhbnMiOiAiPGI-Qi4gZGFucyB1biBjbHViIGRlIHNwb3J0PC9iPiAoPGVtPmNsdWIgZGUgZm9vdGJhbGw8L2VtPikuIn0sICJjZTRfMSI6IHsib2siOiAxLCAicHRzIjogMiwgImFucyI6ICI8Yj5CLiBk4oCZYWxsZXIgZGFucyB1biBwYXJjPC9iPiAoPGVtPmphcmRpbiBkdSBMdXhlbWJvdXJnPC9lbT4pLiJ9LCAiY2U0XzIiOiB7Imt3IjogWyJjYXJuYXZhbGV0Il0sICJwdHMiOiAxLCAiYW5zIjogIjxiPkxlIG11c8OpZSBDYXJuYXZhbGV0PC9iPi4ifSwgImNlNF8zIjogeyJvayI6IDAsICJwdHMiOiAxLCAiYW5zIjogIjxiPkltYWdlIEE8L2I-IOKAlCA8ZW0-dW5lIHBpw6hjZSBkZSB0aMOpw6J0cmUgw6AgbGEgQ29tw6lkaWUtRnJhbsOnYWlzZTwvZW0-LiJ9LCAiY2U0XzQiOiB7Im9rIjogMSwgInB0cyI6IDIsICJhbnMiOiAiPGI-Qi4gZGVzIENoYW1wcy3DiWx5c8OpZXM8L2I-ICg8ZW0-cHLDqHMgZGVzIENoYW1wcyDDiWx5c8OpZXM8L2VtPikuIn0sICJjZTRfNSI6IHsia3ciOiBbIjEyNyIsICJidXJlYXUgMTI3Il0sICJwdHMiOiAxLCAiYW5zIjogIjxiPkRhbnMgbGUgYnVyZWF1IDEyNyBkZSBs4oCZdW5pdmVyc2l0w6k8L2I-LiJ9LCAicGUxIjogeyJwdHMiOiAxMCwgImFucyI6ICI8Yj5DaGVja2xpc3QgKDEgcHQvZmllbGQpOjwvYj4gUHLDqW5vbSwgRGF0ZSBkZSBuYWlzc2FuY2UgKEREL01NL1lZWVkpLCBOYXRpb25hbGl0w6ksIENvdXJyaWVsLCBBZHJlc3NlLCBDb2RlIHBvc3RhbCAoNSBkaWdpdHMpLCBQYXlzLCBUw6lsw6lwaG9uZSwgUHJvZmVzc2lvbiwgRGF0ZS4ifSwgInBlMiI6IHsicHRzIjogMTUsICJhbnMiOiAiPGI-U2FtcGxlIEExIExldHRlciAoNTggd29yZHMpOjwvYj48YnI-PGVtPlNhbHV0IFBhdWwsPGJyPkNvbW1lbnQgw6dhIHZhID8gQ2V0IMOpdMOpLCBqZSB0J2ludml0ZSDDoCB2ZW5pciBhdSBWaWV0bmFtIHBlbmRhbnQgbGVzIHZhY2FuY2VzICEgVHUgcGV1eCBoYWJpdGVyIGNoZXogbW9pIMOgIEhhbm_Dry4gRW5zZW1ibGUsIG5vdXMgcG91dm9ucyB2aXNpdGVyIGxhIHZpZWlsbGUgdmlsbGUsIG1hbmdlciBkZXMgcGxhdHMgZMOpbGljaWV1eCBjb21tZSBsZSBwaOG7nyBldCBhbGxlciDDoCBsYSBwbGFnZS4gTGUgc29pciwgb24gcGV1dCBzZSBwcm9tZW5lciBhdXRvdXIgZHUgbGFjLjxicj7DiWNyaXMtbW9pIHZpdGUgITxicj5BbWl0acOpcywgTWluaDwvZW0-In19</script>
 
 <script>
 (() => {
@@ -841,7 +845,7 @@ const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const D = JSON.parse($('#wsdef').textContent);
 const ENC = ($('#wskey').textContent || '').trim();
 const OPEN = ENC.startsWith('open:');
-const LSK = 'ws-' + D.id, KEYK = 'ws-gv-' + D.id;
+const LSK = 'ws-' + D.id, KEYK = 'ws-gv-' + D.id, LANGK = 'ws-gvlang-' + D.id;
 const BASE = location.href.split('#')[0];
 const LS = {
   get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch(e){ return d; } },
@@ -877,14 +881,27 @@ async function unlock(k){
 
 const H = new URLSearchParams(location.hash.slice(1));
 let K = null, RES = null, showAns = true;
+let gvLang = LS.get(LANGK, 'both'); // 'en' | 'vi' | 'both'
 let st = LS.get(LSK, { info:{}, a:{}, f:{}, m:{}, drawn:false });
 const save = () => LS.set(LSK, st);
 const vals = () => RES ? (RES.a || {}) : st;
 
-// Audio graceful hide if local mp3 not present
-$$('.aud-file').forEach(a => a.addEventListener('error', () => { a.style.display = 'none'; }));
+// Show fallback link if local MP3 isn't present yet
+$$('.aud-file').forEach(a => a.addEventListener('error', () => {
+  a.style.display = 'none';
+  const fb = a.parentNode.querySelector('.aud-fb');
+  if(fb) fb.style.display = 'inline';
+}));
 
-// Toggles
+function applyGvLang(lang){
+  gvLang = lang;
+  LS.set(LANGK, lang);
+  document.body.classList.remove('gv-en', 'gv-vi', 'gv-both');
+  document.body.classList.add('gv-' + lang);
+  $$('[data-lang]').forEach(b => b.classList.toggle('lang-on', b.dataset.lang === lang));
+}
+applyGvLang(gvLang);
+
 window.toggleEn = () => {
   document.body.classList.toggle('hide-en');
   const off = document.body.classList.contains('hide-en');
@@ -1015,26 +1032,37 @@ function fillAnswers(){
     const k = K[el.dataset.id], box = $('.ans', el);
     if(!k || !box) return;
     let h = k.ans || '';
-    if(k.note) h += `<div class="tnote"><b>Teacher note</b> ${k.note}</div>`;
+    if(k.note_en || k.note_vi){
+      h += `<div class="tnote"><b>Teacher note</b>`
+        + (k.note_en ? `<span class="t-en">🇬🇧 ${k.note_en}</span>` : '')
+        + (k.note_vi ? `<span class="t-vi">🇻🇳 ${k.note_vi}</span>` : '')
+        + `</div>`;
+    }
     box.innerHTML = h;
   });
   ['p1','p2','p3'].forEach(pid => {
     const g = K['_p_'+pid], box = $(`.gvnote[data-gn="${pid}"]`);
-    if(g && box) box.innerHTML = '<b>Teacher guide</b>' + g;
+    if(g && box){
+      box.innerHTML = '<b>Teacher guide</b>'
+        + (g.en ? `<span class="t-en">🇬🇧 ${g.en}</span>` : '')
+        + (g.vi ? `<span class="t-vi">🇻🇳 ${g.vi}</span>` : '');
+    }
   });
 }
 
 function modeBar(){
   const b = $('#modeBar .wrap'); const i = RES ? RES.i || {} : {};
   const who = RES ? `<span>Submission: <b>${esc(i.n||'(no name)')}</b> · ${esc(i.l||'')} · ${RES.t?new Date(RES.t).toLocaleString():''}</span>` : '';
+  const langBtns = `<button class="sm" data-lang="en">🇬🇧 EN</button><button class="sm" data-lang="vi">🇻🇳 VI</button><button class="sm" data-lang="both">🇬🇧🇻🇳 Both</button>`;
   if(OPEN && !document.body.classList.contains('gv')){
     b.innerHTML = `<b>SELF-STUDY (ANSWER KEY)</b>${who||'<span>· answers &amp; transcripts unlocked</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}</span>`;
   } else if(K){
-    b.innerHTML = `<b>TEACHER MODE</b>${who||'<span>· answers, notes &amp; grading tools active</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button><button class="sm" data-do="sum">Collect results</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}<button class="sm" data-do="logout">Lock</button></span>`;
+    b.innerHTML = `<b>TEACHER MODE</b>${who||'<span>· answers, notes &amp; grading tools</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}${langBtns}<button class="sm" data-do="ans">Hide answers</button><button class="sm" data-do="sum">Collect results</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}<button class="sm" data-do="logout">Lock</button></span>`;
+    applyGvLang(gvLang);
   } else if(RES){
     b.innerHTML = `<b>SUBMITTED WORKSHEET</b>${who}<span class="sp"><button class="sm" data-do="fresh">Start fresh</button></span>`;
   } else if(D.gv){
-    b.innerHTML = `<b>TEACHER EDITION (LOCKED)</b><span>· Open with your <code>#gv=…</code> link or click Unlock to enter key.</span><span class="sp"><button class="sm" data-do="unlockBtn">🔑 Unlock Teacher Key</button><button class="sm" data-do="sum">Collect results</button></span>`;
+    b.innerHTML = `<b>TEACHER EDITION (LOCKED)</b><span>· Open with your <code>#gv=…</code> link or click Unlock.</span><span class="sp"><button class="sm" data-do="unlockBtn">🔑 Unlock Teacher Key</button><button class="sm" data-do="sum">Collect results</button></span>`;
   }
 }
 
@@ -1047,10 +1075,7 @@ const DO = {
     const i = st.info || {};
     if(!String(i.n||'').trim()){ toast('Please enter your name first.'); $('#fN').focus(); return; }
     lastLink = BASE + '#r=' + await pack({ v:1, id:D.id, i, a:{ a:st.a, f:st.f, m:st.m, drawn:st.drawn }, t:Date.now() });
-    $('#sLink').value = lastLink;
-    $('#sWarn').textContent = '';
-    $('#qrOut').innerHTML = '';
-    $('#mSend').classList.add('show');
+    $('#sLink').value = lastLink; $('#sWarn').textContent = ''; $('#qrOut').innerHTML = ''; $('#mSend').classList.add('show');
   },
   copy: async () => toast(await copyTxt(lastLink) ? 'Link copied! Send it to your teacher.' : 'Please select and copy the link.'),
   mail: () => { location.href = 'mailto:?subject=' + encodeURIComponent('DELF A1 Answers · ' + (st.info.n||'')) + '&body=' + encodeURIComponent(lastLink); },
@@ -1102,6 +1127,7 @@ const DO = {
 };
 
 document.addEventListener('click', e => {
+  const lb = e.target.closest('[data-lang]'); if(lb){ applyGvLang(lb.dataset.lang); return; }
   const ac = e.target.closest('[data-do]'); if(ac){ DO[ac.dataset.do](ac); return; }
   if(RES) return;
   const o = e.target.closest('.opt');

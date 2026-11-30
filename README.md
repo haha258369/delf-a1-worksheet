@@ -10,9 +10,9 @@ Bộ tài liệu và website worksheet tương tác cho đề thi **DELF A1 Tout
 | :--- | :--- | :--- |
 | **1. Student (No Key)** | Học viên làm bài & gửi link `#r=...` cho giáo viên | https://haha258369.github.io/delf-a1-worksheet/ |
 | **2. Self-Study (With Key)** | Người tự học (có sẵn đáp án, gợi ý & transcript) | https://haha258369.github.io/delf-a1-worksheet/co-dap-an/ |
-| **3. Teacher Edition (Unlocked)** | Giáo viên (đáp án, ghi chú dạy học, chấm & thu bài CSV) | https://haha258369.github.io/delf-a1-worksheet/gv/#gv=Qo8qwo7vwVyOjeTfXmuAGZn2HWAQcpucHqrk8JqiWBQ |
+| **3. Teacher Edition (Unlocked)** | Giáo viên (đáp án, ghi chú dạy học EN/VI, chấm & thu bài CSV) | https://haha258369.github.io/delf-a1-worksheet/gv/#gv=cmWzK0YKR46SSBg0Htmn_iCFlvXLNtin1CeLL7hcpck |
 
-> **Teacher Key (nếu mở `gv/` chưa có `#gv=`):** `Qo8qwo7vwVyOjeTfXmuAGZn2HWAQcpucHqrk8JqiWBQ`
+> **Teacher Key (nếu mở `gv/` chưa có `#gv=`):** `cmWzK0YKR46SSBg0Htmn_iCFlvXLNtin1CeLL7hcpck`
 
 ---
 

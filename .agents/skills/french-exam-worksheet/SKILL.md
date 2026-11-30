@@ -47,7 +47,7 @@ Use this skill whenever the user provides a French exam (DELF/DALF PDF, official
 2. **Always Generate All 3 Worksheet Modes:**
    - `index.html` (**Student**): AES-GCM encrypted `wskey`, transcripts hidden, **Send to Teacher** (`#r=` deflate+base64url link + Copy + Email + QR).
    - `co-dap-an/index.html` (**Self-Study**): `open:<base64url(JSON(K))>` in `wskey`, answers & transcripts unlocked.
-   - `gv/index.html` (**Teacher**): `D.gv = true`, AES-GCM encrypted `wskey` including `note` & `_p_*` Vietnamese teaching notes, `#gv=<KEY>` unlock, **Collect Results** modal (batch-grade pasted `#r=` links + **Export CSV**).
+   - `gv/index.html` (**Teacher**): `D.gv = true`, AES-GCM encrypted `wskey` including bilingual `note_en`/`note_vi` & `_p_*` (`en`/`vi`) teaching notes with a **🇬🇧 EN / 🇻🇳 VI / 🇬🇧🇻🇳 Both** language switcher in the mode bar, `#gv=<KEY>` unlock, **Collect Results** modal (batch-grade pasted `#r=` links + **Export CSV**).
 3. **English-Friendly UI:** Include `EN Helpers: ON/OFF` toggle with English translations/clues for every exercise & question.
 
 ---
