@@ -1,119 +1,103 @@
 1
-00:00:00,000 --> 00:00:10,872
-Welcome! Complete beginner guide to DELF A1 Tout Public.
+00:00:00,000 --> 00:00:14,333
+Welcome to our complete DELF A1 Tout Public walkthrough!
 
 2
-00:00:10,872 --> 00:00:22,392
-Standard French + US English + Official FEI Audio. Let's start Part 1!
+00:00:13,983 --> 00:00:21,843
+Part 1, Ex 1: Listen to Solange's voicemail.
 
 3
-00:00:22,392 --> 00:00:31,944
-Ex 1: Listen to Solange's voicemail with the bilingual transcript.
-
-4
-00:00:31,944 --> 00:00:52,513
+00:00:21,493 --> 00:00:42,693
 [Official FEI Audio] Solange: « Je t'appelle pour confirmer le dîner samedi soir... »
 
-5
-00:00:52,513 --> 00:00:57,513
+4
+00:00:42,343 --> 00:00:47,343
 Pause if needed — choose your 4 answers!
 
+5
+00:00:46,993 --> 00:00:59,593
+Q1: « confirmer le dîner » = confirm dinner → C. dîner.
+
 6
-00:00:57,513 --> 00:01:03,129
-Q1: Solange vous invite à...
+00:00:59,243 --> 00:01:12,577
+Q2: samedi · Q3: C. 20:00 (around 8 p.m.).
 
 7
-00:01:03,129 --> 00:01:08,097
-C. dîner (dinner)
+00:01:12,227 --> 00:01:25,893
+Q4: deux baguettes (apple tart is brought by Didier & Michelle).
 
 8
-00:01:08,097 --> 00:01:26,361
-Q2: samedi · Q3: 20:00 · Q4: deux baguettes (watch the apple tart trap!).
+00:01:25,543 --> 00:01:33,499
+Ex 2: Airport announcement.
 
 9
-00:01:26,361 --> 00:01:35,889
-Ex 2: Airport announcement. Listen for flight, city, time, and gate.
-
-10
-00:01:35,889 --> 00:02:06,617
+00:01:33,149 --> 00:02:04,483
 [Official FEI Audio] « Vol AF335 au départ de Paris et à destination de Nice... »
 
+10
+00:02:04,133 --> 00:02:09,133
+Choose your 4 answers!
+
 11
-00:02:06,617 --> 00:02:17,657
-Q1: AF335 · Q2: C. Paris (Nice is destination!) · Q3: 15h40 · Q4: Porte 28.
+00:02:08,783 --> 00:02:29,183
+Q1: AF335 · Q2: C. Paris · Q3: 15h40 · Q4: Porte 28.
 
 12
-00:02:17,657 --> 00:02:26,057
-Ex 3: Work schedule voicemail. Listen for day, places, and times.
+00:02:28,833 --> 00:02:35,709
+Ex 3: Work schedule voicemail.
 
 13
-00:02:26,057 --> 00:02:51,937
+00:02:35,359 --> 00:03:01,825
 [Official FEI Audio] « Je vous rappelle vos rendez-vous de demain, mardi... »
 
 14
-00:02:51,937 --> 00:03:02,929
-Q1: B. mardi · Q2: B. chez le dentiste · Q3: au Club des Arts · Q4: 16 h.
+00:03:01,475 --> 00:03:13,809
+Q1: mardi · Q2: chez le dentiste · Q3: au Club des Arts · Q4: 16 h.
 
 15
-00:03:02,929 --> 00:03:15,649
-Ex 4 (10 pts): Match 5 dialogues to 6 pictures (1 extra).
+00:03:13,459 --> 00:03:25,059
+Ex 4 (10 pts): Match 5 dialogues to 6 pictures.
 
 16
-00:03:15,649 --> 00:05:32,237
-[Official FEI Audio] 5 Situations — Listen for location & object keywords!
+00:03:24,709 --> 00:05:41,775
+[Official FEI Audio] 5 Situations (Ex 4)
 
 17
-00:05:32,237 --> 00:05:43,805
-Part 2 Reading Prep: Key vocab, days of the week, and 'il faut / devoir'.
+00:05:41,425 --> 00:06:01,892
+Part 2 Reading Prep: garder, il faut, devoir, appelez-moi.
 
 18
-00:05:43,805 --> 00:05:52,205
-FR: garder les enfants · être disponible · il faut · vous devez · appelez-moi
+00:06:01,542 --> 00:06:06,542
+Pause & answer Reading Ex 1!
 
 19
-00:05:52,205 --> 00:05:57,205
-Read the ad and answer Questions 1–5!
+00:06:06,192 --> 00:06:19,525
+Reading Ex 1: Q1 A · Q2 C · Q3 C · Q4 45 € · Q5 Call 06 45 08 52 49.
 
 20
-00:05:57,205 --> 00:06:20,269
-Q1: A · Q2: C. vendredi · Q3: C. le soir · Q4: 45 € · Q5: Call 06 45 08 52 49.
+00:06:19,175 --> 00:06:36,709
+Reading Ex 2 Prep: Directions & opening hours.
 
 21
-00:06:20,269 --> 00:06:29,341
-Ex 2 Prep: Ordinal numbers, directions (marchez, tournez), and hours.
+00:06:36,359 --> 00:06:48,827
+Reading Ex 2: Q1 A · Q2 A · Q3 Draw full path + X · Q4 8h · Q5 le samedi.
 
 22
-00:06:29,341 --> 00:06:36,805
-FR: 1st floor · 2nd floor · walk to reception, then turn left.
+00:06:48,477 --> 00:06:58,377
+Reading Ex 3: Q1 Bon appétit · Q2 3 semaines · Q3 30 mai · Q4 octobre · Q5 B.
 
 23
-00:06:36,805 --> 00:06:53,557
-Q1: A · Q2: A · Q3: Path to 2nd room on left after toilets · Q4: 8h · Q5: le samedi.
+00:06:58,027 --> 00:07:07,807
+Reading Ex 4 Prep: Weather 'si', pouvoir, and synonyms.
 
 24
-00:06:53,557 --> 00:07:06,805
-Ex 3: Q1 Bon appétit · Q2 3 semaines · Q3 30 mai · Q4 octobre · Q5 B. club de sport.
+00:07:07,457 --> 00:07:24,057
+Reading Ex 4: Q1 B · Q2 Carnavalet · Q3 A · Q4 B · Q5 bureau 127.
 
 25
-00:07:06,805 --> 00:07:20,821
-Ex 4 Prep: Weather with 'si', verb 'pouvoir', and 'près de = à côté de'.
+00:07:23,707 --> 00:07:53,707
+Part 3 Writing: Hotel form (DD/MM/YYYY) + 58-word invitation letter model.
 
 26
-00:07:20,821 --> 00:07:27,517
-FR: If nice weather, you can go to Luxembourg Garden. If it rains, go to the museum.
-
-27
-00:07:27,517 --> 00:07:49,021
-Q1: B. parc · Q2: musée Carnavalet · Q3: Image A · Q4: B. Champs-Élysées · Q5: bureau 127.
-
-28
-00:07:49,021 --> 00:08:08,101
-Part 3 Writing: Hotel form (DD/MM/YYYY) + 40-word invitation letter.
-
-29
-00:08:08,101 --> 00:08:25,717
-FR Model: Salut Paul... je t'invite au Vietnam... nous pouvons visiter...
-
-30
-00:08:25,717 --> 00:08:41,173
-Congratulations! Practice on the interactive worksheet link below. À bientôt!
+00:07:53,357 --> 00:08:08,757
+Bravo! Study Quizlet & practice on the interactive worksheet below.

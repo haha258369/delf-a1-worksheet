@@ -1,119 +1,103 @@
 1
-00:00:00,000 --> 00:00:10,872
-Chào mừng bạn! Hướng dẫn chi tiết đề DELF A1 cho người mới bắt đầu.
+00:00:00,000 --> 00:00:14,333
+Chào mừng bạn đến với hướng dẫn chi tiết toàn bộ đề DELF A1!
 
 2
-00:00:10,872 --> 00:00:22,392
-Giọng Pháp chuẩn + Giọng Mỹ giải thích + Audio chính thức. Bắt đầu Phần 1!
+00:00:13,983 --> 00:00:21,843
+Phần 1, Bài 1: Nghe lời nhắn của Solange.
 
 3
-00:00:22,392 --> 00:00:31,944
-Bài 1: Nghe lời nhắn của Solange kèm phụ đề song ngữ bên phải.
+00:00:21,493 --> 00:00:42,693
+[Audio gốc FEI] Solange xác nhận bữa tối thứ Bảy lúc 20h, mang theo 2 bánh mì baguette.
 
 4
-00:00:31,944 --> 00:00:52,513
-[Audio gốc FEI] Solange: Xác nhận bữa tối thứ Bảy lúc 20h, mang theo 2 bánh mì baguette.
+00:00:42,343 --> 00:00:47,343
+Tạm dừng nếu cần — chọn 4 đáp án!
 
 5
-00:00:52,513 --> 00:00:57,513
-Tạm dừng nếu cần — chọn 4 đáp án của bạn!
+00:00:46,993 --> 00:00:59,593
+Câu 1: « confirmer le dîner » = xác nhận bữa tối → C. dîner.
 
 6
-00:00:57,513 --> 00:01:03,129
-Câu 1: Solange mời bạn đi đâu?
+00:00:59,243 --> 00:01:12,577
+Câu 2: samedi · Câu 3: C. 20:00 (khoảng 8 giờ tối).
 
 7
-00:01:03,129 --> 00:01:08,097
-C. dîner (ăn tối)
+00:01:12,227 --> 00:01:25,893
+Câu 4: deux baguettes (bẫy: bánh táo là do Didier & Michelle mang).
 
 8
-00:01:08,097 --> 00:01:26,361
-Câu 2: samedi · Câu 3: 20:00 · Câu 4: hai ổ baguette (bẫy: bánh táo là của Didier!).
+00:01:25,543 --> 00:01:33,499
+Bài 2: Thông báo tại sân bay.
 
 9
-00:01:26,361 --> 00:01:35,889
-Bài 2: Thông báo sân bay. Nghe số hiệu, nơi đi, giờ bay và cửa ra.
-
-10
-00:01:35,889 --> 00:02:06,617
+00:01:33,149 --> 00:02:04,483
 [Audio gốc FEI] Chuyến bay AF335 khởi hành từ Paris đi Nice lúc 15h40, cửa 28.
 
+10
+00:02:04,133 --> 00:02:09,133
+Chọn 4 đáp án của bạn!
+
 11
-00:02:06,617 --> 00:02:17,657
-Câu 1: AF335 · Câu 2: C. Paris (Nice là điểm đến!) · Câu 3: 15h40 · Câu 4: Porte 28.
+00:02:08,783 --> 00:02:29,183
+Câu 1: AF335 · Câu 2: C. Paris (Nice là điểm đến) · Câu 3: 15h40 · Câu 4: Porte 28.
 
 12
-00:02:17,657 --> 00:02:26,057
-Bài 3: Lịch làm việc. Nghe kỹ thứ, địa điểm và giờ họp.
+00:02:28,833 --> 00:02:35,709
+Bài 3: Lịch làm việc ngày mai.
 
 13
-00:02:26,057 --> 00:02:51,937
+00:02:35,359 --> 00:03:01,825
 [Audio gốc FEI] Thứ Ba: 11h nha sĩ, 12h30 ăn trưa tại Club des Arts, 16h họp Nysol.
 
 14
-00:02:51,937 --> 00:03:02,929
-Câu 1: B. mardi · Câu 2: B. chez le dentiste · Câu 3: au Club des Arts · Câu 4: 16 h.
+00:03:01,475 --> 00:03:13,809
+Câu 1: mardi · Câu 2: chez le dentiste · Câu 3: au Club des Arts · Câu 4: 16 h.
 
 15
-00:03:02,929 --> 00:03:15,649
+00:03:13,459 --> 00:03:25,059
 Bài 4 (10đ): Nối 5 hội thoại với 6 bức tranh (1 tranh thừa).
 
 16
-00:03:15,649 --> 00:05:32,237
-[Audio gốc FEI] 5 tình huống — Nghe từ khóa địa điểm và đồ vật!
+00:03:24,709 --> 00:05:41,775
+[Audio gốc FEI] 5 tình huống (Bài 4)
 
 17
-00:05:32,237 --> 00:05:43,805
-Phần 2 Đọc hiểu: Chuẩn bị từ vựng, thứ trong tuần và cấu trúc bắt buộc.
+00:05:41,425 --> 00:06:01,892
+Chuẩn bị Đọc Bài 1: garder, il faut, devoir, appelez-moi.
 
 18
-00:05:43,805 --> 00:05:52,205
-Pháp: giữ trẻ · rảnh · cần phải · bạn phải · hãy gọi cho tôi.
+00:06:01,542 --> 00:06:06,542
+Tạm dừng để làm Đọc hiểu Bài 1!
 
 19
-00:05:52,205 --> 00:05:57,205
-Đọc thông báo và trả lời 5 câu hỏi!
+00:06:06,192 --> 00:06:19,525
+Đọc Bài 1: Câu 1 A · Câu 2 C · Câu 3 C · Câu 4 45 € · Câu 5 Gọi 06 45 08 52 49.
 
 20
-00:05:57,205 --> 00:06:20,269
-Câu 1: A · Câu 2: C. vendredi · Câu 3: C. le soir · Câu 4: 45 € · Câu 5: Gọi 06 45 08 52 49.
+00:06:19,175 --> 00:06:36,709
+Chuẩn bị Đọc Bài 2: Chỉ đường & giờ mở cửa.
 
 21
-00:06:20,269 --> 00:06:29,341
-Chuẩn bị Bài 2: Số thứ tự, động từ chỉ đường và giờ mở cửa.
+00:06:36,359 --> 00:06:48,827
+Đọc Bài 2: Câu 1 A · Câu 2 A · Câu 3 Vẽ đường + X · Câu 4 8h · Câu 5 le samedi.
 
 22
-00:06:29,341 --> 00:06:36,805
-Pháp: Tầng 1 · Tầng 2 · đi tới quầy lễ tân, rồi rẽ trái.
+00:06:48,477 --> 00:06:58,377
+Đọc Bài 3: Câu 1 Bon appétit · Câu 2 3 tuần · Câu 3 30/5 · Câu 4 tháng 10 · Câu 5 B.
 
 23
-00:06:36,805 --> 00:06:53,557
-Câu 1: A · Câu 2: A · Câu 3: Vẽ đường tới phòng thứ 2 bên trái sau WC · Câu 4: 8h · Câu 5: le samedi.
+00:06:58,027 --> 00:07:07,807
+Chuẩn bị Đọc Bài 4: Thời tiết 'si', pouvoir và từ đồng nghĩa.
 
 24
-00:06:53,557 --> 00:07:06,805
-Bài 3: Câu 1 Bon appétit · Câu 2 3 tuần · Câu 3 30/5 · Câu 4 tháng 10 · Câu 5 B. CLB thể thao.
+00:07:07,457 --> 00:07:24,057
+Đọc Bài 4: Câu 1 B · Câu 2 Carnavalet · Câu 3 A · Câu 4 B · Câu 5 phòng 127.
 
 25
-00:07:06,805 --> 00:07:20,821
-Chuẩn bị Bài 4: Câu điều kiện thời tiết 'si', động từ 'pouvoir' và giới từ vị trí.
+00:07:23,707 --> 00:07:53,707
+Phần 3 Viết: Phiếu khách sạn (Ngày/Tháng/Năm) + Thư mời mẫu 58 từ.
 
 26
-00:07:20,821 --> 00:07:27,517
-Pháp: Nếu trời đẹp, bạn có thể đi công viên Luxembourg. Nếu mưa, hãy đi bảo tàng.
-
-27
-00:07:27,517 --> 00:07:49,021
-Câu 1: B · Câu 2: bảo tàng Carnavalet · Câu 3: Hình A · Câu 4: B. Champs-Élysées · Câu 5: phòng 127.
-
-28
-00:07:49,021 --> 00:08:08,101
-Phần 3 Viết: Điền phiếu khách sạn (Ngày/Tháng/Năm) + Thư mời tối thiểu 40 từ.
-
-29
-00:08:08,101 --> 00:08:25,717
-Bài mẫu tiếng Pháp (58 từ): Mời Paul sang Việt Nam & kể các hoạt động.
-
-30
-00:08:25,717 --> 00:08:41,173
-Chúc mừng bạn đã hoàn thành đề DELF A1! Hãy luyện tập trên worksheet ở phần mô tả nhé!
+00:07:53,357 --> 00:08:08,757
+Chúc mừng bạn! Hãy ôn 2 bộ Quizlet và làm bài trên worksheet tương tác ở phần mô tả.
