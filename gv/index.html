@@ -25,7 +25,7 @@ html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
 body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
 button,input,textarea,select{font:inherit;color:inherit}
 img{max-width:100%}
-.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+.wrap{max-width:920px;margin:0 auto;padding:0 16px}
 
 /* ---------- HERO ---------- */
 .hero{position:relative;min-height:370px;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--cine)}
@@ -67,18 +67,18 @@ textarea.inp{resize:vertical;min-height:110px;line-height:1.65;border:2px dotted
 textarea.inp:focus{border-color:var(--y);background:#fff}
 .ro .inp,.ro select,.ro .opt,.ro canvas{pointer-events:none}
 
-.intro-strip{margin:14px 0 0;padding:11px 16px;background:var(--yl);border:1px solid var(--yb);border-radius:14px;font-size:14.2px;color:var(--ink2)}
+.intro-strip{margin:14px 0 0;padding:12px 16px;background:var(--yl);border:1px solid var(--yb);border-radius:14px;font-size:14.2px;color:var(--ink2)}
 
 /* ---------- STICKY NAV ---------- */
 .nav{position:sticky;top:0;z-index:25;background:rgba(239,235,221,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:16px}
 .nav .wrap{display:flex;align-items:center;gap:6px;padding-top:8px;padding-bottom:8px;overflow-x:auto;scrollbar-width:none}
-.nav a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:600 13px/1.2 var(--f-body);padding:6px 11px 6px 6px;border-radius:999px;white-space:nowrap;flex:none;transition:background .2s}
+.nav a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:600 13px/1.2 var(--f-body);padding:6px 10px 6px 6px;border-radius:999px;white-space:nowrap;flex:none;transition:background .2s}
 .nav a:hover,.nav a.cur{background:var(--gl)}
-.nav .dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:400 15px/1 var(--f-big);color:#fff;background:conic-gradient(var(--y) calc(var(--p,0)*1%),#b8c0b2 0);position:relative}
+.nav .dot{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;font:400 14px/1 var(--f-big);color:#fff;background:conic-gradient(var(--y) calc(var(--p,0)*1%),#b8c0b2 0);position:relative}
 .nav .dot::before{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--g)}
 .nav .dot span{position:relative}
 .nav .dot.done::before{background:var(--y)}
-.nav .sep{flex:none;width:14px;border-top:2px dashed #b8c0b2}
+.nav .sep{flex:none;width:10px;border-top:2px dashed #b8c0b2}
 .nav-tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
 .nav .tot{font:700 12px var(--f-body);color:var(--mute);white-space:nowrap}
 .pill-btn{border:1.5px solid var(--gb);background:#fff;color:var(--g);border-radius:999px;padding:5px 11px;font:700 12px/1 var(--f-body);cursor:pointer}
@@ -86,19 +86,19 @@ textarea.inp:focus{border-color:var(--y);background:#fff}
 
 /* ---------- PART BANNER ---------- */
 .part{margin:26px 0 12px;scroll-margin-top:64px}
-.banner{position:relative;height:180px;border-radius:20px 20px 0 0;overflow:hidden;background:var(--g)}
+.banner{position:relative;height:175px;border-radius:20px 20px 0 0;overflow:hidden;background:var(--g)}
 .banner img{width:100%;height:100%;object-fit:cover;object-position:center 60%;transition:transform 6s ease}
 .part:hover .banner img{transform:scale(1.04)}
 .banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,27,38,.86) 10%,rgba(13,27,38,.25) 75%)}
 .banner .bt{position:absolute;z-index:2;left:22px;right:22px;bottom:16px;color:#fff;display:grid;grid-template-columns:auto 1fr auto;column-gap:16px;align-items:end}
-.banner .n{font:400 60px/0.88 var(--f-big);color:var(--y)}
-.banner h2{font:400 clamp(24px,4.5vw,34px)/1.06 var(--f-big);margin:0 0 4px;text-transform:uppercase;letter-spacing:.6px}
+.banner .n{font:400 58px/0.88 var(--f-big);color:var(--y)}
+.banner h2{font:400 clamp(22px,4.2vw,32px)/1.06 var(--f-big);margin:0 0 4px;text-transform:uppercase;letter-spacing:.6px}
 .banner .m{font:600 12px/1.35 var(--f-body);letter-spacing:1px;opacity:.92;text-transform:uppercase}
 .pscore{font:400 26px/1 var(--f-big);color:var(--y);display:none}
 body.gv.res .pscore,body.open.res .pscore{display:block}
-.pbody{background:var(--card);border-radius:0 0 20px 20px;padding:12px 24px 24px;box-shadow:0 10px 30px rgba(var(--sh),.08)}
+.pbody{background:var(--card);border-radius:0 0 20px 20px;padding:14px 24px 24px;box-shadow:0 10px 30px rgba(var(--sh),.08)}
 
-/* ---------- TEACHER GUIDE & BILINGUAL EN/VI ---------- */
+/* ---------- GLOBAL BILINGUAL MODE (FR-EN / FR-VI / BOTH / OFF) ---------- */
 .gvnote{display:none;margin:10px 0 14px;padding:12px 16px;border-radius:12px;background:#fff6e0;border-left:5px solid #d99b26;font-size:14px}
 body.gv .gvnote:not(:empty){display:block}
 .gvnote>b:first-child{display:block;font:800 11px var(--f-body);letter-spacing:1.4px;text-transform:uppercase;color:#8a5a00;margin-bottom:4px}
@@ -107,6 +107,7 @@ body.gv .gvnote:not(:empty){display:block}
 .t-en,.t-vi{display:block;margin-top:3px}
 body.lang-en .t-vi{display:none}
 body.lang-vi .t-en{display:none}
+body.lang-off .t-en, body.lang-off .t-vi, body.lang-off .en-help, body.lang-off .q-en{display:none}
 
 /* ---------- EXERCISE BLOCK ---------- */
 .ex-head{margin:24px 0 12px;padding-top:18px;border-top:2px solid var(--gb)}
@@ -116,10 +117,9 @@ body.lang-vi .t-en{display:none}
 .ex-pts{font:700 12px var(--f-body);background:var(--yl);color:var(--yd);padding:3px 10px;border-radius:999px}
 .exd{margin:6px 0 8px;font:500 15px/1.55 var(--f-body);color:var(--ink)}
 
-/* ---------- ENGLISH HELPER ---------- */
+/* ---------- BILINGUAL HELPER ---------- */
 .en-help{margin:6px 0 10px;padding:8px 12px;border-left:4px solid var(--g);background:var(--gl);border-radius:0 10px 10px 0;font-size:13.8px;color:var(--ink2);line-height:1.5}
 .en-help b{color:var(--g);font-size:11px;letter-spacing:.8px;text-transform:uppercase;margin-right:6px}
-body.hide-en .en-help, body.hide-en .q-en{display:none}
 .q-en{display:block;font:500 13.5px/1.45 var(--f-body);color:var(--g);margin-top:3px}
 
 /* ---------- EMBEDDED AUDIO BOX ---------- */
@@ -130,8 +130,8 @@ body.hide-en .en-help, body.hide-en .q-en{display:none}
 .aud-btn.active{background:var(--y);color:#fff;border-color:var(--y)}
 .transcript{display:none;margin-top:10px;padding:10px 12px;background:#fff;border-radius:10px;border:1px dashed var(--gb);font-size:14px;line-height:1.6}
 .transcript.open{display:block}
-.transcript .fr{color:var(--ink);font-weight:500;margin-bottom:4px}
-.transcript .en{color:var(--mute);font-size:13px;font-style:italic}
+.transcript .fr{color:var(--ink);font-weight:600;margin-bottom:4px}
+.transcript .en{color:var(--ink2);font-size:13.5px}
 .tr-wrap{display:none}
 body.open .tr-wrap, body.gv .tr-wrap{display:inline-block}
 
@@ -194,9 +194,23 @@ body.gv.showans .sol-btn, body.open.showans .sol-btn{display:inline-block}
 
 /* ---------- ANSWER BOX ---------- */
 .ans{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--okl);border-left:5px solid var(--ok);font-size:14.2px;color:var(--ink)}
-.ans::before{content:"ANSWER & HINT";display:block;font:800 10.5px var(--f-body);letter-spacing:1.4px;color:var(--ok);margin-bottom:3px}
+.ans::before{content:"ANSWER & DETAILED TRANSLATION";display:block;font:800 10.5px var(--f-body);letter-spacing:1.4px;color:var(--ok);margin-bottom:3px}
 body.gv.showans .ans,body.open.showans .ans{display:block}
 body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
+
+/* ---------- PART 4: MIND-MAP, VERBS & QUIZLET BACK-DRILLING ---------- */
+.mindmap-box{margin:12px 0 20px;background:#fbfaf5;border:1.5px solid var(--line);border-radius:16px;padding:14px;overflow-x:auto}
+.verb-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin:12px 0 20px}
+.verb-card{background:#fbfaf5;border:1.5px solid var(--gb);border-radius:14px;padding:12px 14px;font-size:13.5px}
+.verb-card h4{margin:0 0 6px;font:800 15px var(--f-body);color:var(--r)}
+.verb-card small{color:var(--mute);display:block;margin-bottom:6px;font-weight:600}
+.bd-list{display:grid;gap:10px;margin:12px 0}
+.bd-card{border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;background:#fff;cursor:pointer;transition:border-color .15s,background .15s}
+.bd-card:hover{border-color:var(--y);background:#fffdf8}
+.bd-fr{font:700 15px var(--f-body);color:var(--ink)}
+.bd-tr{margin-top:6px;font-size:13.8px;color:var(--ink2);display:none;border-top:1px dashed var(--line);padding-top:6px}
+.bd-card.open .bd-tr{display:block}
+.quizlet-box{margin-top:18px;padding:18px;border-radius:16px;background:linear-gradient(135deg,#eef4f8,#faefdd);border:2px solid var(--g);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
 
 /* ---------- ACTIONS & MODALS ---------- */
 .actions{margin:28px 0 44px}
@@ -204,7 +218,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
 .actions h3{font:400 30px/1.1 var(--f-big);margin:0 0 6px;text-transform:uppercase}
 .actions p{margin:0 0 16px;color:var(--mute);font-size:14.5px}
 .row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
-.b{border:0;border-radius:12px;padding:11px 18px;font:700 14.5px/1 var(--f-body);cursor:pointer;background:var(--gl);color:var(--g);transition:transform .15s,box-shadow .2s}
+.b{border:0;border-radius:12px;padding:11px 18px;font:700 14.5px/1 var(--f-body);cursor:pointer;background:var(--gl);color:var(--g);transition:transform .15s,box-shadow .2s;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
 .b:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(var(--sh),.15)}
 .b.pri{background:var(--g);color:#fff}
 .b.ok{background:var(--ok);color:#fff}
@@ -246,8 +260,8 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div class="tt">
       <span class="kick">DELF A1 TOUT PUBLIC · TEACHER EDITION</span>
       <h1>DELF A1 Tout Public · Sujet Démo</h1>
-      <div class="au">Interactive French Exam Worksheet · Listening, Reading &amp; Writing</div>
-      <div class="meta">France Éducation International · 3 Collective Sections · 75 Points</div>
+      <div class="au">Interactive French Exam · FR–EN &amp; FR–VI Bilingual Guide</div>
+      <div class="meta">France Éducation International · 3 Exam Sections + Vocab Mind-Map &amp; Back-Drilling</div>
     </div>
     <div class="badge-box">
       <div class="big">A1</div>
@@ -263,7 +277,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div><label for="fG">Team / Note</label><input class="inp" id="fG" placeholder="e.g. Group A"></div>
   </div>
   <div class="intro-strip">
-    <strong>How to use:</strong> Listen directly to the embedded official DELF A1 MP3 recordings below, answer each question, and toggle <em>EN Helpers</em> anytime for English support.
+    <strong>Tip:</strong> Switch between <strong>FR+EN</strong>, <strong>FR+VI</strong>, or <strong>FR+EN+VI</strong> in the sticky bar below. Study <strong>Part 4 (Vocab Mind-Map, Verbs &amp; Back-Drilling)</strong> before taking the test!
   </div>
 </section>
 
@@ -274,9 +288,11 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <a href="#p2" data-pi="1"><span class="dot" id="dot1"><span>2</span></span> Reading</a>
     <span class="sep"></span>
     <a href="#p3" data-pi="2"><span class="dot" id="dot2"><span>3</span></span> Writing</a>
+    <span class="sep"></span>
+    <a href="#p4" data-pi="3"><span class="dot" id="dot3"><span>4</span></span> Vocab &amp; Quizlet</a>
     <div class="nav-tools">
       <span class="tot" id="tot">Done 0%</span>
-      <button type="button" class="pill-btn on" id="btnEn" onclick="toggleEn()">EN Helpers: ON</button>
+      <button type="button" class="pill-btn on" id="btnLang" onclick="cycleLang()">🌐 FR+EN+VI</button>
     </div>
   </div>
 </nav>
@@ -298,13 +314,19 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
   </div>
   <div class="pbody">
     <div class="gvnote" data-gn="p1"></div>
-    <div class="en-help"><b>🇬🇧 Exam Tip:</b> In the real DELF A1 exam, you hear each official recording <strong>twice</strong> with 30 seconds to read and 30 seconds to answer.</div>
+    <div class="en-help">
+      <span class="t-en">🇬🇧 <b>Exam Tip:</b> Listen to each official FEI MP3 twice (30s to read, 30s to answer).</span>
+      <span class="t-vi">🇻🇳 <b>Mẹo thi:</b> Nghe mỗi file MP3 chính thức 2 lần (30 giây đọc đề, 30 giây trả lời).</span>
+    </div>
 
     <!-- EX 1 -->
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 1 · Message de Solange</h3><span class="ex-pts">4 points</span></div>
       <p class="exd">Votre amie Solange laisse un message sur votre répondeur téléphonique.</p>
-      <div class="en-help"><b>🇬🇧 Context:</b> Your friend Solange leaves a voicemail message on your phone.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Context:</b> Your friend Solange leaves a voicemail message on your phone.</span>
+        <span class="t-vi">🇻🇳 <b>Bối cảnh:</b> Bạn của bạn, Solange, để lại tin nhắn trên hộp thư thoại.</span>
+      </div>
       <div class="aud-box">
         <div class="aud-controls">
           <audio class="aud-file" controls preload="metadata" src="../audio/ex1.mp3"></audio>
@@ -312,13 +334,16 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         </div>
         <div class="transcript">
           <div class="fr">« Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes... Bon, alors à samedi ! »</div>
-          <div class="en">EN: "Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home. You can come around 8 p.m. Oh! Can you bring two baguettes? We also invited Didier and Michelle... They're bringing dessert: an apple tart... Okay, see you Saturday!"</div>
+          <div class="en">
+            <span class="t-en">🇬🇧 "Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home. You can come around 8 p.m. Oh! Can you bring two baguettes? We also invited Didier and Michelle... They're bringing dessert: an apple tart... Okay, see you Saturday!"</span>
+            <span class="t-vi">🇻🇳 "Alô... mình là Solange đây. Mình gọi để xác nhận bữa tối thứ Bảy tại nhà mình. Các bạn có thể đến khoảng 20 giờ. À! Các bạn có thể mang theo hai ổ bánh mì baguette không? Tụi mình cũng mời Didier và Michelle... Họ mang món tráng miệng: một cái bánh táo... Vậy hẹn gặp thứ Bảy nhé!"</span>
+          </div>
         </div>
       </div>
     </div>
 
     <div class="it" data-id="co1_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">Solange vous invite à...<span class="q-en">Solange invites you to...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">Solange vous invite à...<span class="q-en"><span class="t-en">🇬🇧 Solange invites you to...</span><span class="t-vi">🇻🇳 Solange mời bạn đi...</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="co1_1">
         <button type="button" class="opt" data-i="0">A. prendre le petit-déjeuner</button>
         <button type="button" class="opt" data-i="1">B. déjeuner</button>
@@ -328,13 +353,13 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co1_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">Quel jour est le rendez-vous ?<span class="q-en">What day is the get-together?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">Quel jour est le rendez-vous ?<span class="q-en"><span class="t-en">🇬🇧 What day is the get-together?</span><span class="t-vi">🇻🇳 Cuộc hẹn diễn ra vào ngày thứ mấy?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="co1_2" placeholder="Write the day in French...">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="co1_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">À quelle heure est le rendez-vous ?<span class="q-en">What time is the get-together?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">À quelle heure est le rendez-vous ?<span class="q-en"><span class="t-en">🇬🇧 What time is the get-together?</span><span class="t-vi">🇻🇳 Cuộc hẹn vào lúc mấy giờ?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="co1_3">
         <button type="button" class="opt" data-i="0">A. 08:00</button>
         <button type="button" class="opt" data-i="1">B. 12:00</button>
@@ -344,7 +369,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co1_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">Qu’est-ce que vous devez apporter ?<span class="q-en">What do you have to bring?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">Qu’est-ce que vous devez apporter ?<span class="q-en"><span class="t-en">🇬🇧 What do you have to bring?</span><span class="t-vi">🇻🇳 Bạn phải mang theo món gì?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="co1_4" placeholder="Write what you need to bring in French...">
       <div class="ans"></div>
     </div>
@@ -353,7 +378,10 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 2 · Annonce à l'aéroport</h3><span class="ex-pts">5 points</span></div>
       <p class="exd">Vous êtes en France. Vous entendez l’annonce suivante dans un aéroport.</p>
-      <div class="en-help"><b>🇬🇧 Context:</b> You are in France and hear this announcement at an airport.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Context:</b> You are in France and hear this announcement at an airport.</span>
+        <span class="t-vi">🇻🇳 <b>Bối cảnh:</b> Bạn đang ở Pháp và nghe thông báo sau tại sân bay.</span>
+      </div>
       <div class="aud-box">
         <div class="aud-controls">
           <audio class="aud-file" controls preload="metadata" src="../audio/ex2.mp3"></audio>
@@ -361,13 +389,16 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         </div>
         <div class="transcript">
           <div class="fr">« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. Nous invitons tous les passagers à se présenter porte 28. Nous vous remercions de voyager sur la compagnie Air France et nous vous souhaitons un bon voyage. »</div>
-          <div class="en">EN: "Flight AF335 departing from Paris to Nice will depart at 15:40. We invite all passengers to go to gate 28. Thank you for flying with Air France and we wish you a pleasant journey."</div>
+          <div class="en">
+            <span class="t-en">🇬🇧 "Flight AF335 departing from Paris to Nice will depart at 15:40. We invite all passengers to go to gate 28. Thank you for flying Air France and have a pleasant journey."</span>
+            <span class="t-vi">🇻🇳 "Chuyến bay AF335 khởi hành từ Paris đi Nice sẽ cất cánh lúc 15 giờ 40. Kính mời tất cả hành khách có mặt tại cửa số 28. Xin cảm ơn quý khách đã bay cùng Air France và chúc quý khách chuyến đi tốt đẹp."</span>
+          </div>
         </div>
       </div>
     </div>
 
     <div class="it" data-id="co2_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">Quel est le numéro du vol ?<span class="q-en">What is the flight number?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">Quel est le numéro du vol ?<span class="q-en"><span class="t-en">🇬🇧 What is the flight number?</span><span class="t-vi">🇻🇳 Số hiệu chuyến bay là gì?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="co2_1">
         <button type="button" class="opt" data-i="0">A. AF335</button>
         <button type="button" class="opt" data-i="1">B. AR315</button>
@@ -377,7 +408,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co2_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">L’avion part de…<span class="q-en">The plane departs from...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">L’avion part de…<span class="q-en"><span class="t-en">🇬🇧 The plane departs from...</span><span class="t-vi">🇻🇳 Máy bay khởi hành từ...</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="co2_2">
         <button type="button" class="opt" data-i="0">A. Lille</button>
         <button type="button" class="opt" data-i="1">B. Nice</button>
@@ -387,13 +418,13 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co2_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">À quelle heure est le vol ?<span class="q-en">What time is the flight?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">À quelle heure est le vol ?<span class="q-en"><span class="t-en">🇬🇧 What time is the flight?</span><span class="t-vi">🇻🇳 Chuyến bay cất cánh lúc mấy giờ?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="co2_3" placeholder="e.g. 15h40">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="co2_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">Où doivent aller les passagers ?<span class="q-en">Where must the passengers go?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">Où doivent aller les passagers ?<span class="q-en"><span class="t-en">🇬🇧 Where must the passengers go?</span><span class="t-vi">🇻🇳 Hành khách phải đi tới đâu?</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <input class="inp" data-k="co2_4" placeholder="e.g. Porte ...">
       <div class="ans"></div>
     </div>
@@ -402,7 +433,10 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 3 · Programme de la journée</h3><span class="ex-pts">6 points</span></div>
       <p class="exd">Vous travaillez en France. Votre assistant vous laisse un message sur votre répondeur téléphonique.</p>
-      <div class="en-help"><b>🇬🇧 Context:</b> You work in France. Your assistant leaves a voicemail reminding you of tomorrow's schedule.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Context:</b> You work in France. Your assistant leaves a voicemail reminding you of tomorrow's schedule.</span>
+        <span class="t-vi">🇻🇳 <b>Bối cảnh:</b> Bạn làm việc ở Pháp. Trợ lý để lại lời nhắn nhắc lịch làm việc ngày mai.</span>
+      </div>
       <div class="aud-box">
         <div class="aud-controls">
           <audio class="aud-file" controls preload="metadata" src="../audio/ex3.mp3"></audio>
@@ -410,13 +444,16 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         </div>
         <div class="transcript">
           <div class="fr">« Bonsoir. Je vous rappelle vos rendez-vous de demain, mardi. À 11 h, vous avez rendez-vous chez le dentiste. À 12 h 30, vous allez déjeuner au Club des Arts avec Madame Seguin. Et à 16 h, vous devez revenir au bureau pour la réunion avec le directeur de l'entreprise Nysol. Bonne soirée ! »</div>
-          <div class="en">EN: "Good evening. I'm reminding you of your appointments for tomorrow, Tuesday. At 11:00, you have a dentist appointment. At 12:30, you're having lunch at the Club des Arts with Mrs. Seguin. And at 4:00 p.m., you must come back to the office for the meeting with the director of Nysol. Have a good evening!"</div>
+          <div class="en">
+            <span class="t-en">🇬🇧 "Good evening. I'm reminding you of tomorrow's appointments, Tuesday. At 11:00, dentist appointment. At 12:30, lunch at Club des Arts with Mrs. Seguin. At 4:00 p.m., return to the office for the Nysol director meeting."</span>
+            <span class="t-vi">🇻🇳 "Chào buổi tối. Tôi nhắc lại các cuộc hẹn ngày mai, thứ Ba. Lúc 11h, hẹn ở phòng khám nha sĩ. Lúc 12h30, ăn trưa tại Club des Arts với bà Seguin. Lúc 16h, quay lại văn phòng họp với giám đốc công ty Nysol."</span>
+          </div>
         </div>
       </div>
     </div>
 
     <div class="it" data-id="co3_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">C’est le programme de la journée de…<span class="q-en">This is the schedule for...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">C’est le programme de la journée de…<span class="q-en"><span class="t-en">🇬🇧 This is the schedule for...</span><span class="t-vi">🇻🇳 Đây là lịch trình của ngày thứ mấy?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="co3_1">
         <button type="button" class="opt" data-i="0">A. lundi</button>
         <button type="button" class="opt" data-i="1">B. mardi</button>
@@ -426,7 +463,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co3_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">À 11 h, vous avez rendez-vous…<span class="q-en">At 11:00, you have an appointment...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">À 11 h, vous avez rendez-vous…<span class="q-en"><span class="t-en">🇬🇧 At 11:00, you have an appointment...</span><span class="t-vi">🇻🇳 Lúc 11h, bạn có hẹn ở đâu?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="co3_2">
         <button type="button" class="opt" data-i="0">A. au bureau</button>
         <button type="button" class="opt" data-i="1">B. chez le dentiste</button>
@@ -436,13 +473,13 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co3_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">Où déjeunez-vous ?<span class="q-en">Where are you having lunch?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">Où déjeunez-vous ?<span class="q-en"><span class="t-en">🇬🇧 Where are you having lunch?</span><span class="t-vi">🇻🇳 Bạn ăn trưa ở đâu?</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <input class="inp" data-k="co3_3" placeholder="Write the place name...">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="co3_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">À quelle heure est votre réunion avec l’entreprise Nysol ?<span class="q-en">What time is your meeting with Nysol?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">À quelle heure est votre réunion avec l’entreprise Nysol ?<span class="q-en"><span class="t-en">🇬🇧 What time is your meeting with Nysol?</span><span class="t-vi">🇻🇳 Cuộc họp với công ty Nysol lúc mấy giờ?</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <input class="inp" data-k="co3_4" placeholder="e.g. 16 h">
       <div class="ans"></div>
     </div>
@@ -451,7 +488,10 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 4 · Cinq situations (Images A–F)</h3><span class="ex-pts">10 points</span></div>
       <p class="exd">Vous allez entendre cinq petits dialogues correspondant à cinq situations différentes. Notez, sous chaque image, le numéro du dialogue qui correspond. Attention, il y a six images (A, B, C, D, E et F) mais seulement cinq dialogues.</p>
-      <div class="en-help"><b>🇬🇧 Context:</b> Listen to the 5 official dialogues and match each image (A–F) to Situation n° 1–5. One image is unused.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Context:</b> Listen to the 5 official dialogues and match each image (A–F) to Situation n° 1–5 (1 image is unused).</span>
+        <span class="t-vi">🇻🇳 <b>Bối cảnh:</b> Nghe 5 đoạn hội thoại và nối với 5/6 bức tranh A–F (có 1 bức tranh thừa).</span>
+      </div>
       <div class="aud-box">
         <div class="aud-controls">
           <audio class="aud-file" controls preload="metadata" src="../audio/ex4.mp3"></audio>
@@ -460,7 +500,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="co4_all">
-      <div class="q"><span class="qn">★</span><div class="qtxt">Associez chaque image au numéro de dialogue.<span class="q-en">Match each image to its dialogue number.</span></div><span class="pts">10 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">★</span><div class="qtxt">Associez chaque image au numéro de dialogue.<span class="q-en"><span class="t-en">🇬🇧 Match each image to its dialogue number.</span><span class="t-vi">🇻🇳 Nối mỗi hình với số thứ tự hội thoại tương ứng.</span></span></div><span class="pts">10 pts</span><span class="score"></span></div>
       <img class="qimg" src="../img/co-ex4-images.png" alt="Six situations A to F">
       <div class="match-grid">
         <div class="match-card"><b>Image A</b><select data-m="A"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
@@ -503,11 +543,14 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         Si vous êtes intéressé, appelez-moi au <strong>06 45 08 52 49</strong>.<br>
         <div style="text-align:right;font-weight:700;margin-top:6px">Anna Lemaître</div>
       </div>
-      <div class="en-help"><b>🇬🇧 Translation:</b> "Hello, I am looking for someone to babysit my children aged 1 and 7. Must be available Thursday, Friday, and Saturday evenings after 5 p.m. Must live in central Limoges or have a car. Pay: €45 per evening. Experience with children preferred. Call 06 45 08 52 49."</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Translation:</b> "Hello, I am looking for someone to babysit my children aged 1 and 7. Must be available Thu, Fri, and Sat evenings after 5 p.m. Must live in central Limoges or have a car. Pay: €45/evening. Experience preferred. Call 06 45 08 52 49."</span>
+        <span class="t-vi">🇻🇳 <b>Dịch:</b> "Xin chào, tôi tìm người trông các con (1 và 7 tuổi). Cần rảnh vào tối thứ 5, 6, 7 sau 17h. Sống ở trung tâm Limoges hoặc có ô tô. Thù lao: 45 €/tối. Ưu tiên có kinh nghiệm. Gọi 06 45 08 52 49."</span>
+      </div>
     </div>
 
     <div class="it" data-id="ce1_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">Cette annonce concerne quel travail ?<span class="q-en">What job is this ad about?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">Cette annonce concerne quel travail ?<span class="q-en"><span class="t-en">🇬🇧 What job is this ad about?</span><span class="t-vi">🇻🇳 Thông báo này nói về công việc nào?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <img class="qimg" src="../img/ce-ex1-q1.png" alt="Job options A B C">
       <div class="opts" data-k="ce1_1">
         <button type="button" class="opt" data-i="0">Image A</button>
@@ -518,7 +561,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce1_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">Quel jour devez-vous travailler ?<span class="q-en">Which day must you work?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">Quel jour devez-vous travailler ?<span class="q-en"><span class="t-en">🇬🇧 Which day must you work?</span><span class="t-vi">🇻🇳 Bạn phải làm việc vào ngày nào?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="ce1_2">
         <button type="button" class="opt" data-i="0">A. Le lundi</button>
         <button type="button" class="opt" data-i="1">B. Le mercredi</button>
@@ -528,7 +571,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce1_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">Il faut être disponible...<span class="q-en">You must be available...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">Il faut être disponible...<span class="q-en"><span class="t-en">🇬🇧 You must be available...</span><span class="t-vi">🇻🇳 Cần phải rảnh vào...</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="ce1_3">
         <button type="button" class="opt" data-i="0">A. le matin</button>
         <button type="button" class="opt" data-i="1">B. le midi</button>
@@ -538,13 +581,13 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce1_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">Combien est-on payé pour une soirée ?<span class="q-en">How much are you paid for one evening?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">Combien est-on payé pour une soirée ?<span class="q-en"><span class="t-en">🇬🇧 How much are you paid for one evening?</span><span class="t-vi">🇻🇳 Một buổi tối được trả bao nhiêu tiền?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce1_4" placeholder="e.g. 45 €">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce1_5">
-      <div class="q"><span class="qn">5</span><div class="qtxt">Si vous êtes intéressé par l’annonce, que devez-vous faire ?<span class="q-en">If interested, what should you do?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">5</span><div class="qtxt">Si vous êtes intéressé par l’annonce, que devez-vous faire ?<span class="q-en"><span class="t-en">🇬🇧 If interested, what should you do?</span><span class="t-vi">🇻🇳 Nếu quan tâm, bạn phải làm gì?</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <input class="inp" data-k="ce1_5" placeholder="Write the action + phone number...">
       <div class="ans"></div>
     </div>
@@ -562,11 +605,14 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         – du lundi au vendredi : 8 h - 12 h<br>
         – le samedi : 8 h - 19 h
       </div>
-      <div class="en-help"><b>🇬🇧 Translation:</b> 1st floor: children's books, newspapers. 2nd floor: adult books, study room, internet room, cafeteria. Directions from stairs: walk to reception (accueil), turn left; internet room is the 2nd room after the restrooms, on the left. Hours: Mon–Fri 8am–12pm; Sat 8am–7pm.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Translation:</b> 1st floor: children's books, newspapers. 2nd floor: adult books, study room, internet room, cafeteria. Directions from stairs: walk to reception, turn left; internet room is the 2nd room after restrooms, on the left. Hours: Mon–Fri 8am–12pm; Sat 8am–7pm.</span>
+        <span class="t-vi">🇻🇳 <b>Dịch:</b> Tầng 1: sách trẻ em, báo. Tầng 2: sách người lớn, phòng làm việc, phòng internet, quán cà phê. Chỉ đường từ cầu thang: đi tới quầy lễ tân (accueil), rẽ trái; phòng internet là phòng thứ 2 sau nhà vệ sinh, bên trái. Giờ mở cửa: T2–T6: 8h–12h; T7: 8h–19h.</span>
+      </div>
     </div>
 
     <div class="it" data-id="ce2_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">Les livres pour enfants sont...<span class="q-en">Children's books are...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">Les livres pour enfants sont...<span class="q-en"><span class="t-en">🇬🇧 Children's books are...</span><span class="t-vi">🇻🇳 Sách thiếu nhi nằm ở đâu?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="ce2_1">
         <button type="button" class="opt" data-i="0">A. au premier étage, avec les journaux.</button>
         <button type="button" class="opt" data-i="1">B. au deuxième étage, à côté des toilettes.</button>
@@ -576,7 +622,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce2_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">Dans la bibliothèque, il y a…<span class="q-en">In the library, there is...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">Dans la bibliothèque, il y a…<span class="q-en"><span class="t-en">🇬🇧 In the library, there is...</span><span class="t-vi">🇻🇳 Trong thư viện có gì?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <div class="opts" data-k="ce2_2">
         <button type="button" class="opt" data-i="0">A. une cafétéria.</button>
         <button type="button" class="opt" data-i="1">B. une salle de cinéma.</button>
@@ -586,7 +632,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce2_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">Dessinez, sur le plan, le chemin pour aller à la salle Internet. Marquez d’une croix (X) où se trouve la salle Internet.<span class="q-en">Draw the path from the stairs to the Internet room and mark X.</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">Dessinez, sur le plan, le chemin pour aller à la salle Internet. Marquez d’une croix (X) où se trouve la salle Internet.<span class="q-en"><span class="t-en">🇬🇧 Draw the path from the stairs to the Internet room and mark X.</span><span class="t-vi">🇻🇳 Vẽ đường đi từ cầu thang tới phòng Internet và đánh dấu X.</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <div class="plan-wrap" id="planWrap">
         <img src="../img/ce-ex2-plan.png" alt="Library floor plan" id="planImg">
         <canvas id="planCanvas"></canvas>
@@ -599,13 +645,13 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce2_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">À quelle heure la bibliothèque ouvre-t-elle le matin ?<span class="q-en">What time does the library open in the morning?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">À quelle heure la bibliothèque ouvre-t-elle le matin ?<span class="q-en"><span class="t-en">🇬🇧 What time does the library open in the morning?</span><span class="t-vi">🇻🇳 Thư viện mở cửa lúc mấy giờ sáng?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce2_4" placeholder="e.g. 8 h">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce2_5">
-      <div class="q"><span class="qn">5</span><div class="qtxt">Quel jour est-ce que la bibliothèque est ouverte l’après-midi ?<span class="q-en">Which day is the library open in the afternoon?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">5</span><div class="qtxt">Quel jour est-ce que la bibliothèque est ouverte l’après-midi ?<span class="q-en"><span class="t-en">🇬🇧 Which day is the library open in the afternoon?</span><span class="t-vi">🇻🇳 Ngày nào thư viện mở cửa vào buổi chiều?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce2_5" placeholder="Write the day in French...">
       <div class="ans"></div>
     </div>
@@ -621,35 +667,38 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         <div class="ad-card"><h4>Annonce 4</h4>URGENT ! Jeune homme cherche un / une professeur(e) de danse pour apprendre la valse avant la date du mariage, le 30 mai. Tel : 06 89 64 53 20.</div>
         <div class="ad-card"><h4>Annonce 5</h4>Le club de football de Briançon recherche un joueur (15-17 ans) du 1er septembre au 30 février. Contacter Michel au 04 92 21 43 28.</div>
       </div>
-      <div class="en-help"><b>🇬🇧 Vocab Clues:</b> <em>vendeur de chaussures</em> = shoe salesperson · <em>serveurs</em> = waiters · <em>médecin</em> = doctor · <em>mariage</em> = wedding.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Vocab:</b> <em>vendeur de chaussures</em> = shoe salesperson · <em>serveurs</em> = waiters · <em>médecin</em> = doctor · <em>mariage</em> = wedding.</span>
+        <span class="t-vi">🇻🇳 <b>Từ vựng:</b> <em>vendeur de chaussures</em> = nhân viên bán giày · <em>serveurs</em> = bồi bàn · <em>médecin</em> = bác sĩ · <em>mariage</em> = đám cưới.</span>
+      </div>
     </div>
 
     <div class="it" data-id="ce3_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">Qui propose un travail de serveur ?<span class="q-en">Who is offering a job as a waiter?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">Qui propose un travail de serveur ?<span class="q-en"><span class="t-en">🇬🇧 Who is offering a waiter job?</span><span class="t-vi">🇻🇳 Ai tuyển nhân viên phục vụ bàn?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce3_1" placeholder="Write the name of the place...">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce3_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">Le docteur offre un travail pour combien de temps ?<span class="q-en">For how long is the doctor offering a job?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">Le docteur offre un travail pour combien de temps ?<span class="q-en"><span class="t-en">🇬🇧 For how long is the doctor offering a job?</span><span class="t-vi">🇻🇳 Bác sĩ tuyển người trong bao lâu?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce3_2" placeholder="e.g. 3 semaines">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce3_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">Quelle est la date du mariage ?<span class="q-en">What is the date of the wedding?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">Quelle est la date du mariage ?<span class="q-en"><span class="t-en">🇬🇧 What is the date of the wedding?</span><span class="t-vi">🇻🇳 Ngày cưới là ngày nào?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce3_3" placeholder="e.g. le 30 mai">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce3_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">Quand commence le travail à « Sport plus » ?<span class="q-en">When does the job at "Sport plus" start?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">Quand commence le travail à « Sport plus » ?<span class="q-en"><span class="t-en">🇬🇧 When does the job at "Sport plus" start?</span><span class="t-vi">🇻🇳 Công việc ở "Sport plus" bắt đầu khi nào?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce3_4" placeholder="e.g. en octobre">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce3_5">
-      <div class="q"><span class="qn">5</span><div class="qtxt">Michel travaille…<span class="q-en">Michel works...</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">5</span><div class="qtxt">Michel travaille…<span class="q-en"><span class="t-en">🇬🇧 Michel works...</span><span class="t-vi">🇻🇳 Michel làm việc ở đâu?</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <div class="opts" data-k="ce3_5">
         <button type="button" class="opt" data-i="0">A. dans un restaurant.</button>
         <button type="button" class="opt" data-i="1">B. dans un club de sport.</button>
@@ -669,11 +718,14 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
         Au restaurant Paris Musical, près des Champs Élysées, vous pouvez voir des spectacles et manger pour 21 €.<br>
         Réservez vos billets dans le bureau 127 de l’université, du lundi au vendredi (10 h - 18 h).
       </div>
-      <div class="en-help"><b>🇬🇧 Translation:</b> If nice weather: afternoon at Luxembourg Garden, evening boat tour to Eiffel Tower. If it rains: visit Carnavalet Museum and end with a play at Comédie-Française. At Paris Musical restaurant (near Champs-Élysées): shows + meal for €21. Book in office 127 at university, Mon–Fri 10am–6pm.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Translation:</b> Nice weather: afternoon at Luxembourg Garden, evening boat tour to Eiffel Tower. Rain: visit Carnavalet Museum, end with a play at Comédie-Française. Paris Musical restaurant (near Champs-Élysées): shows + meal €21. Book in office 127, Mon–Fri 10am–6pm.</span>
+        <span class="t-vi">🇻🇳 <b>Dịch:</b> Trời đẹp: chiều đi vườn Luxembourg, tối đi thuyền tới tháp Eiffel. Trời mưa: thăm bảo tàng Carnavalet, tối xem kịch tại Comédie-Française. Nhà hàng Paris Musical (gần Champs-Élysées): xem diễn + ăn giá 21 €. Đặt vé tại phòng 127, T2–T6 (10h–18h).</span>
+      </div>
     </div>
 
     <div class="it" data-id="ce4_1">
-      <div class="q"><span class="qn">1</span><div class="qtxt">L’après-midi, s’il y a du soleil, dans l’article on vous conseille...<span class="q-en">In the afternoon, if sunny, the article advises you...</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">1</span><div class="qtxt">L’après-midi, s’il y a du soleil, dans l’article on vous conseille...<span class="q-en"><span class="t-en">🇬🇧 In the afternoon, if sunny, the article advises you...</span><span class="t-vi">🇻🇳 Buổi chiều, nếu trời nắng, bài viết khuyên bạn...</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <div class="opts" data-k="ce4_1">
         <button type="button" class="opt" data-i="0">A. de visiter un musée.</button>
         <button type="button" class="opt" data-i="1">B. d’aller dans un parc.</button>
@@ -683,13 +735,13 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce4_2">
-      <div class="q"><span class="qn">2</span><div class="qtxt">Quel musée on vous conseille de visiter s’il pleut ?<span class="q-en">Which museum do they recommend if it rains?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">2</span><div class="qtxt">Quel musée on vous conseille de visiter s’il pleut ?<span class="q-en"><span class="t-en">🇬🇧 Which museum do they recommend if it rains?</span><span class="t-vi">🇻🇳 Nếu trời mưa, bạn được khuyên thăm bảo tàng nào?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce4_2" placeholder="Write the museum name...">
       <div class="ans"></div>
     </div>
 
     <div class="it" data-id="ce4_3">
-      <div class="q"><span class="qn">3</span><div class="qtxt">Le soir, s’il ne fait pas beau, on vous propose...<span class="q-en">In the evening, if bad weather, they suggest...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">3</span><div class="qtxt">Le soir, s’il ne fait pas beau, on vous propose...<span class="q-en"><span class="t-en">🇬🇧 In the evening, if bad weather, they suggest...</span><span class="t-vi">🇻🇳 Buổi tối, nếu trời không đẹp, họ gợi ý...</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <img class="qimg" src="../img/ce-ex4-q3.png" alt="Evening activities A B C">
       <div class="opts" data-k="ce4_3">
         <button type="button" class="opt" data-i="0">Image A</button>
@@ -700,7 +752,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce4_4">
-      <div class="q"><span class="qn">4</span><div class="qtxt">Le restaurant proposé dans l’article est à côté…<span class="q-en">The suggested restaurant is next to...</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">4</span><div class="qtxt">Le restaurant proposé dans l’article est à côté…<span class="q-en"><span class="t-en">🇬🇧 The suggested restaurant is next to...</span><span class="t-vi">🇻🇳 Nhà hàng được giới thiệu nằm cạnh...</span></span></div><span class="pts">2 pts</span><span class="score"></span></div>
       <div class="opts" data-k="ce4_4">
         <button type="button" class="opt" data-i="0">A. de la Tour Eiffel.</button>
         <button type="button" class="opt" data-i="1">B. des Champs-Élysées.</button>
@@ -710,7 +762,7 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
     </div>
 
     <div class="it" data-id="ce4_5">
-      <div class="q"><span class="qn">5</span><div class="qtxt">Où pouvez-vous réserver ?<span class="q-en">Where can you book?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="q"><span class="qn">5</span><div class="qtxt">Où pouvez-vous réserver ?<span class="q-en"><span class="t-en">🇬🇧 Where can you book?</span><span class="t-vi">🇻🇳 Bạn có thể đặt vé ở đâu?</span></span></div><span class="pts">1 pt</span><span class="score"></span></div>
       <input class="inp" data-k="ce4_5" placeholder="Write the office/place...">
       <div class="ans"></div>
     </div>
@@ -734,46 +786,146 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
   <div class="pbody">
     <div class="gvnote" data-gn="p3"></div>
 
-    <!-- WRITING EX 1 -->
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 1 · Formulaire d'hôtel</h3><span class="ex-pts">10 points</span></div>
       <p class="exd">Vous êtes en vacances en France. Vous remplissez ce formulaire dans un hôtel. (1 point par bonne réponse)</p>
-      <div class="en-help"><b>🇬🇧 Tip:</b> French dates use <strong>DD/MM/YYYY</strong> (e.g. 15/08/1998) and French postal codes have 5 digits.</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Tip:</b> French dates use <strong>DD/MM/YYYY</strong> (e.g. 15/08/1998) and French postal codes have 5 digits.</span>
+        <span class="t-vi">🇻🇳 <b>Mẹo:</b> Ngày kiểu Pháp viết <strong>Ngày/Tháng/Năm</strong> (vd: 15/08/1998), mã bưu điện Pháp gồm 5 chữ số.</span>
+      </div>
     </div>
 
     <div class="it" data-id="pe1">
-      <div class="q"><span class="qn">★</span><div class="qtxt">Complétez le formulaire.<span class="q-en">Complete the hotel registration form.</span></div><span class="pts">10 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">★</span><div class="qtxt">Complétez le formulaire.<span class="q-en"><span class="t-en">🇬🇧 Complete the hotel form.</span><span class="t-vi">🇻🇳 Điền đầy đủ phiếu thông tin khách sạn.</span></span></div><span class="pts">10 pts</span><span class="score"></span></div>
       <div class="form-grid">
-        <div class="f-row"><label>Nom (Last Name)</label><small>Pre-filled in exam</small><input class="inp" value="DUPONT (XXXXXXXX)" disabled></div>
-        <div class="f-row"><label>Prénom (First Name)</label><small>Your given name</small><input class="inp" data-f="prenom" placeholder="e.g. Alex"></div>
-        <div class="f-row"><label>Date de naissance (Date of birth)</label><small>DD/MM/YYYY</small><input class="inp" data-f="dob" placeholder="e.g. 14/05/1999"></div>
-        <div class="f-row"><label>Nationalité (Nationality)</label><small>In French (feminine form)</small><input class="inp" data-f="nat" placeholder="e.g. américaine / vietnamienne"></div>
+        <div class="f-row"><label>Nom (Last Name / Họ)</label><small>Pre-filled in exam</small><input class="inp" value="DUPONT (XXXXXXXX)" disabled></div>
+        <div class="f-row"><label>Prénom (First Name / Tên)</label><small>Your given name</small><input class="inp" data-f="prenom" placeholder="e.g. Alex"></div>
+        <div class="f-row"><label>Date de naissance (DOB / Ngày sinh)</label><small>DD/MM/YYYY</small><input class="inp" data-f="dob" placeholder="e.g. 14/05/1999"></div>
+        <div class="f-row"><label>Nationalité (Nationality / Quốc tịch)</label><small>Feminine form in French</small><input class="inp" data-f="nat" placeholder="e.g. américaine / vietnamienne"></div>
         <div class="f-row"><label>Courriel (Email)</label><small>E-mail address</small><input class="inp" data-f="email" placeholder="e.g. alex@email.com"></div>
-        <div class="f-row"><label>Adresse (Street address)</label><small>Number + street name</small><input class="inp" data-f="addr" placeholder="e.g. 12 rue Victor Hugo"></div>
-        <div class="f-row"><label>Code postal (Postal code)</label><small>5 digits in France</small><input class="inp" data-f="zip" placeholder="e.g. 75005"></div>
-        <div class="f-row"><label>Pays (Country)</label><small>In French</small><input class="inp" data-f="pays" placeholder="e.g. États-Unis / France"></div>
-        <div class="f-row"><label>Téléphone (Phone)</label><small>10 digits in France</small><input class="inp" data-f="tel" placeholder="e.g. 06 12 34 56 78"></div>
-        <div class="f-row"><label>Profession (Occupation)</label><small>No article needed</small><input class="inp" data-f="prof" placeholder="e.g. Étudiant"></div>
-        <div class="f-row"><label>Date (Today's date)</label><small>DD/MM/YYYY</small><input class="inp" data-f="date" placeholder="e.g. 01/12/2026"></div>
+        <div class="f-row"><label>Adresse (Address / Địa chỉ)</label><small>Number + street name</small><input class="inp" data-f="addr" placeholder="e.g. 12 rue Victor Hugo"></div>
+        <div class="f-row"><label>Code postal (Postal code / Mã bưu điện)</label><small>5 digits in France</small><input class="inp" data-f="zip" placeholder="e.g. 75005"></div>
+        <div class="f-row"><label>Pays (Country / Quốc gia)</label><small>In French</small><input class="inp" data-f="pays" placeholder="e.g. Vietnam / France"></div>
+        <div class="f-row"><label>Téléphone (Phone / SĐT)</label><small>10 digits in France</small><input class="inp" data-f="tel" placeholder="e.g. 06 12 34 56 78"></div>
+        <div class="f-row"><label>Profession (Job / Nghề nghiệp)</label><small>No article needed</small><input class="inp" data-f="prof" placeholder="e.g. Étudiant"></div>
+        <div class="f-row"><label>Date (Today's date / Ngày điền)</label><small>DD/MM/YYYY</small><input class="inp" data-f="date" placeholder="e.g. 01/12/2026"></div>
       </div>
       <div class="ans"></div>
     </div>
 
-    <!-- WRITING EX 2 -->
     <div class="ex-head">
       <div class="ex-title-row"><h3 class="exh">Exercice 2 · Lettre d'invitation</h3><span class="ex-pts">15 points</span></div>
       <p class="exd">Vous écrivez une lettre à un(e) ami(e) français(e) pour l’inviter dans votre pays pendant les vacances. Vous lui parlez des activités que vous pouvez faire ensemble. (<strong>40 mots minimum</strong>)</p>
-      <div class="en-help"><b>🇬🇧 Prompt:</b> Invite a French friend to your country during the holidays and describe activities you can do together (40+ words).</div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>Prompt:</b> Invite a French friend to your country during the holidays and describe activities you can do together (40+ words).</span>
+        <span class="t-vi">🇻🇳 <b>Đề bài:</b> Viết thư mời bạn người Pháp sang nước bạn chơi kỳ nghỉ và kể các hoạt động có thể làm cùng nhau (tối thiểu 40 từ).</span>
+      </div>
     </div>
 
     <div class="it" data-id="pe2">
-      <div class="q"><span class="qn">★</span><div class="qtxt">Rédigez votre lettre (40 mots minimum).<span class="q-en">Write your letter (minimum 40 words).</span></div><span class="pts">15 pts</span><span class="score"></span></div>
+      <div class="q"><span class="qn">★</span><div class="qtxt">Rédigez votre lettre (40 mots minimum).<span class="q-en"><span class="t-en">🇬🇧 Write your letter (minimum 40 words).</span><span class="t-vi">🇻🇳 Viết bức thư của bạn (tối thiểu 40 từ).</span></span></div><span class="pts">15 pts</span><span class="score"></span></div>
       <textarea class="inp" id="pe2Text" data-k="pe2" rows="6" placeholder="Salut Paul,&#10;Comment ça va ? Je t'invite à venir..."></textarea>
       <div class="meter" id="pe2Meter">
         <i><b id="pe2Bar"></b></i>
         <span id="pe2Count">0 / 40 words minimum</span>
       </div>
       <div class="ans"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== PART 4: VOCAB MIND-MAP, VERBS & QUIZLET ==================== -->
+<section class="part" id="p4">
+  <div class="banner">
+    <img src="../img/s01-cover.jpg" alt="Vocab & Quizlet banner">
+    <div class="bt">
+      <div class="n">4</div>
+      <div>
+        <h2>Vocabulaire, Verbes &amp; Quizlet</h2>
+        <div class="m">Visual Mind-Map · Verb Conjugations · Back-Drilling Prep</div>
+      </div>
+      <div class="pscore"></div>
+    </div>
+  </div>
+  <div class="pbody">
+
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">1. Sơ đồ Từ vựng DELF A1 (Visual Mind-Map)</h3><span class="ex-pts">4 Nhóm cốt lõi</span></div>
+      <div class="mindmap-box">
+        <svg viewBox="0 0 860 320" width="100%" style="min-width:640px;display:block;font-family:'Be Vietnam Pro',sans-serif">
+          <line x1="430" y1="160" x2="170" y2="70" stroke="#3F6E8C" stroke-width="3"/>
+          <line x1="430" y1="160" x2="690" y2="70" stroke="#D9663A" stroke-width="3"/>
+          <line x1="430" y1="160" x2="170" y2="250" stroke="#E3A740" stroke-width="3"/>
+          <line x1="430" y1="160" x2="690" y2="250" stroke="#3e7d44" stroke-width="3"/>
+          <rect x="330" y="128" width="200" height="64" rx="16" fill="#1B3346"/>
+          <text x="430" y="156" text-anchor="middle" fill="#E3A740" font-size="16" font-weight="800">DELF A1 DEMO</text>
+          <text x="430" y="177" text-anchor="middle" fill="#fff" font-size="12">Core Vocabulary Map</text>
+          <!-- Branch 1 -->
+          <rect x="20" y="18" width="280" height="106" rx="14" fill="#e6ecf0" stroke="#3F6E8C" stroke-width="2"/>
+          <text x="36" y="42" fill="#3F6E8C" font-size="13" font-weight="800">1. TIME &amp; MEALS (Giờ &amp; Bữa)</text>
+          <text x="36" y="64" fill="#1B3346" font-size="12">• petit-déjeuner / déjeuner / dîner</text>
+          <text x="36" y="83" fill="#1B3346" font-size="12">• le matin / le midi / le soir</text>
+          <text x="36" y="102" fill="#1B3346" font-size="12">• lundi → dimanche · vers 20 h</text>
+          <!-- Branch 2 -->
+          <rect x="560" y="18" width="280" height="106" rx="14" fill="#f9e8e1" stroke="#D9663A" stroke-width="2"/>
+          <text x="576" y="42" fill="#D9663A" font-size="13" font-weight="800">2. TRAVEL &amp; PLACES (Đi lại)</text>
+          <text x="576" y="64" fill="#1B3346" font-size="12">• vol · au départ de · porte 28</text>
+          <text x="576" y="83" fill="#1B3346" font-size="12">• bibliothèque · 1er/2e étage</text>
+          <text x="576" y="102" fill="#1B3346" font-size="12">• accueil · à gauche · après</text>
+          <!-- Branch 3 -->
+          <rect x="20" y="196" width="280" height="106" rx="14" fill="#faefdd" stroke="#E3A740" stroke-width="2"/>
+          <text x="36" y="220" fill="#846125" font-size="13" font-weight="800">3. WORK &amp; PARIS (Việc &amp; Thời tiết)</text>
+          <text x="36" y="242" fill="#1B3346" font-size="12">• serveur · médecin (= docteur)</text>
+          <text x="36" y="261" fill="#1B3346" font-size="12">• s'il fait beau / s'il pleut</text>
+          <text x="36" y="280" fill="#1B3346" font-size="12">• jardin (= parc) · musée · théâtre</text>
+          <!-- Branch 4 -->
+          <rect x="560" y="196" width="280" height="106" rx="14" fill="#e6f3e7" stroke="#3e7d44" stroke-width="2"/>
+          <text x="576" y="220" fill="#3e7d44" font-size="13" font-weight="800">4. FORMS &amp; LETTER (Phiếu &amp; Thư)</text>
+          <text x="576" y="242" fill="#1B3346" font-size="12">• Nom / Prénom / Courriel</text>
+          <text x="576" y="261" fill="#1B3346" font-size="12">• Date de naissance (DD/MM/YYYY)</text>
+          <text x="576" y="280" fill="#1B3346" font-size="12">• Je t'invite à... / Nous pouvons...</text>
+        </svg>
+      </div>
+    </div>
+
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">2. Chia động từ cốt lõi (Core Verbs · Présent)</h3><span class="ex-pts">Must Know</span></div>
+      <div class="verb-grid">
+        <div class="verb-card"><h4>être (to be / thì, là, ở)</h4>je suis · tu es · il/elle est<br>nous sommes · vous êtes · ils sont</div>
+        <div class="verb-card"><h4>avoir (to have / có)</h4>j'ai · tu as · il/elle a<br>nous avons · vous avez · ils ont</div>
+        <div class="verb-card"><h4>pouvoir (can / có thể)</h4>je peux · tu peux · il/elle peut<br>nous pouvons · vous pouvez · ils peuvent</div>
+        <div class="verb-card"><h4>devoir (must / phải)</h4>je dois · tu dois · il/elle doit<br>nous devons · vous devez · ils doivent</div>
+        <div class="verb-card"><h4>aller (to go / đi + Futur proche)</h4>je vais · tu vas · il/elle va<br>nous allons · vous allez · ils vont</div>
+        <div class="verb-card"><h4>inviter / apporter (-er)</h4>j'invite · tu invites · il invite<br>nous invitons · vous invitez</div>
+      </div>
+    </div>
+
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">3. Back-Drilling theo Chunking trong bài</h3><span class="ex-pts">Click to reveal</span></div>
+      <div class="en-help">
+        <span class="t-en">🇬🇧 <b>How to Back-Drill:</b> Read from the last chunk backwards to the full sentence, then click any card to check the English &amp; Vietnamese meaning!</span>
+        <span class="t-vi">🇻🇳 <b>Cách luyện Back-Drilling:</b> Đọc ngược từ cụm cuối câu lên cả câu hoàn chỉnh, bấm vào từng thẻ để xem nghĩa Anh &amp; Việt!</span>
+      </div>
+      <div class="bd-list">
+        <div class="bd-card" onclick="this.classList.toggle('open')"><div class="bd-fr">1. samedi soir → le dîner samedi soir → confirmer le dîner samedi soir</div><div class="bd-tr">🇬🇧 Saturday evening → dinner Saturday evening → confirm dinner Saturday evening<br>🇻🇳 tối thứ Bảy → bữa tối thứ Bảy → xác nhận bữa tối tối thứ Bảy</div></div>
+        <div class="bd-card" onclick="this.classList.toggle('open')"><div class="bd-fr">2. à Nice → à destination de Nice → au départ de Paris et à destination de Nice</div><div class="bd-tr">🇬🇧 to Nice → bound for Nice → departing from Paris and bound for Nice<br>🇻🇳 đến Nice → đi tới Nice → khởi hành từ Paris và đi tới Nice</div></div>
+        <div class="bd-card" onclick="this.classList.toggle('open')"><div class="bd-fr">3. chez le dentiste → rendez-vous chez le dentiste → À 11 h, vous avez rendez-vous chez le dentiste</div><div class="bd-tr">🇬🇧 at the dentist's → appointment at the dentist's → At 11:00, you have a dentist appointment<br>🇻🇳 ở phòng khám nha sĩ → có hẹn ở nha sĩ → Lúc 11h, bạn có hẹn ở phòng khám nha sĩ</div></div>
+        <div class="bd-card" onclick="this.classList.toggle('open')"><div class="bd-fr">4. à gauche → tournez à gauche → marchez jusqu'à l'accueil, puis tournez à gauche</div><div class="bd-tr">🇬🇧 to the left → turn left → walk to reception, then turn left<br>🇻🇳 bên trái → rẽ trái → đi thẳng tới quầy lễ tân, rồi rẽ trái</div></div>
+        <div class="bd-card" onclick="this.classList.toggle('open')"><div class="bd-fr">5. au jardin du Luxembourg → aller au jardin du Luxembourg → S'il fait beau, vous pouvez aller au jardin du Luxembourg</div><div class="bd-tr">🇬🇧 to Luxembourg Garden → go to Luxembourg Garden → If the weather is nice, you can go to Luxembourg Garden<br>🇻🇳 tới vườn Luxembourg → đi vườn Luxembourg → Nếu trời đẹp, bạn có thể đi vườn Luxembourg</div></div>
+        <div class="bd-card" onclick="this.classList.toggle('open')"><div class="bd-fr">6. pendant les vacances → dans mon pays pendant les vacances → Je t'invite à venir dans mon pays pendant les vacances</div><div class="bd-tr">🇬🇧 during the holidays → in my country during the holidays → I invite you to come to my country during the holidays<br>🇻🇳 trong kỳ nghỉ → sang nước mình trong kỳ nghỉ → Mình mời bạn sang nước mình trong kỳ nghỉ</div></div>
+      </div>
+
+      <div class="quizlet-box">
+        <div>
+          <strong style="font-size:17px;color:var(--ink)">🗂️ Quizlet Set: Vocab (Pinhok style), Verbs &amp; 10 Back-Drills</strong><br>
+          <small style="color:var(--ink2)">Copy all 38 cards in 1 click to import directly into <a href="https://quizlet.com/create-set" target="_blank" rel="noopener">quizlet.com/create-set</a>, or study online.</small>
+        </div>
+        <div class="row">
+          <button type="button" class="b pri" data-do="copyQuizlet">📋 Copy 38 Quizlet Cards</button>
+          <a class="b ok" href="https://quizlet.com/create-set" target="_blank" rel="noopener">🚀 Open Quizlet</a>
+        </div>
+      </div>
     </div>
 
   </div>
@@ -830,7 +982,45 @@ body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
 <div class="toast" id="toast"></div>
 
 <script id="wsdef" type="application/json">{"id": "delf-a1-demo", "gv": true}</script>
-<script id="wskey" type="text/plain">V_a70uCba0QSZkChqRUCLu4v1DIRJN21Ko9LY1P5mfzO9iXZYGMXmlC891lsii-UhRGhXd6qQcc2BEkkXIiObVq3KyYuDOohZeSodQI9GF7qP_2nZ0VtUEC2ACeqB2Ts7THN_LGMZvQzDUrAy4DcJPeSRLwZ4E7NiLizvqpnxEVdmW88fzFc84HDoFbd84L05grVuOiLtQWKeMbIDbHuHU-BoAkKHGPUXasJmX4WlSoAmDZgdN_QzZOldY6Qx4aEugomGLTsgOX-7mCLwQv-IA72WW2QAfy0fTq5MFSVYOuIwM2enaCX_HLakJTRzGAdY49Se96kkTclON-kVArfB0ngSY4DfiwraXyRg7TT4LccfmDNRr_3BGgy7Aw-wYnCdvVw5fiD4kGBpzResev7ocnxHIWs8t81aYsG-hhX7kYux9_pzFr0ljzUUJC-4eejJURlylA5WtZ7e3zALgnXkpKaaCe5ctAgWlRNaST_MVlGkQAacfLZFDHrKKjh4ORyf6o20_yFbPN9OBoiOG3VnkgWcrM2OMT8HZC1nDKRwV7-UZxtJmd_4xIrvMgURdnA2oRqOEhMQVDOtnlZYKeLLgYyhLFUHRwidW9ll2wgVQXRl5g0Got5Oo6vgUI3dKuJoavz13uygy59ZEbnJf9TjHCcWDYXGwycBnAPuIXHEOsFRcAQ46Rj4EkalHE-NUGW3JS4kxc7SRmgURPf3-9b0pbgxHYZxig6vwyLMOBvbxz9zQ15tXu3OQR22JPFV8Sc-CksCOG5p8D2k4uogqnIkL1GiF8uysowWv0-GFXXcIU6hf1etoa5m2hQb2l72tFQBQVZuI0Rzz61aKzMTQPNGGYNjzb8wavQe05a7jIu4x-_3b5ml-UtrqlGVmFwyFYozDg-3-75islJEkZ1jqCYx1a4GmNCEmkBCMMr-bFfgrYS4RhmURUNgBtDy3Ycmuw5jdAxu6sl_f3zOpK5mWgkGQVUcGJDeucEi88d52ngqTWTozOdwb30gff3jg1JtBK5hLgxgJR8PlGScTpEMqI88sSQAkgePfOPDE3agikD8J6gTfNAxxKg5kjlX1oad8K7JtXuZJIfCa9wuQ-jc7l1f00uT3EuMiUnJbt8xua2ogrRnh0j0sqHyxqGZdXYqCoQT2v4ZMRz38adrA8gRoS5J1D_yetv5BwdnK-wkk4NpsfOfVvPcTCQ6HwVIO5HH8X8RUx5hLnzX6CKZLZuaaaYOVGjlg3lHxo1L8UQ_jLPcxPiZTE6_DOocr2iKqhyh2WAU7Sk1YGwhxOUoCd2apILUJN19vtnZY0jduU0zHtsCZAxRX8CWqlIS2Xr-DBc7VvpsGKY2mhrHLaGB8mYTGbri3zvZuETwDh7czn19kFcguKb1JlcMJT6SswVXurndd66fWGTymLYLqRLlsGoow9ZNXUTR6RnRc1kJ6qL__Mw1-JE3BxwfoReJAgJzB0IYk4vapDxjF90fwfZwuYLw2La2MC0bnqzsdrH1ZOONNntgQtxv9SHiMFXZ_yyeOkU4lFlKtvdutY8f6VjuKbi1DZRYMJbLb5SUngrdRjoSZ_EyeYrCimThikaAsBirfPiALL4D52AU1mvEAtIqWAprOJTDXZuHML0TgRCCNZDXh-VLaEaJz24BIsa2dWrYPHB52GJDYUaKM9jzOyWlMeCbrrF9diVpxgUeI0N9YeFNz_-mlKfJaWpkdE8Mm4onkcOItnBW9cBGjv9nMxe219VbLwyeoJqBJrTGIAdFeZOgRAXR5aZpPGhRkOkkqnhhAfKFoJIkw-xy8IQZGVbEYdHftdGLrjjFQVrCIzpbOnEos1YEn5DBryvW9vUPFfgBwZzazaMPYtme7DdxUzPWEuLj4TCxeYcuuP1CX0N4a08dVwIYGBo6jXLd6R8zMN852rekCysqZntS95IXQMQETd29sZTMt76akg99NwdGEFphbWZhx7rNMk0FK4FuURBCggWXNc4bMxKfjk9jGm7GK_D2uw3K0BYWn8VMaOt_ZWCSHitxU-3JJpbhxk_RFyGMJSgYqWOoWX7cLCXTBDsOeWsFa3fd_5SV3JGtCB1lLo_kAazf0d-lGJC2K0GCjEVrvN4BmQF-bsaJr3qMxjWIc0lgwkOrwFkq8l7RNSxOK4WhQXOpp_IQh8LIZQPC5LNHjhz2tzHsk3x0AVjC9akxICZyNbWetIctDITSjuvgbh-a6zKUFcB-anABuD0NsCcY4-pFi6W7yInfOt7hhKEUcpAFvM8tjUnszyCqtQsvV-bpL3WAif876nsmVv0zJ1wlxn9A9cX7Mt6Tggg1vvAtBH9RaBZNxXq7YRenrn4ypMCF0IFgfBUup_zmzJ7A6Hek3WoIcXxnuVIPJ-Ia7P--71QWrU5WkQFD3oTgAfip3kZng8TkhhD0oDeGYPqv80HPGAU-pQZ3Cw1t7tkntKaOqFaZ9Axl5Po42-N-P1PlwVw55vaO1znosJHvMJVSQg2g_tGWNP0QZdU8T-rmdVRoWXNXqkDOo1NWDHk_PdoBUme1zcWsc_NzjBhJqjz40eR1Yrh2r3m088GYPTeCaRIVbxgoDXjJkXYpBvUWkePL7ColL4bXWsH9U7fVUmdG9U7uPjvvynuolr5EXJqI2-P2J10Yum3hFgWt946CyLKx3R0MY6tOPewK1FZ8cF9EFdmeCVI5XbCtsEW-i9CzeBrOEfUDQOmSOii7bMonmYKTJ-bIFt66ADjMOOa3b1sQzL0T6-Uz9yUcBV_-WThE2YfpNx1cK8q6BnJFifyPBPC_DjSpg0LCMc3lcBHqiPBaE3J_flucpGD9aQyKaP2jWvC3MEiQhchM_xxcFAVR09lc-OhYmJTZ_Yp5VzKDbT_zAN2lfO-QIMzA97ByUeMKetvdAafZZEeKk85kqRYW67Po9I3Tzf3x_lyk5J9tFhMAAbXBYAYzZ21OOlDdecORzC2zH93JN3zO70XhfXD3Jw36XCemZ8GCGMJdnjhcjsjODq550hPtlsC2rDTYMYxYIojJvmIo7muOZuuRHVRfjMOYwmvAvJZh1wLSkquJ88QlZ36H4WWk8T5QMW5O5EMVz7nmyGMxkbzwoB-AACB3vV5BOBd8RZMib_wgTNGhdFA1t91SkuMdnXRRCUPN5ZMWvXicfAj8v0p4Odvs4hMgJFAAXCeIQ2ZthRQOjU6YSCsV-CC5GRR3YGDHHINqVwxLeIl-PuNBxtVqu1oSahpf47epARvrjDkpqO02PQgsrCPlb5KBLvIdbXWNBdv_jWRg3q9_j4sZKnb3tQDfPdULXnBl2-N_-yGtF6UgDpTjEEvH9hTLpQSS0Xm08ULF2vO2YutjBfwoVkLDyXAex13WZ8Wb5TfdObwee_DMInkz8a-sg1hrU5xqVSmpX4vG5dH7AOkYUbN-AxMWQH00wqgywA7kp334KhTzPaR-M0Y3IUNHQkANEEssfmx39gApntQ1NX8MtKKNIJfvT8Zazdkrs6b3SeUjj83vTUNJo1r-CXJgKihgs4ZNs7E_hE0MnKlmzPme-HuHGpF8nf8TDRSvrdKn5zgxudWcyGhRLMNMp-nPAxORYueX5cADbgJIn-Z7CSCis_H5rPpwUz7hefulq7bQCiIWTrS306IIk--91YUwWY3WHC7baKsg9WrcKVohEf3iLsII02HJSJkGmxiUEU9u1v85JFHEht6NBaHkw-yF-YcC84CRszk83M6f6Lh65Pr8khyI-nSbNFb93eUp3byEWwDlmHxYmiowGQllc74SZUXU7SOtglQVmskEDBuf1XK0UhxZOfj48jKxAz54HHYGoERxW7JvFeqOOCwKlbm656XSKKCyC6TwrDkIGkUiTbQPp81lSeZgqqNTZifDNK-nAHRGLV4ilLz-6e9w8MHeRhRCwWz8ADwN1OdriivdzMRd04sP3vgz0et8gTsfVwt6NV4AMMX0nRMbACQUkK-4mjOUGggZ-t_Jh3HtN4lqGpe2nCjHBYQZTN2eek47uNqNBRhAoUjZjTkYnefhRYNJ07UgCaaVfn2qgu5DcqdIyr_k0xL1jvMV47e0HIDHYtY9SdmTiGzQcKQ01gbEf3bEMfTl6m5LrNLV_t9rkkvzcQW7ppzWGtfYjrn10iAoxXl-dH1M9iQ7CDfhBWP1NF5iUEF9uZiFB_75VA5UObyDzurVhPlaeIm6MdHhL4MbkGZjxhruEsDM8njeOfKubaRJnDiNSTHJ98lBMQ24UOfA-G4h6qPn3kKMJgrgAuLCTVdAwYYvA8mMqNbBTLJ3y4Fkxeq7nTZvtqU3NpBJPka3za33xmhaVfwZGAgHknVEztlAVkFEIEbXApVRjCYJZvkRT6t4xcZPyPT7eZnBqx52ABDc0Y5EJUmRJkTPgVQw6qvvYsuyAOoSaGlj6ZXZ4IVf3MCz1CncWvym4UWIaqZVmRq-USvUPo6Gy97m0z1aRqs9I5SHloHFX-hJ3Y5FCRZbPPgaw0AbpZ-p1GzbneK4uVkssf2lUpIAr9kwBPT3JgBtnDff45zvr0uD_ARIpD9cBact381QTN8DQF3LU4PAahT479HKRwrE7W9OT6WUNAb5S4ibQYT5E4fdsGFL-I2JkJEaXdmmkv3AMB1c9ZpuU32gqxPjxZvlkOM32MKj-ryWLtqYxdqPyWWpzTpl5ZS4AIfyazNOoO9-W2V0vRzOHvqXLAyCb_0fG-RkBkI8tOTovU7adZAnb96rd8PdHg-aOn_IznHKO1tSYxY-8juJuB_KnpVtkCszDGxNR3dNQ6XSYJtfv2kk5AoDskWUNjHgaRXc-hVFdzTTaLCwteas4XBtXzLu80dvI-pmfrmAHLhXlG-vMKRNzwMzWAyoA1_WAK-CV_4toavsqUn6U8RjwvURf47iuHQGEVy6CPysIPCML7WecwnxWO2C15ERVi1rVsPO2mqBY8NoIRnyP_U3WZ9ZMbULIZ7kdQXcaHJ_E7fcj7zGVXRdAGqgs0HXyVwrbdURdOtZMf97MzrquW4R7AKr-b9otfvVzXtOwOg3JBcz9-KlKtMK5YEsHAN0Fhp4F1S7ESk4t-QIOwH1NUIbi11Qj-wn1MihvP8-rbZGZN0Je0A0ugMZGX-uxT-cjGFz2w2HCekapLsot5ZmLeiVUulhH-9Jfhku2nZUdEEQAT8rdjZyNq97r0Nbpo6m0bejNJuHykhhDaHmXc4G8o9LDoohZpY3POEfeigcL5KM47RbE3-UNS9fhdtBfVGqZOYtqGnVf8GnZK13rNFBVX0J4fMnXOOmz2e3COaML5TD9jScKf5_r0Zi5ewem8MVClXBuNA3GctaT4JIEd_0iE1ABXJDxO0JciGOgx2rEJDBBVAKxpkBsIjZWUIIcmYj9_xpGJRehyuhuLMVwX_-UhRVYtfKSdDTb7egyuWkgHz07-CUgsQUUNIUNDAY4tfdvVQfzg0ZrWPujdQD3MOXfWRa8srxBJX0nSKQx1VWJmJ5t606WesUhxb3kKpMJ1p25qZIGpDfvl08defOmAatYvRQTeIp8BHt98r3S37oG19QJZa6gRHhAmIXY2SxoC7LbwTijp8izKSB6wmRpYqXFHAwfsMbXhMvO18haY8EniF8JgatLqIznyiEJXUymsQWfQKwRzXNCCkuLrp0_fkX0Wpk59QrimCZ-Zjlyn7M8f9NaFuR2VGOHj4L_cUPG_aZKGeoSl3-2qh7-nNuCAVVNaSSJkzjRO-CFJfqGElYhKsVYc8xmJoEkx8U5M_21xF1Awb63TKSu7RPeU63gbuKYyKrYLKBfg7H-CdPGb_YhVbwIV0c2MOawdivYT44PUXApye6kaAsL_1CAXxRK7WqWIshriclXlmyJXtzYp2zfiaSM-1x3Rq43xL2ank5vceEoDozsYD3vH1QdyNvbRgz9eB2pAvHjesVL7AHmm4E5vTkamre61RxWyFVgaZ42ke7xYMcpLmjuHeiRhopNXiOFwj6HvkWsDCKltmdKdwh0ISzHlJXsNxuomDlUd5X5MLdFQbLxzGTonIaHlVJ2RdmiMd2g32iCzwVUz45IqMNJEtBxm_6nsoi7FIAKETeutb_hL7VTA6c_Xx3IxNq1Z4TEbey6ImUEHFmJZ7rqeMbUKR3ljFLATjVE16dOgqY7zMvTkAxQ1S9400Ok_66tk8BDfQQRe5ms2H4mGuAoXVBVtigAl0dUsLxye4Jzslfr-WjcHJvSx1HKHD5SKHFqgDlkQ_5__SlwONpKoOFiVOf2WZsi-CbFz3T_SEwOVIBzwl5HWjoXDsGVbewP4MGvqj5miArW_olrQRkutNq4Fk6nmJnuLlwOAjMjvFParSNLkcLORcG0X8tKb-uFi8i92A1vVLdaATE8oXbiGUmnFlh2y0wnGRhslB3GjlLerd7leJz74VDvOS9xEtteOTpsd2LSto8IJfh2Til-bwPDJZ2sXfm4mS56jnZOsn81wfnbGMe4A9ggkuKKnbDlkZRo2rkTXmq33qvX18PU9bj8Gsr3TnbPt_1EwACsyBjnMX9l5bNipTZr6ruPO6O_iTCJeVMCKqa_A3kj4aBM5Va6IDzOptAZxfh7Ap_KoXfSILt2o3getRFi7IPPQlfY59JTMlz665tjnTznCXxpiW1quMRXn5RqMvvKJ5ybnwIScZKFb7EPURS-mDB6YheXdwgX8jb0E0AeczQm7tSmJG5D2VSckaT1hPx02B0I9dgvTxK5_cLo124EyOGbnocevQR3JlqO0_-dSiSTkGzZkU-PJFacC1axVLZjVd1ZLIo6L318WtUE5Z-V-TyTdy2V2qqIaU3_ZqtkuhRgrXhKMwGwpdNOJ7YTb6sitQRmKXT-Lqhm_SE7rlf-ficF5TF738S2Gujrj7xytrRwGPnNDd1b4im25Arghf2Rfgzs12M-ifG8Akbtlct6DgU-O1-Bp5DDklfMZBbcEo5Cwx5FX-0JytKgbjJl6x_xcVF9oDfs9loQnogSv414JdZOc7bOCeG4tyyNPzULjtsn-_ifJqG452hSfN9azH-N4A3gMeM2ljb54mM4eQUyxbAkgq8XwGBGkjyxdZFo-l6l6Run26kIEdSh7tgdXJr55rTsbY9Zjg8Icnbk19iUjmxbpOgIJRmvmKQQlNmtMTZni2m2B1lwTmgT-ObVlIGRdQqVGo-RC-YsSucfZti3aBBKYTZeiI9ip3P38CHenhSjx4BzSn4pUKy7GtcceeoAwKuYlmwqudJS9KqJAZUPC7Wf-nLTVCvc7-fo7qRDi-x89r_d2K3oUYn9DdyaUOFuvGT7YfwGokVjhwpc3eVP0eDH95psYnPbBCno5T5KxL4IGubSBB_iTjXv65xzDOga_8vBFerk4oyirl54xHcPC30nGeL6ha9enZM4721zMa0ADKSHpd2MXL9adps6YnLW-0SToVRYq1SV06b8Jp9KvKp6Nb77vdsxhwLyMNStYxyJo0_M_AU2rp6P32e70P8nLongR1SQ66xzh8GjEGis1ajFwvL9z7oOpdYzwnb8TunpAiuXev2rZytnhtZMmyhmoZfhQPYDwYFykLogSCJf9N67BKedaWV9vHugqT2UG8F-MMGPZJf4cQNIJXM55k3OGEyiQo99njuOd5RnddI9fmuXfU6ngagQvP9eqCpht5mEHut4op8CWqO2UoyxxAAuFK64hpiNKuhwQZHJmNVuQLr0VvqnLuwKUF1FnTq0HcyKopb7kFMOphEosyRAWcDq7qGSx0NG6f067CeWg6fVafG1zjV0F7GTCGTNPB8rWODWM6nTBp4NqUn-tHA0TXcryzHgglk1Q-1dtfa7FOguPzWWBKwGCNOR2mYMEoHshcE5_6N9R4ydM499BVA5SP2dT2OqXPp9_agx3SAqwZR8zS45fCiTlqzxP5d4lRV9RdSWLqp2w2pg9y5hbDjDmZJVEoiBGGKf-eML_UY9g2uAfyzWNfpncAsPJL9pbcyZ6jT3VYm95ZxdYfBogCptsNAg2Rb3HCAHl3fa_R5ON2TwScypDFCIcXASEuyGZDNZGpDsBx7Kh-SnGtBg-EkIfJ1rPYy3Xmtpz-5Mq9pnO4TEJwXKzZDwDZ0I-EDNgQpen94W9IN3Lv3X0IPTxuHYLR2u-tc0fLExQAxsuZRnBndGw62ACnUo8EmZpBY2rJzhfG3QNHghJ32hsFYjf7IG3TdKv1Hg0tZ7LI5M3vFYOou6VBe2nY_PSwYIMwHpR-1WlKE2FR3QYW4gd1nqDs0qWUaBhmo_iUOe1Ba7i8IaYRJzYyu9t9D6qGKks8Uuh2S34v1q61_Jtz0NgIoYQkDIpftJKf8oy0S7W9D9p0_sB6P4Z1dEH07756l0jzn-H8rb1lu5D-ps7aVVBBGieVzt-PZIs9vJo9rCGy8_u3HU7XKQH9GUKInsI59cWkjGv0QrSMSMx3lT_hNbuFBP5J9Fa9R3rqyf1KIyKWSJB0Xoq3CO8xFOfET5Lju2-RDFa1TqsbzS7aeoQJpWFCuw9wOdBiPbYUnVy4VfWBAelgE446IK43y9LeSTn4Oq_xKj1vWuSRxV8LpPUFc_okKnzS8BMFTSmst-U78E8yNonsic_rzJnAUdnv0DlxAc9ODbobXOWcD0-UeUHGZaqwsf2iWiFNIH-yeLMrAMLd00VqLn5fkpuI7RfwkqBoI9LKht-OoHMIpzu1MDpets8cTtjSpQiupVYnWclDDS9ENFfNiNyG4Tg3kODMEIDsDf7DaU738Pjlu5eYH4lo-GbvEtUC-MA6YdwYrEmGypuS6CCslTeEX9wwiwN7c_Z1gcJS2SCtfO4vsAJcP7TeSJxg4_38JMvwMVayDnSLE5nY8ElbpNyHkgNuEGRfzXOpYTncq0cU6rAw5U3qMknV7viHXE3tUaqxJcwdVq9y8vGB3qbS7sZZ9VIWjndLcWPKpBRGs2Iei2yy5jA9COhO6Oh7CO4lYhH0JJCAb6ToVF5ukTwOANNOfJPomQ7gnOzkyS1PXp4sLpJpePfHMv1xyJt7PBB2eHk4AGTmcT3hRR6fvPAitYBwu0D2RdPAzcyzsYaYUhOUjOZBe_wq-xnUMz3tjFARHVdfO0dJAYhgIk9nyvpeoh4GYYNdvh2pvHulG-6kQ9472k8cOIEP5XiTuYAs_ACc-lT7nJLb0rHpaBWNnqRRXV2CAfGCly9jfslhzkfUgroHOZehVxLq9xk4CA-PXqdoU_IOlR1ELpGn7DT4vQPIrdSU1hw3YxQG8FJrWATHiD_JvnR2nnikussEzqsnAOJjuQnJ2GowoK1gZsJ44_GVhdlg71OtW8ynJIg4sTzrUup_CJDwKg8r-CabzEFxVSw0KW_k0HO9Mfzye89-0plc3UmO_MxTOvgZ8E3g_Y-SRPwinwrEMi6Hd9by7gfhNZHTg3NV5OHp41cm2Zpy3kzNv0SC37zSPN_8tIojCh_Q47MeXbGIhZCwApkMlmuN26u2egMz5saemDcOVq2IEqOzpLSaXKEqmbb9ijhKQz-E0yn8VThFYvWmCJ8ZgGuUDY09V91lzkClpS23qVRMamZZ4szsU3EyYPgoLESAEIow9pVU6L70Lro_MqLksJYPL-045bb9axDfABr5zN4UYFyA-olIt8qYxW-vjL7Keqz24pBDd2PhiWCdbMyNCcR7V73R6IgpDF6tOsqcT1pJ9M2WEBDgNPXIDB2CWNWRlnZpWB_Vc2j9gelk5-Cla-oizfspzdpYc78ZNeboI05O6Q8Xm0XD-VBeqAuDSPYbFp3r7G4qQzRlTDQAEIK7KSk4mXk04kOXP1bi-inDmc07UteExk4_gtytlpuT9SGauooB8ZyZ-aMlgLUSbQ</script>
+<script id="wskey" type="text/plain">h-8DT21Aasubr5ljPjTrl3b413zrQWS221HoMbg3nnD4JQjoz7Dz0cXuN-AZLwTp90_PQFCe-XsfTTNplu4WVGUziIPzfA1tP9uScZbCvBQOdq8YaxxdBkfp6sy6evr9sa9uSclSEyygci9eJjL0ZURf1kOG8Kv3PY-UNF6vaY0L8OTnyCg_dWDalrqtyLXER2Jx_8o9u1YbLZyPxBYLWQP7gh3px3yxNqv7CD4ForXIUWVQMKntVIV7uKH2KXiInkfdux6_lHECMgD0mMeCJD1tHXNeojDI0wdJqRhZ_Ypv2VBtqBDDRRcf1Pgj897f9O5hyGWb1s16OE9WdOt6zY3swiHLZCY2RUVbKBsDXVOmEst60JBc3_hreVCLctQDNpmRh7_Eyx6pgovsYK1J0z5jn2Vl0030xRBc8CGMchuJbz3_PmjANdxFD0bI3ox8HJjwEGLKoZF71UmAx6lukjNnK31dobgtLVFJfsUA3On_6gOvjoZdoRalKoMJVd8zx6NYxLbuPfCs5y4XWBEtcoALMMEXqSC7rrWE0ueGm0uPRjL5wNPLaLDxtAZkI-_fv0pcuPBTX8A4GAb-c9WjMgmUpGSrmk7DvSRcvLpe97n_vs96F6mf71k488QwqbxziTURkZgu6jqdn-0YCC2mJ5MD8It-ry6qs_gHx0Un1oNS02x4L_y3ldWipQ6wHeJ_UaLDxVAvcxSaBIuKWLkRDI8qpAgtSFX0un5E20KytCs1VcU037aX32Vq57WOtJ-v9naKHEx5hGAABCbRMp9o5-qXyau9tnts_0p3zE73kvKmp_29i-uNxjwT7saxu5pZwe8t_YuyKc56fAZUUtDOaSb27kMM0hKpRH2fDx9UHTVa_oSmKmizz9ESgCl19ac7hF2kz5bIwipAeenFnQ8kxA6xKYCDumVP_HY-vj9f1GzTpwc3P5cz1wBKm6zDz6dDYOrkW7sY2s6GbeyPyz5CVepsjlnmkxCxpfFBTn9ovFdF-tf7R2wJp7BnaQm6LmTPzFGcZSkII3EB6JbgmyHDDw1C8krGlg39emOeXnGkyLtu0uw49uEzmJUA1xT2kUyH-wIDt9zQ9yH6sukxiy86VWyPUG-OU-5PXZpxwh0HCN-Lv1fneoTLu99ZpEr13W_8Y0N4Mz62DnM9kCeQqxM6e-6Qkt60NwtgRraguUaiwtP1mXbi6KSRj3a0ZWjie9142GBd8wfLAAM6D0yxVY-yWEB1mfL1QkXN0hD2fcvegERAH_UW1ObjQMwcdirg1do8HFrom3P_zj1I-JAUG1xOzpaPBKyqRAx2voSIuf0UIc6zt0tqXQtIp0nYOnAvOFwp6Xqd2uKOZX-vVKLpPdVFWuG7QLkhcuT76MXbT5_LTUwv5w9hc_pyx16IuYqdU5DdwU-biGYQdknpMWv30S1tyGTS3mvclqEKj6RrxXmgvlEMMvtP76R_0nntyIZW6zX4575OmlnRFURc8rsfvJqR1G3WC0NLfWWmR-PA7voc3h9t9zYeLlO4pyF6yu5Xd8-8oH2HwKfktiWA6zE_jdsolIqgKIsPNwNP_DVPrS4VP6mgxRWfVhc_fUIUmavGlsKFIXcuetSYD6ZKlyNEmiNQsOw6bxzChUwvYaAo_kX9qkrTEmP2hNktuKGdZFMrIuFQWe7YrliyLD_u5zNvnSqLDKh2-HxoL7Wh2RQnfiryOqI8QneiNqspNhNNgyL8cZapgPf7vvzkKJnfdpJ09C922Fka-36NRmF1eN8nBgI9pJhW4Ykdcq5fkVIZ4vdcWY4wZsfyCBEEATZAvsWg7pFLj0VR8Q3BeX_-GdFJ9bnJQ7NpzqvrI40HrLjmKhEpaLMS07fBtQzmuC50dVy3uNfg9SicJPj8J3paLKosCJs_E939qiOSic0o_xGIcF0I5VYM3HU4K1ZfIvxSlAYzPRV9aAtsr1WSyLs1BUrP8NvqAZ6Id9pGMDUUlJouMVx7ZouN1yv14I4OYPde5BhdW2JgVlxTwvQP3IWZC2teBpUmybto6t0qGtG8rwzlIqnph6bUL7UeV0qsWbuB2JUY8nPfyA6RRTaUneilakOH0vpCvbOPqnJLyAJ8PhoC1B5vf82M9JQkIPYiEeT3Kulom4Xi309au2xmVIobqoy8BFa26NLaEUFRBB5ZvxFUuQ3RUW1clEyDxMSSAWGcitB700zHvlvoBKtdqSwe8Z66_yXfv5drbbJeam4FiIxFTQ2UAPS5_SIN_NdpFERki8S5v-Czrm75yamns3nMgTrb90LIsfmcjus_W0Op31wY0878VPiH_iWiPi8a_hGc4pPqFfdIo6z_-nY9xhBRZTXGUQkOYV6moCJeKHDAX-4NRY94qUdtgPNZMPZmJ178jL2U-o5mmTN_1srUzObyqSXGsTYF8VVOohPhrxOG4rWuddqK5ZG3W_8yJ4grTD7mkaU0CYsAeuEZfLto9w_VChyIJxaOv7iJJDCvNWFEy2MsrZzs5D_sNBvAZSD51UytRWlVUygTfshuSk2mwv4GU-nmaMF79C3rMVNc9-Zd5X-otRiS25XMeV0PIVGDpA64SD124zsVpPI2BYkCPvtQdwRk3rdDhz6nUcCGdjsJ_JoJsg2y8AHXcRQnmP6bjcP8MGqsOjFO_wvNRaWzUfbH5tFuQ3rZV8UqI7d-OOax4YsmeteYG6U26SCWArsR6_A0FRtMnclVE8IoaaJ6431iVABmUrN_lYbktCcrg7yQH5tdJSbmhFc8JrU4c9JfEYk3Mn984sTHliMDEWOQEojD7c1L11-04UQ_GPWBoWyXjAmVTTTTyyYaoet7nc6M1m8PAYwLAamapAlN9Kmp49n9v5eYK9gXyh-N7WZMuziI7hUMODfTRBaNARSRET0bWAa-xFUXNZGZAlVv9BXZFbCyNlXIgf6PVkKCTSwLM5XSN6tOz39nPYzPbUGPD8sWRcg7av6gYGnr4pI0YK6uSsz4FNHo_fFFBeuQuO-uIPQkLl9u0_EVK2p8Qd9iaQHTp47-Q9ydMgVIUYzxYymNlPe0rzz_pLHet5Z7OVOApF__5bgJr9CGPeMU0FVKosYW-madLkv0tKISomajjl32z-YqOmw0RLizMs6n3fTG6W7O_oZfd2dqrefBwRxCdI_Gx8UMO1S1ubBh0kwQ04C77ZNFiBdQnSSAIPoHMS-R3-AfFBnciA2PIKsXEjgRxJ5_yki8LfHZpGiZRGkk0wFOZkr2wVmzFVZGiZnMlC36ZPywHzOn-jC7JUagTkRJL3VFsECFdxNze0VbbcbjA9zzAulmSFOfVXdHYXQ9EA5yuzzjBFc8JRwghRNVUIEPI8BpoY26XwEUPga0uX18ASX43yAEEpY_WFHy17cw-A_kc33w4xPoIVKy55O_1mQ_WUsfjvOH8AFgLzQGW3cPqqo0vkKsr_A-VdzniQbqC3vyIf3oi78Pi-SM3WislmrdM_ZOMp7Fzd_Lf6w59PHDKrLnO_k_S2hhZyhJOi-HdSUVrkXHKZOuUJzPzR7R5MekeVVfXTPusZIpq1QmbEy51n1JGPxINCbKtVaazBKDRUDavccnj8Kl_DH1KuCemQLg9NwO_vaVS6ayklvWzVg0VR8zHFzrB23qR6JfUkfGCxhGdFf6m2AB8gQpM8KPUpTfz90QCqonRUogyPJH5PeYiksblq8HtzKDSnWXUR59_ERoOCAP6V74uGs8_jIOIJ_xW2wywvdFR8LgpjdtGdomx34yCEBhyvbn1uMgSMN49ar43fI2HAfJ2jxyjqQQWg-bBLUR6YN0mt9HDdi2a2GcriIywpYPTDSrOQi8I5vDrWyuKju3a3GZ8rApqvlTUTZhkD0WglXrysdPch1Rsw8S_UF6IGfgSCIAVUvUPgrBJPTtjIfoWuESYLRgYBBCAgDGyrXwhNwmnWYeRLpJQVpZmS-xk8dTrzwkzWwekn1yHE-Tjok5DKSujvLD9oeZUm8F_yJfALBS4yYiLu0uf_A1HfkkDwM6XRtpICZArJVpJXZ117vVRDI2dPWdSTh2HK4NTjHEaap50aV6MRwPqeIxqKEI_zaZvCz9KWeSbgulmwcMPxDImuPntZm-gsmaI1iDtrEY42ozoMCK1aLhBjqfTE8iB6Ak_AjnmnsRGYHGrpbn_C7n4qTrQz5G6iCpcWIh_iqDnkRBL_FNkhF3oujgWXoDmT65-c9hWdqsJ0YEdBeP-OmW5cqYmNB0-5swfdfXW23SehS5giv__cVEM-QTW6pEx8nkCLt7BC_ZW_XhfvUOeH0MllyHjAOBcNETg3z4jrmM7KTdURIGuPhM6WvhXookXs8kLjLzXlciZcCoQDkhFQUPoURgzjS-RsASOBtQgUFSdJjhoWGtdHjpBZ2duy6J7lsgtcCtTcT0uAoU7dBtos9x_hxHYi79otLH39hRDjE1FfEabEI4EJCsy7Q0Xw_TMM0IjdlYzO8uMLFboSIWlQd99j6nIRMLyqu560IaGO0AtsPVweVwaw_gkWn4sFPkcvkB6hfTROfJup2u8a3dU42ErnevaRZALx0wE_d9vhBsqO_xpd9xv8k0FVM3jOjWR_TiCDPMWOzWPGHA10vBEc91y2zFxjQInkwITILProeRWXTFkIfvvm0pg_puB6-mYwLhMMOZtrlAj0bR5A4akXMqvfitkUk2i-gekzPxdpa7ooQOawm8T2MPSQfmhEx4H07I0g0lwurf0u9-D0GKS3yWnpLANj_YIShGyLS-SbxM6P1D5YRANp-a9mFXdML765BkDPUDb6gJERoTQYEkkiIxujtAB3lH-WxKiPOgG3xmiejlUgeiD3vtYlDtpFlRL6xy63h-4npoaTlXTUqoh6I6zXjmyrj6c0uLzUHG_IrlMrTNeKvA7XqkMxpqs5gJUpSUfLnPkd2NGuINAU0c9LQfFIumhNc9ICUnvDy0p5Rpox_6AC2UjiDGXyYrIuB1iTFLKWsnuld-0xQ-v058VSst5JCjym0V-nzpavVt-e6CvAoZXr4RQV1oqsWPZy9K4Xwz4BRBEcrdiJXwNxcbgQMF6zALIJr5_Zo0WbYK9kuDhVBB7xywO2KZPo3-y0EFZV7fI4ZQEXJ9aF9539yc87b9R1Dj985tmqpuu24B1QvrD2Ba_wgszYGV6Z8B7dOu67WDT8Y7iQvytoGqyfACePnErOPvVvfIdReoExO7H7H7aQ10WXqguKw4AXA0OMPcK5Ls2lENzcvCkf_3oIVQ2s4HV2FM5O5ZQmvoR6X3he1-v98e7SDW01izbgSWhRfVqsN-CmHwGR2ApqfMZzUe_zt9Fc-OA2mPAjVNVQCMhJ9bok54wC1bZKVqds0ta6xc2923EfIGat8RpnsgbZzOigrL8VvBQXiqTgEjGEBfINq_BZrpjnqxh1i_uXS_gFHbVRpIcwMQjkrs4ndIY36F7b1_V88eUumWGQv9aRJWrc0F7LxJEOWR9KhrYHjzt3o7hFGusgywN207IEvROWzFn1P0cUhlqJzgSopz7aj9rVqjrz-ASvPJDhyqYTKCvL_kzXksWpV3cFtIuiVbaoWhy5Zx3m4dehUjNrr24NVORHn5p5pgaUx5DjhmHNZVzfUJoqSe-pv_zEKzwmdW00k9FnZ8VvHTnp5Pj3bTyunOR9jH6J7uWUtao_ygypPpkt2LSWPgsbqYMXBu06sQKQC8FbtKxj3RQwnGz3EdN1OyXgD-oYAaPDiEZrpVbP7n7JdEjbyuYhGhzMe2joXjtjBGUDjaofcF-sS_NhzCjNHy3wWDZJvFlbKcb4R3NMfucs_a7SSwnENQ6ZFxSqCvx5DLW7QBRfD7j5A5eb-laTuHR5aCOvrO00vortSoBHT9m7qlWTtUDiJ3Yn_2wg-YOIt7Cc4_Koe15OcjUeKjFLH3fexmw-cF_35U9CQagzNRjJU9VzkiKhwquKUt0JMOMeQpEz3Sa9oWr8PWWey3LY7qjqfUjC7ZaATiq8yh57opC_37Ted7SEP3xdX5MtONA-HLvIGmpVvELXWZ6CJgF2HsngwPE4V3mFzIQvLQuI2O7zfWKMFNSBRktl4M2VHKRByeZuhCzq2y4F2-T--BjyW9gpH15QwQhuVEtim9nbhybhalj7N6ZKKjnQej0qe3YUhHXsS_2tbe2V5y0v6nrLM1ohjVIyrwke6xlfC1fJl4pP5vThb14skpnBjo_clMPJekQJHhfanbztcC1j4vL2TE0JTFuOfVreknHRJauK9eQSe0MEUUBzLNonM6v0Bk4UtYeH84NfDnT4ShqVX_e09v9PQN8iIma6wzxd1rFI3V3BWA68E0eDH4amr81BmP1td5r9zmr3xilyMoSqAXs8Oi7YVD52t_xZRHXcrKASjrg2dFdfXVkc58wva9LL0tVKAVwtCLoq_OIFjzgOHc4_JO8tJdToIoxxTpq7rU9lgycRAMRQgrTzyOUuO0IEU4LMgpH0o7BKIcusD9TRFs9zRUCABUQ7AbEcq47eD8q4MUfN6MxzIzeyaHq3bKGTKutg1HoJIHNrZ94cAQucNga7viZTfeWBRh6uauOmIBowYlbwdrnqP07QN3GNsD55LKMybMsHR_5Isdr40Fuf-_nDCd5YqnAqGIH49hgyTIravdYhbMXww3fpJAjcxled2zNnJnLBHcG3NAeWAd4tK9nYENH4O5nyjX5DZq87k5y8ZQmVZAyFEVbmc_-deYIFImBQUS3u743nExcay03luOs0PM4alZSrElSCXj78OHfvA20VGJ1M4T-wv0aePh9d6efy72MMCADrWQpWHmuQ5K0HVn-PCg0-kZcVMNThKMmijvS8i7nrMlsrbJwhKzHHDfyBryJYWmR_fO6AYxpxDqiwSQYOckOJSBC-CQD_it3-s4TJHewHwq1XwNT3Cq45KolTdYndOq9bwFk5nuuZaXcEIoGVyXt3IJGl8nWvkOeT2blIqpHrMk9_P0Ue6QQdfQf-3tmkjCQohWYpVU18wcozUhKgiCObcoboYd3B9bbKbK4k7JDNg8qnKqfVK2xhOOQ8jDSaJhzZl_PPEurj8wAwON_KRtoncTe1zFUS8RKPvhEtvkf1lylhwmsTFfj6Xum-Yf01mhKCswVzMiJgfx4XNqu3uAbjrbJ5YrrTNO092GLvDJl_M1Uhc6JY8Gxtp0PBYAj2l8wHcvnN-yCTpFc4uKE2Pkax82kWLcVAa6pq0vqZSfJk2OSjFKdLFsC2uvbKY1_MUCsvaZULcz-9ZdgEiAofysaoOTissmu-5yAotwapIPB5FCUm1c7VUoMbB0Xf6fJ8_oP4iKKhGaMkvzwgvbTnNnr3XuqH009f6eva-G9801el8FMBTPk7qy7e9UJcDtb81WV73SGQtGVUBjGCnlfC-rxeKjMS7UO-4pmsRLE9k9fj0acweTHi2Ru_PjqfgCiuUlkEU8zvMsl5vcRYmPmKUP2eea9yR32cCZyCHid4eBAF_wgB-tdvb17GHTuCNhingLySC6qTenFCgfzjtFVhE-V66nZ0RQQKfcTxq1Rt-gjtyQksgqb_5JuKYY97Rd130GV8dgdPDJvYS_fB4lB9FxdVI30LoDZfG80WZ72aKPsGJZqOERDpzoq9HnqWtsPkFjX7yPcDWs54nZV0weP2J9elYp1GSgVk_tnXICM2DG852mCas8BzYj98V54zKIDn_NVIQ-HuVci_GWO_MFAmHx-kMk9cwuQDtrr30FThuv9Bzgo6guwhqfbbUOYX4wCWbml94XDAOs1v3imaJNbeKoARvfwVNUYKsmitdIec9xjkWdVk8W23oKZ4tUa22hUXysY86DYfiHcR-VueRi2onJN98oxgpyVeDOX-Lm1PX0fhRo-Txe_tTIMoWyVMT7fAUgzHXEtdctcEiqM2GjoPalJZC7mV6QLX0F9D0REgmc3vlWUUZoQ_NVCwAlks4DCfLXO1SFvT2NIIlbqSA9oXOLhVOvO9PUKdC58oAUOaEh5dOPISDHdjaRSMl2ra8C8Ti8kynl8ggZri4asAhZTppOBM16itksC6ebxxEMbhEanO75lCi4IC-5oJfLdN5DIHPjORvzwTOUypBCAeXbCapOTNn90x2NitDrcbGYHTY96tng8C1aWepdQyMlGF3pa1oUvX-yONtqPbR6YaSHz7KyXFWbJeYrqyxFrZzdi9wsDGvxkLHx5kgDHn1Gl1YzRbqV5BYdp7eKxc9wa4WZrSLAFFGnEQXpC-iCF6t2l79A97h6PxHtuC_CFu1E4XpBzBwskt8Z_Qa43R_eP5oXrgH7uh06k06EqSH9sIYdB3SlWXfr-W-rwTWO8M3_qwNV1wcxU7TWjW3V23jD4mHf1cRZo--8WV16h5dV8pfpA7rBexZWLYpFWq5uextF0MI-QvwRkfX3qIPLHZxsFdlR8Ss8y9mPhlMzW4AbGN7rH1XILjhnEE0WOakV-JcAdA3S3DABgcxvb5rl14dUS1pl0NajCQLCPePoo5NxffL8gQ5NeLUozhFv331nO7N-UOOK-YV-knW5eGlWzqnKtxakeXbhppBtKFgP35kqN7OomfsfMcYTno1PgLOqNdC1yuPxYV0zZ9Dv1SQihKAg42iYjOf2YtK2RY4X_DK0c2By--LtdM0u6pwbVO3NxCPj__i3wvKEe3Panb-a12LGNfAZgnnDkEvwr2ZXbYmJABwR92wm2ixy48X0iojN7jC_2OSjuR_fymDrdjGgh-n6hMP8auC-433Hn9VoqE_5XtoeaubVJ71Es_GW1ZWLdtXAcF90gvjXhsKGLlPP1DcdNO3RqN26J06mWAkuOVlB3c5S9Fy4Y_rX5SPk6PCXKjV5TaRG8OFLLdOZ8i3Ai63y0TevKo0BaBSgdD0iwAjKNG-eyhBuiNssbXz4w7V-prSXbO3efPgeeuN3nu5s_sP1wg9YkOnIcCvQm_RVvoP_d7pWElBxnUJCwOA5CeKmaPfdxnMheQPDOZ31T-tWtJtNSKrsWc583aqsoMhHHRMfKNwIpemyOdR0zdQdEUhFfVrTFnPui3_gWHvMowDHR8gsETfEKYOLw_gvMin7yy6KCVHOKBCHFLI8YJ28xHrQTyG5Cbe99gI7RwVVGxmObjkgSIUErrRU6FuB5h4mn42Mw_uRUUuPCIAf_sAbnkRShhseT3vWXjIJryeN5ckkPEepXB2h8pmYQwqjVQUazxDQJvJ9dRa6HdpioDvq4GQyfXTC4BAi-_-R02JHZu5IVyEBbufzTe5WzWczRmwaExH7x3NSmTzToPF5e1JaZJ4Wi7S2r3tO5eudK9DVRRe-pT4dnXyeGgAaymqAlJxMXRvDynncgZJ8Ljx3JuGao8sscdVnR4vTNv6tdYzvjc9z0jyqbyU56qvOiItR0kRqCk9Tk1usFmmA9ugx5czvsMmnbQ1iO3Wq_2AbfCNQnAb3brE4l2FBvnnTrLqhn85EM68LQSB7M6Sqp6DF_eSut9KoAs3rKKDLwuSS2fh7afjQHwC6DvKUkFkdI5G7CG5NO8Oz4pw15hF6vcYktDzBUEKUOwhEycCSQSA-aUfZIF3v8uyal2V5xFZbJzaoaU9thXBrnoFa_IHIroxJqT4ZIWE90Xx2NRHD1Jlr6syohjEQY-S06s8ilNNGu4INs3qHyOkfY-oR4o_WSZDywVjc7pxPcDQwJTelkmMBQtEKAEOiWpGDt251TT2G8hSHgkm3OAlsB6O3zF_DUH68Fyx76iIT_K8CMgCbTNsgJTTOG63jsbC0oaxMnEjsuWin7kYrfGtQofvpQ6dwUbgq_aWYS_hLbl3e9QO1cliOXsLMbdJ7ejSPg35ikXGAqIOzhHStPWC9bsBbaTuA3ik8IPWDiVXOBJyuaSsA-C-7DaY4F5LxxbfK5jNinTfu0RCoFZQySEZRCv03hZU4qVXbdUY6Z8dwVSfM_SfQbd-Eqfb8ZFqaiHBi7nOGFDb_9Zcfz1V0T5dA0FuPl6wmK5jHBL4MpcBKFATFXfxkmrqIrcFn247J_Ukl2wA2DLuFMv5Rt--zw9dxPGGFuuv_ck64eIv7IaS3L_J5xZ2-4ZYtjp7C853vWwbvlbuGR9qs8cl0ibO6iXp9F3PDNDj_k7Pvwm7lE4QvWkBaCUr3ugapfbXZbpfTbuYsN3nynXFwTMoSZQDVha2vy1O1RwAHmK3VGlWBN56bqvW26ApPsDbdlaXZ8RN30fHe-zEin_sEh8Jc3fYNTmBXYLcxU8wJF_E2aei9wEZE_6jUsj8tvTbGZl_gRXeddOY5XQQvpCn_w7dp70FhHQGMzzrI7qLCmY9XSXDnV0pxOPC5Fau4yfvtisj85YbbINbux8BawQwtrQCDkvcNsR7kSSLTxd7_cbIVOdF90XpBHO8H7yjo8Sp7cQnf68HBRjvVPUY-ImTH_yh-orCpmInIzNY-I8-isKnWF3yqk3E_ySpIIqgyh26gGgU0HX3BjmNgyD2QVeJ_aM-zFjdc8CzRoYKzi-aAqCtOmgUwxLdoaYg3msrDmWAwUmfgj3uN_zU-mjVY1eRDtjMSZNSeRvRzLmcvA1f6Kmcrq6CWvFUpgp6zMosANjB-JOui2TR1pfnT5f4WhAYOTlPUzfRLyy4K5KZ9Bc9MumAfy1zZC-FnzcQVk8r5encaNs0mE3cvF29179RV9QdA7O2t-f4lnZ0XIkB5IPJazMTygSwpT3mL7BkYHrZQ2GFykmnmcDadbwEjpN4pltFB6FslGCl1lNwVHaFIuymhVOUtd3AEwohTIz9C0iDjK5626ttWaJf4kkO3OdYSgK6QyKJRlQT8npfx3UBmZYmyoo8M6z_PkncmSTQ7U4eDXgAkcUghHUZud2UrF6INkvEilggB9BNR9RgtefCqYi7BA1PoFJnMXLmFJjq4GtU5sAe780kYRjlly-Kq4QoLJi_xXOUSWAfMW8JLUTeM-Pm3BfXFBUsQAAjZTsmDypryOrmVbqIw762Q514e06Y9F0Ew0KfLEerVS1HNdl4TjyGXe6zNPo-vDUvh7uSwE7ophIDJaZjO2R3lbRRXxWX_6JEKAJw4D2Zjgm5ZWZJoiY46wy_zMP04MAoi71qINRbfm7y1CP9HUu9zaNlB8zOMAuRUpQGw7kjCcX7sO1iW00jTuhw_OTX4W9p51c3wp8GTarmU4XvaXritGthF2PR719p6shKNTlOFLK17fVW-7X9Zv5aEPP8qwSUQ6a-qg0X_tPuM8LWneVCzayIQI9D3crAPn3jk4YLjPMM-v4VcQowK0q3HBfTk6bs-kaaNNE8IGlMaMVaOGwYnVE57i-NzuBZPyHROAplCDGHKNMJ0jpPX2qVREg5dHRprvsFwBFG5xPGknRkotWYXMGQuETKkNOQhGVg-kxUD71dhK3vH17U5oQDroYH6lTS9xFrAYiSI5MAMEPLNkUD28zoCqguHFVOAzNRYyJcFEm0iWfMxJXnmGBglVfHlWcVnI-q5yFVhHRHKIAXKJvCecWhC1seu6CQlj5fBkrfsGjn8CkU1OHCYrLaEx3ZCiNQXOjrLhkF8ohYoJKbz_zMXabUiWFMCIK-BwZ79HfreBhCw2IpLv0_8jK22a2LeMtpSDAokDBfNABSbt7nY31-jnB1JCVIp6aKy2tJwSwSYsARuUYl-3sPYVgzSbBhWNBJu-S7VsVgKtYNCbMRy9McrUHl8x0rWcMevoXzDQMyOD2TyBuveasEe1LOwr7ba3NxkUeuYzxcF_A29ROoc3wwgvXGZayGmIuceAgAWoH4p47Kb5Jbuyyz46d9ISfjRMqE5KGsKw45q6IyQ_VyLZRJIRX5PaU3YfrdU0IPhHpyvxcSRXhhBz0FwS4jyVloIOkvCMRDeyMvc4SKxgt6wAK4CQgWrs0iathKX3eSjoo33IdgI9DMkUvrY_NxC5xe-uPQJHH64fhsgBAF217za7Ah7j4WHVGYFBqmekAqoO4Za7MhsYs5izhXA-Bsa0FQXNyxK--8bExUN6M85b7e5_LM2qGQKw8w07w6xyjywbPqr09l4SH4-m4I0M6iTG4pCYq0-ysf4rbJ90vh0tF3emOj-OTsOr8q7B1OWFd6PuxcEGnkua1rbRZDbhh0Z2Np3xPPbhw6dWp2noQQG10j3wcre8RNAI3DCEt2jAxZ8nM3LA0lTXzdlRdCHBN42I_OfyRDRRTCKpTlg3qJeofPIItuTav8iUzz6_eKjuN2bKU975UwXiVVwWUw4CpZ_ZzoV7I4mWdsZmcdYdcsPOMzAPf2dj6sLCa8x8ShVEXcAjd7jvOL4rDNj0x0KrMsd-7q30M3KUuj5RY61cuDfAPpA06Xxq0Pj5LC2AW61R_tW_rl1aX7wgXhLz4Zwi8hF-z-nWJps8dg2MVkLRQGHqYI6iC3DtPnHQJgAM6-7YAbMxgkRov6PEHfXxOGMtCF9JlzEBID40J0s4HQ0boPIXXSUCzacz5vv6Bc2exIW2u_RGDXNBQnSFLltSVwulRB50RKsCaLh1l8O_vsMwRtduDlAz256kRps2m2grMVdcHb0oYvTYzEPLJf7Wt5f-NxGKQWCSLrSlzdcIWm_3jJrs4Ln7N1OGbsc8cHOqU2LRF8Ktmc9ROu0hNhEYgitV9QB6Rr904ohdRlVBw-eCOMT1jd0XXNCvIOml_ER00yFcSidWvUgK4cudQEBbgtBRVKEpksOMoNxjNuqdVHo19G3qvkultTX3Gqh24B78t7mNEtOG4lft3lqJZhjM2RbtNcv_roWB-oP5wB2-fPyKGqjOkjbWC5fDiHdCWu5W9_SSIKmHcFpqhyoboKk3wTcdwQpqbCaIgxnHYDrNHsMqTyWupzO6Ydn9b8G68RJEoR3KNeUr--BdxrJOa0oMhYgl6k4KxfZy2wMd5EDT8RP61KWucuJhWf51p7G_wRn1t77ii-yjKwZYxL78KZDVvYBcNUR_X3k1Z_X2dq7rRxVKdb5XmwyQMBSfLOIwljGmvPmcBycxXrFPSaeFO1HyYqyuv-dwDYrYAXfiw1uXENvQGa_PCc7cXpWxOoawWVCtvxALcaftmq20WgEWbtr-sZWc20cyXIrqLO_gxQTnKdbCLa5nho4CiM0GRynfeIayiald6o0swFYrUIK2qJu3QCWQVS-UzdjoAo1EN8ppBdgeEu3FTuEYq1lnQmgyjB2kW-RoQ-zD8_IXnttfl1SvfIQMok531v0CGreNN3YQM2YLPUZpHW65MGhRdTTbB2zv07vv3xy3J7bAQ_SLzzET7Zoq41HOnYRKJ_VNoP9F9PZe6aTj0tk8FtqzfnzTjcyPTrqQuar7lmcXp1EJd1nJneWIdaCiaMZT9kpu0XpDqfWEWDa25wkaEH9y1sNp2Q2dbzr56_YLpCTQbX9EDgJFcMiVXVZ1onbzjPw4Mzo_omOzgDaKUgXawMAu54KqZwX8LDEl24q1h7fV0jUOBBJi-D1T9hTyK85-WaRC7AEfgie6P8ljWZWiolh2ZHsVhvClHvqCcaO9ntvskeVzDjClddrLn00vLoUg_uMwI84QtufbCwzQXV3gh_HShag12HwzMpsDTwxra1IXfTuAa1lAHJB4pQh8EXcah2uzswpeT53gM9xR1gVRC_JTB6-K60o5yahyATFyORIwuvxV6ojpkY09tJQs7bLcl8nyDksY3GJmrU72NPDNqz5lqGKcz3R3FNNE2rrUb7ghmGvhx0F9xOSzRQcZctsWQN1W-apZzMoObAgQ5po4UI-iskDZ7K99a81SPSr6Zuw6PvpE7wvDvss7c7wPrIgr1WBsxzLzpzOLKejTCgseKfDapHKUooalo8FXaWTR52dOHKUnbD7aL6nGda5xGhl-qDaBlSZU71sJ3ZrA6aCqtMrr6cvMO5IihtUqFzqcJQycXcR0faxcYID5ov2TWL9AXA6lGFORVm25Fr7Cn95kvzUrUc4rO9ZFr1E7N10Tv9FvemRYB2OqNGM1Cf7bRpa5V6S-JR5sbXY-t4ntV1g2oXw3odu5c4nvtTgDLniiGuRD4ka6VPZoE2R1L57dl4EVwgkqq0qQzM1T8-QjQvjC-E0hfn-j-Bc4hPBjeFi9aREkxUyFBMawst7eJRDhFGJKaZIMeTrV4uBhEcGTQpU7VrhvtCtXysb_qN5GJZvINYO_gkGGFX9DxCDa6SgwpbxATJh8_lRJf3sPfZxRp60YMF0ZoWestbqurAklMlPJPAORSQFkp9E1qnBKMn_P-FaCB5CdaOsWf9bQdFZtnlatPqlEumdRjkxLHDQcDYB38zgszIiI8UQzvsURt2WYcbVLLDEn2bn3W-DgQiZp5D1JDIpA6aKTlFYaDc-sByUeuXvyWps2FFfQ7bDhvqo6RSDRsEgFrFrSrRWdpCQGLbTWR1sNhrzTUIdzALZgJ089MCnoYnd8Ph_Xo2y3XOju46ohfn-wyhSTjsBQG6nPY4G_RWmM6x90cQqEuDvd3FnTOjrUIvLUtOGUFUQRUefJRID4yuqPBuNFvpcwzWkdYCCdSvIYObU_UvYRwlahQSetz3LCVzkLtJBzh_V02v1g0p9h_TFAfTJdOXLjy8Q5_Mdzjj8-43s4D42HNCmdy7Oo_vLq8p9LbjNZyGyaXI49JfXh2-GGz8kPBsLYqF0uzfji7Fznxn-07lFFf6xyRh2erxSlMfjgF4cNAeipnQym6YrbfrBSw6ohgO1B3YZp4fqw1mFKbA0DejPquA2Svm_K5psIL7bm1gzkkDKJpU1do6pCU-_9xxt__jDa4J0JNvmxSB564xhF4c2_Ll7HOdKNUO05OIKYNfyl4oGZsU_3X4uz_rsxr8qxqYPv7iG9Sg9vTzh0XUiqKY6mKGEqTTnp4r6cRflOg1l81eTLb98vR2o_3HPNvRXcR53RRmlDzxESn2z06lRtKahgAekCPiCX4K18Dg4M1ELYP-b98EexGSk_T3NS-s4PE0Shf8yrCPB3l8E0w6uIWXOCrvzqgpUazzyw68u17jnblmQ6KO5daHM7jYAZH14EhXA-EFtfWHok-PTk3960-nQTmzGb7svDWBpCL2M9oj1H0u7UlZhTMl7pTxs2Krlua_TgZrDfix9vv87WLB-ydTb5b11tEOqJbo1njs0Q0xVrk6m0587P1stpI9w0ANe_nmYfp1kDfbTgHe5p1a8IV-yDY3KY6T7IJI__H_p4Tbynoey6Xtb51t3UjCvNTn2lDpK9--ACaEDazxUyrcYD9WIpFWz7PTOkGDATzC-DgRI-mm7AzVMTdOe32YCMDf8krqfE10AXSl2kLlQ58C2WjyTZEtJ0KakRJz4GQ5ZbO9INRNq1ba3vxvkmEb5xzpfgEJu1UeYyNs59CbPlNDfI4ljHUBHA8fXqda8h7DWmDtUWTmG68fydqQ00YbEFXmBn8qhhlq9Zdxs84rxCO4xT61ebJpYddTdPnb6j8Wh0T1RBppFvs1vG4QcYn4mSig8EMikDhpJ83DKvlCaIxAbliS8wELLhEHXvxhTqM2rJGicsloZ7eDmX_Omn2RWW6SDRfhgkLgPJ3fEmQop1EORejYs3ndRZ7STDaXSIzSk0ICzaV7vwR1CnbKYPBUm3erF9o-M7QC4TlCyjbyGgENtAAk8GOHiP_bjug1WflszCzbeXNKk6GxbDh495_eCN_EMpffexhAxpbJzLIbdbaCQbm4I928Uze6P5YZYkjQMDNo9mCAha4L6yxjKp8n69ZpKtINQTiNQb64v63vuixmtaxvBQrJiKsQBjisYb1lY5QDCvp_Y5gHoWujqrWfiuO4C05up1dXv_SdwmOejeIzzRfVKcJNXAErQt0cxPRHi4C5KT0mjcSo4mrF35hVw33aVwyprw8adJhU4VCakoy-5gPEbDbFSauRXsM2Z9PCACraw550Ky7h4m8u5wYmYI4vBDTXOa6eUMcA6vat9oDmUsrsf37xqUTjht0kOerhwB63hA7poIqbhY8BRaQS_Bx1TBfuLKaE9amDGV3GGsM2-P_4bqyp7CVa5rCaalZmm-eYp1dP9cL-cl2pU5X5x38kZJqLcftfNiob1tHg9iapjovP7qpAuBG5QoLkxjSvAPdzP6URitQQ_4cUfrsTz93qNmr8-p2Ft_gmJzYfSoI3ReurcpmffIECxQtwTFYMdFf-QAznsrrYTZfs1fzH32FtOP2_7Xu9-537V_nofZvLjSuOevm7Cq8vo_DJL1Ecc9gZttW6_uz6UGua1sxlefvv9vPMz8so_vyL-RJ_qmoKXJ4EqN6RFyZlfy4KY-EFPzwc5l80se8OEqTY8CzxVmN63EukasmMrcKaL1c3p4xnIB3u_6K-Mf2xtgJZL09ybiiVq5Aa_eAkVnpQHB348Io5cgzbrCF25s4kdT9GmzMvlzrTv595k20oCgp7A-zAZxisHVd0su1d2ZXjD02tuSzzf5W4A2lI3DF4223-DS48cTI9DSXezJs3m3G4pP6H9AhnyfZZIO6ratTmTfIeqA2ie-XEhCi_WXifNFb9VoyJk9S92rO0wvKVj8WaKeiS67wW4OK7AC06UXb4g26D2W_PjoJrdks9yxFsqlVtKfla3HFN7VYrItcFj4ydIFzkyVNCndnQpdMJ0QATRN0YnWLRVJoeHHvhYE7l7Hi4-LgqUoohikb3aAtxQSSgK3Gj-G29O6N5kVAxiRXegiwyOZetvZ3H94tZe2Z_yP-fmFlMDfrI3yNGhGz1__y94B36hTauRVWx9Gu_PbixCzj0tQfOyIjdlRagQCVxNC47YPew6z3cjpNq9Qg5EZhR-IsomPyj7xL6nWFabj1duzZF8xrJF_6mCBTYGeLIkcIXDQTosfVMHBXgk6HCpnxzX1b4UzKIUIMNBiN8Gi1UxDID_8mUnNrNKX8eBzvacCVprdHu-7jHoGakwTBxpyNoJm4q1bbBEiCEqWnx0EHD1JLYQBNFKA1V6VUU8ZBBxfkiFM2mj06_SRLvSDGy36KPeW3Wghp9_zcZiFS_VegrTeyaIBLYhvkFSB6z7mcFttzDXA4nlaHMmuPzYdiTctYWMEgC2zDZFuvfWvoGK3V2kFJlWws521XjmVUBgpyWA762W9P_QY_h6tF_xQEHs5wJhg3ZlUComvPfJuEmsELakWLolIsyrEO-q7gImJraFZnNC-xLBKtyhgrAsiPVx8wFkj4puAgsphs6BSuvwGUis-KmIZAUMiwkguWCs8r4ca4pnHsqdI6Ub79NfkTe5nIiUDhFIFZeU4EYkRI2688a0VrqqIpM5I6vwGLULTfo36ogBLQRtyBs5Ni4Z6VgnaKHLELmsLf4bzbC9NzsYYtaM8hddJ5mC3wSLJNodlnW6O-CPra3IZ6WJzTMGdj4Tta4wqVeDQul2p7YsvP2U7cuCb2rgHpXwdqtFrKVtswO9odDjhRBMPDWTL-925msBp8alisR7tpquPopdTYbzg74yyP_wAUQrCRMINhmh7VlSiRgLvUtNroAvu6zF9Co03a4xw6wbf7mHTSg6dZ30_cdeu-EwZ0R2xcc70K3uadr6RbBZ7C1DNbHvIUv95VCEAOohJmFeKk9EFsEhDqejeoZUs4qTz-JbVEelpVuGEXBP7ImgkJIeE9kA65QhQHLZJYn0z6lcki_ROkS-CSfoCAwg1pnijc6x4huybsyAzX2uMedmCvTTSLdqOGH-cs2af94FHcCyuqXDtyjncI-esO4oD0OnIoFb1-gIYzAVIwpxo6x2j4PT9uplgOFI_diYGVCb3bMZxzvA0VxfPCrC3q6_IQM_-qwLhNF9IptYqrwK5z0sSfI_-W6ayArb8cPnSCFYr8sdKiqXlUtJEyPSMCOgtgH-4eb5hleQAbDhsZ8pqQ28wDHKmA9jq0G3I7qTZXhaHsaCTjoNw1fDtxgi0xakbJtPSxLl67t1Yg3DzJOiHBxR3to4DnlpTdgFLEg8lfnGkmKyILQS7QHx7Hh8HuUrflKVG8yy-wR-rJvqFQxJ6KzHECUPc6yi2dTbPl75-GGQI-mw1jq5a3EGp9AM-Q3tp_KmHjnbiNM8t_D8m3X0Pk0easEfszxzt3n8I-p-ATZsVA7uRqn1JYWFIWpcyUcIREM7ActXUYZ6Rys9w48ml3DCssRe-GxzcQYPL_PFRfyMt80GUnZggQgTcrBNbUDmgghQv9Wwa2dhRZWVG8ahBXx-JcgrAB79_WpeEPCC5Uoq-OhLhhlIKQdeIhCQwisL43iQxH_KJDy91v7oEXYFwttO7hFu4m-fb2CLnejgHYtCjjRKVJkNMNCiiZ07bkU1upHvfVosyLBAiQpMD-1MjLL71IQ6RC_ybwdYOpkrxs1dlFBf0a-dtvyY8o0o941SHGmybvYe3dnHaJCd7O_t1nZC8XkQH1RVOk9igEPg_EvOPX188QDMhxzjZUWit1DdN0U5U4SBf6joFTlq8lqCAuE_ygJSTdQMEnXHN-JizZg9JjHQUyls1p7hfHHoTNsTY4eQHwmU-iE69JACAyn7ZFJjTn6X0kWamdRc8GNaHAAUu06iUIwJtYNRMtsNQY0L41FfUp9Yb8kZR4VRTcPiFLtB5DcwqlLEEWEIODRnXZ1aXgSbqLiyLCp4zMz6J1uasm_LQKLcHm1G3-Y_TTRvP0f9ZypNMEH5cHd-slDfgJ8MpkFhFbCA68SzyE3QT40joBN7ls9kj5ovr2x5sSa80vW9YEnlWlstbfsqdHeCIanpocj07y6gC2uU53Kg2RJmTgyPZKVq7rztZAFF35XfX4nElXyg8waLqhXxS9vKRAzD7fuPC4uk1yUNwSulihK8JFu4L2e9UKrBuBr0PzvWD5JHfeTU6qDS1Vtrl1ipoDwZNQMKOXw-iI1E29kcn9Wm6KBUKIORJKgyjna8UrWf4mNZNPuXK6_Fvu7hQ9pTaXLdl8YUORn6TxK3f9EIqs70BmdT0QeL7IhMfzv1MFGP9O56pJ2RWk6ZX4b-3hZdqV9T15HvYPu9BEbDSxyoL508Ifh8_WWS-f9BJUBcJwSuR9MncARS95p3KqZE9XM_iruakSkfvtPxWIqCKDLQM8h-w2jX2QvPKJ29dDC5aBnnPAnFhD9QMRU2AkRdyOiRaA-rWW0P-I-ifrm9UKOKR2BsOIYG3RhN_-hBsSQkxkqXc6GtL85beoXOqOFVhAJWlaVl6rCgfvnUNB_f4Z0tTHhVatuWDp2slUBihTAXzpg2oC5o6WRXf8tRQUaI9ViCSUpbwPUlcctT9EqkS9coCYiZ37GYwZkZgRDc56jzmLt-7WxLSnNmlbjKglcPayXyNyDA0IJK-Vsxp1d9cLih0dLjmxm5YGSKpakiV4I-Yb-wAc0i9RyMWQPKIda1J5xSVphKIrgawRs-gMSmUhnEgSVgdPO8ypJ6npGEFIIcWDNCnEBge7pBTE0HHeEzc6vj0jc4Fz1eXMKuAGkDlaDWv7iYvvdIbkzY-G6bUEFyDsAfeKh-iGvT9jFV78rXXfeKSwM2toIDEXC5D2aLm9SYo27Oir7RHKi8pbm8IjmBEl5bFoxGAolB6_HdZai3ReCvjKUdkvfhxAx4IC0p9Kol-gu-eD5VPgpIlR1ctbEZQUyKjQZMAEgclkvtF4p7XuRcFRylZMeSVyfs3UpKT7xn3RQ9xkygMu71a340kh5QWccQy2FkQZ9eYHRhIw2wGxFWwcqc9M5RZQt8fty4YuLf3R4J9cwAYm6c8lS_f2YIZgS2_hUKHvCNPxxqlbh9Pz4e5ku0damLpG6XhXsRMI1f11byRcNc8vxa_PKpIxE3H3goseBhHi0p18KtiG8jCNWkYAIWvNsWlz3mjUd-BuH6owXlCwD41koCI2xMNw9hSaeMD-Bd70PTPcZFpmHKMm3kIMGq7SxgWlolfD0mUk0owUEIwnIX5XkypBjUgq1a_TglFdRwH2WQGpIIXP7Q_2EBMO1ry3jEo868kA9RbKHn5a8Enr_gYq-2sMQxqSa1XfzlngdOGP9fYBUTlgA6X40WBs-yWEWlZLFULvARwhgytRPw5RY1i44MZcOOmyQyKcKCWIgX8v4JE2eSyShwtrdZl8GqylNOO_kimiXu_H950FIJsbJwD8ytwOtY8ZtaJdDkNdbnr6AIWYnbFD0fm3EBDRTY1WQh6JvZVySNGRRD_TMyE7VKbbGRz990J0u3rV_vE-8cANATiuQurQoa_psDCWD1l-mPJFI25e8A6T0LewY2MvqK95loehJfZrj_7vcG6IGjBgE2H-YMOv4P3wLJOjF8l7CSwGozRSchwpLg2-diyvi1dQ6fqdnlNSIVkLugIXbLuTZArRStZUkqfG3pQgqh7AZ2Pus5yxXbluKobkl-NmuiS4H23zJ9Mf0GrxImDBWtn7H5ZnaB_aBSIrt5g6KQIEXq6FRW1xUVXATdNZoS8RmYJPCne019RWrPr1TY3YIlV9bK8jcY1fjY10F39wDxVfOGmZmyIDm-2qOA7nvUAOrdxZbvnM29-WnVSR14VNzmOQw-xkCsPqYxS99k6HdYzSbZFphmFIi6qgiD6m8jLHVl0U-RQwzQDKtp7Rpey9waRFS02T-Pm7OApp0yi5qGZrCztf3_2ZupmKVxs8e7-upD6LKHrKExgD6hgkzv9EktcOzz1GTuBZYzoJHdwMOl26m_pkfNzRL1IhpnrDI7OuikLgOZmhkWsB0ngJd9vsgohPboIIkySMKrDVSSQRvYP33pet1W3zKlg2FOZYxvYmx6F_ajfSPuQ89gmQeFhNp11Sv43o9GoX23pgvCCeqowAQHLWlrCpvZzw5AiaVp1QFSTIApecpj96OKkOLVJ_KJOnzcvxZfhsf71q3UkI1PCEdKKUKk1cPZXo8_HHwqS4CyJg3WfC5XMBw1UsWF3aO7qty785voRbWMdOmcm5J3W3SnpKX5vzQ00wX_UDtP1zBMYj2pbzLclzVEHKv1znxy48kCYO7JhLCKLx3Hom57doXm0EWvBJIRCZW8w7HBZceDMpmUY6JGBlSiF5vznd1CSLjMmgSedLH69V3Ox8UiSlqQDmPzJdmKiRWDnGs8r0MMYg5oPTcFl_s2E9nQgHGj5pVOrsJuWXWzzTp1JqiRDa2QjqldOLAdPkDegr1K3FgEwUjEESU4xi6mbBGUxW3Vv2fC6YgnTK3ROZe_b5jJ9wE7_vykq8os1h07e-YvwRfMsVNgRxLp4uzZBsCSc8iyD6L4ZtZ1QHPWVRQDoxT3CpFfIuyG4lcximcKLeFk2giqoijq_lcBLLG485hbfjmTuGbtWsXHSVZO9Na8wLoiN8XGpKaF9QopDStqX5adZpOT_jHWUhRvl8P4h-ES7J4waKD2U4HsHRrxKlNZSB6cguzOFZpRLezaSRAcqLny1sWiP53nhbz2a-65w0rwW95zvANMiRLMWeZnH2hvSgNLgqTNYTWJaIzxyHUwGQ2We29SP5S808XdyOQqM-oywBCJmnuWDtJD2GdiVL3F1i_VOb1l5hJYDDibqdj1I3ByZXUS4AHzuRSicGNMUyS8ZPTZkSiVhjJlB9tq7-sUtaQTkuqmZEGoj6v0VH55xYmKLUkqnCgIhBVPI7pUG6tx75jFG_JKwVBzlw8IKOi7bQiwXW6LWJMD4iSxJWsRD6fE91h4xo3zuP5puVi0P3s8smzfxZyX7bRTDTQ9K4neT-zz3RLI2XXbNIHcX80BK3IeEWSINofNrsZ4qSyiT_p-vPQBlW6-eDcJFoMbqnuFdeoJaj1aEkXftRLKvX8pQJ4tWB1sexY2gAQmjgnJp04yhSXDFrwvGVsi55EUqy6GW6cvFHQWPt2k_xqcNdkn4u8g88syFvpPUaEhepXh0GsXZLhvfwXgqDz68bjf9zHtlR1LMQ9gCsLTLHvKLK2Wz1Ix6mQMqLBr2zWmit6MyAZejGvBkHbqitq92VOYP6N1-FcYb1UWw2HA6DCrDaXwS2S-dU-ca0fu1oRsWv8RQ6IEkM54YSww75MhOQyYEHiS1L42sveFLS-usK2NipI</script>
+<script id="qcards" type="text/plain">le dîner (n.m.)	dinner | bữa tối
+le déjeuner (n.m.)	lunch | bữa trưa
+le petit-déjeuner (n.m.)	breakfast | bữa sáng
+la baguette (n.f.)	French bread / baguette | bánh mì baguette
+le vol (n.m.)	flight | chuyến bay
+la porte (n.f.)	gate / door | cửa (lên máy bay)
+le rendez-vous (n.m.)	appointment / get-together | cuộc hẹn
+le dentiste (n.m./f.)	dentist | nha sĩ
+le bureau (n.m.)	office / desk | văn phòng / bàn làm việc
+la bibliothèque (n.f.)	library | thư viện
+l'étage (n.m.)	floor / story | tầng / lầu
+l'accueil (n.m.)	reception desk | quầy lễ tân
+les toilettes (n.f.pl.)	restrooms | nhà vệ sinh
+le serveur / la serveuse	waiter / waitress | nhân viên phục vụ
+le médecin / le docteur	doctor | bác sĩ
+le mariage (n.m.)	wedding | đám cưới
+le parc / le jardin	park / garden | công viên / vườn
+le musée (n.m.)	museum | bảo tàng
+le courriel (n.m.)	email | thư điện tử
+le code postal (n.m.)	postal / zip code | mã bưu điện
+inviter (v. -er)	to invite | mời (j'invite, tu invites, il/elle invite, nous invitons, vous invitez)
+apporter (v. -er)	to bring (to a place) | mang theo (j'apporte, vous apportez)
+partir (v. irr.)	to leave / depart | khởi hành (je pars, il/elle part, nous partons, vous partez)
+devoir (v. irr.)	must / to have to | phải (je dois, tu dois, il doit, nous devons, vous devez)
+pouvoir (v. irr.)	can / to be able to | có thể (je peux, tu peux, il peut, nous pouvons, vous pouvez)
+aller (v. irr.)	to go | đi (je vais, tu vas, il/elle va, nous allons, vous allez)
+être (v. irr.)	to be | thì, là, ở (je suis, tu es, il/elle est, nous sommes, vous êtes)
+avoir (v. irr.)	to have | có (j'ai, tu as, il/elle a, nous avons, vous avez)
+[Back-Drill 1] samedi soir → le dîner samedi soir → confirmer le dîner samedi soir	Saturday evening → dinner Saturday evening → to confirm dinner Saturday evening | tối thứ Bảy → bữa tối thứ Bảy → xác nhận bữa tối tối thứ Bảy
+[Back-Drill 2] deux baguettes → apporter deux baguettes → pouvez apporter deux baguettes ?	two baguettes → to bring two baguettes → can you bring two baguettes? | hai ổ bánh mì → mang hai ổ bánh mì → bạn có thể mang hai ổ bánh mì không?
+[Back-Drill 3] à Nice → à destination de Nice → au départ de Paris et à destination de Nice	to Nice → destined for Nice → departing from Paris and bound for Nice | đến Nice → đi tới Nice → khởi hành từ Paris và đi tới Nice
+[Back-Drill 4] porte 28 → se présenter porte 28 → tous les passagers à se présenter porte 28	gate 28 → to go to gate 28 → all passengers to proceed to gate 28 | cửa 28 → có mặt tại cửa 28 → mời tất cả hành khách có mặt tại cửa 28
+[Back-Drill 5] chez le dentiste → rendez-vous chez le dentiste → À 11 h, vous avez rendez-vous chez le dentiste	at the dentist → appointment at the dentist → At 11:00, you have a dentist appointment | ở phòng khám nha sĩ → có hẹn ở nha sĩ → Lúc 11h bạn có hẹn ở phòng khám nha sĩ
+[Back-Drill 6] à gauche → tournez à gauche → marchez jusqu'à l'accueil, puis tournez à gauche	to the left → turn left → walk to reception, then turn left | bên trái → rẽ trái → đi thẳng tới quầy lễ tân, rồi rẽ trái
+[Back-Drill 7] après les toilettes → la deuxième salle après les toilettes → la salle internet est la deuxième salle après les toilettes, à gauche	after the restrooms → the 2nd room after the restrooms → the internet room is the 2nd room after the restrooms, on the left | sau nhà vệ sinh → phòng thứ hai sau nhà vệ sinh → phòng internet là phòng thứ hai sau nhà vệ sinh, bên trái
+[Back-Drill 8] après 17 heures → les jeudis, vendredis et samedis soirs après 17 heures → disponible pour travailler les jeudis, vendredis et samedis soirs	after 5 p.m. → Thu, Fri & Sat evenings after 5 p.m. → available to work Thu, Fri & Sat evenings | sau 17h → các tối thứ 5, 6, 7 sau 17h → rảnh để làm việc các tối thứ 5, 6, 7 sau 17h
+[Back-Drill 9] au jardin du Luxembourg → aller au jardin du Luxembourg → S'il fait beau, vous pouvez aller au jardin du Luxembourg	to Luxembourg Garden → to go to Luxembourg Garden → If the weather is nice, you can go to Luxembourg Garden | tới vườn Luxembourg → đi vườn Luxembourg → Nếu trời đẹp, bạn có thể đi vườn Luxembourg
+[Back-Drill 10] pendant les vacances → dans votre pays pendant les vacances → je t'invite à venir dans mon pays pendant les vacances	during the holidays → in your country during the holidays → I invite you to come to my country during the holidays | trong kỳ nghỉ → về nước bạn trong kỳ nghỉ → mình mời bạn sang nước mình trong kỳ nghỉ</script>
 
 <script>
 (() => {
@@ -880,29 +1070,33 @@ async function unlock(pass){
 
 const H = new URLSearchParams(location.hash.slice(1));
 let K = null, RES = null, showAns = true;
-let gvLang = LS.get(LANGK, 'both'); // 'both' | 'en' | 'vi'
+let gvLang = LS.get(LANGK, 'both'); // 'both' | 'en' | 'vi' | 'off'
 function applyLang(){
-  document.body.classList.remove('lang-en','lang-vi');
+  document.body.classList.remove('lang-en','lang-vi','lang-off');
   if(gvLang === 'en') document.body.classList.add('lang-en');
   if(gvLang === 'vi') document.body.classList.add('lang-vi');
+  if(gvLang === 'off') document.body.classList.add('lang-off');
+  const b = $('#btnLang');
+  if(b){
+    b.textContent = gvLang === 'both' ? '🌐 FR+EN+VI' : gvLang === 'en' ? '🇬🇧 FR+EN' : gvLang === 'vi' ? '🇻🇳 FR+VI' : '🇫🇷 FR Only';
+    b.classList.toggle('on', gvLang !== 'off');
+  }
 }
+window.cycleLang = () => {
+  gvLang = gvLang === 'both' ? 'en' : gvLang === 'en' ? 'vi' : gvLang === 'vi' ? 'off' : 'both';
+  LS.set(LANGK, gvLang); applyLang();
+};
+
 let st = LS.get(LSK, { info:{}, a:{}, f:{}, m:{}, drawn:false });
 const save = () => LS.set(LSK, st);
 const vals = () => RES ? (RES.a || {}) : st;
 
-window.toggleEn = () => {
-  document.body.classList.toggle('hide-en');
-  const off = document.body.classList.contains('hide-en');
-  $('#btnEn').textContent = off ? 'EN Helpers: OFF' : 'EN Helpers: ON';
-  $('#btnEn').classList.toggle('on', !off);
-};
 window.toggleTr = btn => {
   const tr = btn.closest('.aud-box').querySelector('.transcript');
   tr.classList.toggle('open'); btn.classList.toggle('active');
 };
 window.closeModal = id => $('#' + id).classList.remove('show');
 
-// Drawing Canvas
 const canvas = $('#planCanvas'), ctx = canvas.getContext('2d');
 let drawing = false;
 function sizeCanvas(){
@@ -1029,14 +1223,13 @@ function fillAnswers(){
   });
 }
 
-function langLabel(){ return gvLang === 'both' ? '🌐 Guide: EN+VI' : gvLang === 'en' ? '🌐 Guide: EN' : '🌐 Guide: VI'; }
 function modeBar(){
   const b = $('#modeBar .wrap'); const i = RES ? RES.i || {} : {};
   const who = RES ? `<span>Submission: <b>${esc(i.n||'(no name)')}</b> · ${esc(i.l||'')} · ${RES.t?new Date(RES.t).toLocaleString():''}</span>` : '';
   if(OPEN && !document.body.classList.contains('gv')){
-    b.innerHTML = `<b>SELF-STUDY (ANSWER KEY)</b>${who||'<span>· answers &amp; transcripts unlocked</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}</span>`;
+    b.innerHTML = `<b>SELF-STUDY (ANSWER KEY)</b>${who||'<span>· detailed FR–EN / FR–VI translations &amp; transcripts</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}</span>`;
   } else if(K){
-    b.innerHTML = `<b>TEACHER MODE</b>${who||'<span>· answers, bilingual notes &amp; grading active</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="lang">${langLabel()}</button><button class="sm" data-do="ans">Hide answers</button><button class="sm" data-do="sum">Collect results</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}<button class="sm" data-do="logout">Lock</button></span>`;
+    b.innerHTML = `<b>TEACHER MODE</b>${who||'<span>· bilingual answers, notes &amp; grading active</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button><button class="sm" data-do="sum">Collect results</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}<button class="sm" data-do="logout">Lock</button></span>`;
   } else if(RES){
     b.innerHTML = `<b>SUBMITTED WORKSHEET</b>${who}<span class="sp"><button class="sm" data-do="fresh">Start fresh</button></span>`;
   } else if(D.gv){
@@ -1057,6 +1250,7 @@ const DO = {
     $('#mSend').classList.add('show');
   },
   copy: async () => toast(await copyTxt(lastLink) ? 'Link copied! Send it to your teacher.' : 'Please select and copy the link.'),
+  copyQuizlet: async () => toast(await copyTxt($('#qcards').textContent.trim()) ? 'Copied 38 Quizlet cards! Paste into Quizlet "+ Import".' : 'Could not copy.'),
   mail: () => { location.href = 'mailto:?subject=' + encodeURIComponent('DELF A1 Answers · ' + (st.info.n||'')) + '&body=' + encodeURIComponent(lastLink); },
   qr: () => {
     const box = $('#qrOut');
@@ -1070,7 +1264,6 @@ const DO = {
   reset: () => { if(!confirm('Reset all your answers?')) return; st = { info:{}, a:{}, f:{}, m:{}, drawn:false }; save(); location.reload(); },
   fresh: () => { location.href = BASE; },
   ans: b => { showAns = !showAns; document.body.classList.toggle('showans', showAns); b.textContent = showAns ? 'Hide answers' : 'Show answers'; },
-  lang: b => { gvLang = gvLang === 'both' ? 'en' : gvLang === 'en' ? 'vi' : 'both'; LS.set(LANGK, gvLang); applyLang(); b.textContent = langLabel(); },
   logout: () => { LS.del(KEYK); location.href = BASE; },
   unlockBtn: async () => {
     const inp = $('#gvKeyIn');
@@ -1142,12 +1335,13 @@ function confetti(){
 }
 
 (async () => {
+  applyLang();
   let k = H.get('gv') || LS.get(KEYK, null);
   if(OPEN){
     K = JSON.parse(new TextDecoder().decode(b64u.dec(ENC.slice(5))));
     document.body.classList.add('open','showans'); fillAnswers();
   } else if(k && ENC){
-    try{ K = await unlock(k); LS.set(KEYK, k); document.body.classList.add('gv','showans'); applyLang(); fillAnswers(); }
+    try{ K = await unlock(k); LS.set(KEYK, k); document.body.classList.add('gv','showans'); fillAnswers(); }
     catch(e){ if(H.get('gv')) toast('Invalid teacher key.'); LS.del(KEYK); }
   }
   if(H.get('r')){
@@ -1160,7 +1354,7 @@ function confetti(){
   modeBar(); paintAll(); booted = true;
   const io = new IntersectionObserver(es => es.forEach(en => {
     if(en.isIntersecting){
-      const pi = ['p1','p2','p3'].indexOf(en.target.id);
+      const pi = ['p1','p2','p3','p4'].indexOf(en.target.id);
       $$('.nav a').forEach((a,i) => a.classList.toggle('cur', i === pi));
     }
   }), { rootMargin: '-35% 0px -55% 0px' });
