@@ -1,0 +1,1166 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>DELF A1 Tout Public · Teacher Edition</title>
+<link rel="stylesheet" href="../fonts.css">
+<style>
+:root{
+  --paper:#EFEBDD; --card:#ffffff; --ink:#1B3346; --ink2:#445867; --mute:#72818c; --line:#cdcec5;
+  --g:#3F6E8C; --gl:#e6ecf0; --gb:#c9d6df;
+  --y:#E3A740; --yl:#faefdd; --yb:#f2d7a9; --yd:#846125;
+  --r:#D9663A; --rl:#f9e8e1; --rb:#f2c9ba;
+  --ok:#3e7d44; --okl:#e6f3e7;
+  --cine:#0d1b26; --sh:27,51,70;
+  --f-big:'Anton',Impact,sans-serif;
+  --f-hand:'Pacifico',cursive;
+  --f-label:'Amatic SC',cursive;
+  --f-body:'Be Vietnam Pro',system-ui,sans-serif;
+  --ease:cubic-bezier(.25,1,.5,1);
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 16px/1.6 var(--f-body);-webkit-font-smoothing:antialiased}
+button,input,textarea,select{font:inherit;color:inherit}
+img{max-width:100%}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;min-height:370px;display:flex;align-items:flex-end;color:#fff;overflow:hidden;background:var(--cine)}
+.hero .bgi{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;animation:kb 28s ease-in-out infinite alternate}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(13,27,38,.9) 5%,rgba(13,27,38,.35) 60%,rgba(13,27,38,.15))}
+@keyframes kb{from{transform:scale(1.03)}to{transform:scale(1.11) translate(-1%,1%)}}
+.hero .wrap{position:relative;z-index:2;width:100%;padding-top:44px;padding-bottom:36px;display:flex;gap:18px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+.hero .tt{flex:1;min-width:260px}
+.hero .kick{display:inline-block;background:rgba(13,27,38,.68);border:1px solid rgba(227,167,64,.55);padding:5px 12px 4px;border-radius:8px;font:700 20px/1 var(--f-label);letter-spacing:3px;color:var(--y)}
+body.gvpage .hero .kick{background:#E3A740;color:#1B3346}
+.hero h1{font:400 clamp(36px,6.8vw,64px)/1.02 var(--f-big);margin:8px 0 6px;text-transform:uppercase;letter-spacing:1px;text-shadow:0 4px 18px rgba(0,0,0,.4)}
+.hero .au{font:400 21px/1.3 var(--f-hand);color:#faefdd}
+.hero .meta{font:600 12.5px/1.4 var(--f-body);letter-spacing:1.4px;text-transform:uppercase;opacity:.9;margin-top:8px}
+.badge-box{background:rgba(255,255,255,.95);color:var(--ink);border-radius:14px;padding:10px 14px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.25);flex:none}
+.badge-box .big{font:400 32px/1 var(--f-big);color:var(--r)}
+.badge-box small{display:block;font:700 10.5px/1.3 var(--f-body);letter-spacing:.8px;text-transform:uppercase;color:var(--mute);margin-top:3px}
+
+/* ---------- MODE BANNER ---------- */
+.mode{display:none;background:var(--r);color:#fff;font:600 13.5px/1.4 var(--f-body);padding:10px 0}
+.mode .wrap{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.mode b{letter-spacing:1px}
+body.gv .mode,body.res .mode,body.open .mode,body.gvpage .mode{display:block}
+body.open:not(.gv):not(.gvpage) .mode, body.res:not(.gv):not(.gvpage) .mode{background:var(--g)}
+.mode .sp{margin-left:auto;display:flex;gap:6px;flex-wrap:wrap}
+.mode .sm{border:0;border-radius:8px;padding:6px 12px;font:700 12.5px/1 var(--f-body);cursor:pointer;background:rgba(255,255,255,.92);color:var(--ink)}
+.mode .sm:hover{background:#fff}
+
+/* ---------- INFO CARD ---------- */
+.info{margin:-22px auto 0;position:relative;z-index:3}
+body.gv .info,body.res .info,body.open .info,body.gvpage .info{margin-top:14px}
+.card{background:var(--card);border-radius:18px;box-shadow:0 10px 30px rgba(var(--sh),.08)}
+.info .card{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;padding:16px 18px}
+.info.ro input{pointer-events:none;background:transparent}
+.info label{display:block;font:700 11px/1 var(--f-body);letter-spacing:1px;color:var(--mute);text-transform:uppercase;margin-bottom:5px}
+.inp{width:100%;border:0;border-bottom:2px dotted #b8c0b2;background:transparent;padding:7px 4px;font-size:15.5px;outline:0;border-radius:0;transition:border-color .2s,background .2s}
+.inp:focus{border-bottom-color:var(--y);background:var(--yl)}
+textarea.inp{resize:vertical;min-height:110px;line-height:1.65;border:2px dotted #c9cfc2;border-radius:12px;padding:12px 14px;background:#fcfbf7}
+textarea.inp:focus{border-color:var(--y);background:#fff}
+.ro .inp,.ro select,.ro .opt,.ro canvas{pointer-events:none}
+
+.intro-strip{margin:14px 0 0;padding:11px 16px;background:var(--yl);border:1px solid var(--yb);border-radius:14px;font-size:14.2px;color:var(--ink2)}
+
+/* ---------- STICKY NAV ---------- */
+.nav{position:sticky;top:0;z-index:25;background:rgba(239,235,221,.95);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin-top:16px}
+.nav .wrap{display:flex;align-items:center;gap:6px;padding-top:8px;padding-bottom:8px;overflow-x:auto;scrollbar-width:none}
+.nav a{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font:600 13px/1.2 var(--f-body);padding:6px 11px 6px 6px;border-radius:999px;white-space:nowrap;flex:none;transition:background .2s}
+.nav a:hover,.nav a.cur{background:var(--gl)}
+.nav .dot{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;font:400 15px/1 var(--f-big);color:#fff;background:conic-gradient(var(--y) calc(var(--p,0)*1%),#b8c0b2 0);position:relative}
+.nav .dot::before{content:"";position:absolute;inset:3px;border-radius:50%;background:var(--g)}
+.nav .dot span{position:relative}
+.nav .dot.done::before{background:var(--y)}
+.nav .sep{flex:none;width:14px;border-top:2px dashed #b8c0b2}
+.nav-tools{margin-left:auto;display:flex;align-items:center;gap:8px;flex:none}
+.nav .tot{font:700 12px var(--f-body);color:var(--mute);white-space:nowrap}
+.pill-btn{border:1.5px solid var(--gb);background:#fff;color:var(--g);border-radius:999px;padding:5px 11px;font:700 12px/1 var(--f-body);cursor:pointer}
+.pill-btn.on{background:var(--g);color:#fff;border-color:var(--g)}
+
+/* ---------- PART BANNER ---------- */
+.part{margin:26px 0 12px;scroll-margin-top:64px}
+.banner{position:relative;height:180px;border-radius:20px 20px 0 0;overflow:hidden;background:var(--g)}
+.banner img{width:100%;height:100%;object-fit:cover;object-position:center 60%;transition:transform 6s ease}
+.part:hover .banner img{transform:scale(1.04)}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,27,38,.86) 10%,rgba(13,27,38,.25) 75%)}
+.banner .bt{position:absolute;z-index:2;left:22px;right:22px;bottom:16px;color:#fff;display:grid;grid-template-columns:auto 1fr auto;column-gap:16px;align-items:end}
+.banner .n{font:400 60px/0.88 var(--f-big);color:var(--y)}
+.banner h2{font:400 clamp(24px,4.5vw,34px)/1.06 var(--f-big);margin:0 0 4px;text-transform:uppercase;letter-spacing:.6px}
+.banner .m{font:600 12px/1.35 var(--f-body);letter-spacing:1px;opacity:.92;text-transform:uppercase}
+.pscore{font:400 26px/1 var(--f-big);color:var(--y);display:none}
+body.gv.res .pscore,body.open.res .pscore{display:block}
+.pbody{background:var(--card);border-radius:0 0 20px 20px;padding:12px 24px 24px;box-shadow:0 10px 30px rgba(var(--sh),.08)}
+
+/* ---------- TEACHER GUIDE ---------- */
+.gvnote{display:none;margin:10px 0 14px;padding:12px 16px;border-radius:12px;background:#fff6e0;border-left:5px solid #d99b26;font-size:14px}
+body.gv .gvnote:not(:empty){display:block}
+.gvnote>b:first-child{display:block;font:800 11px var(--f-body);letter-spacing:1.4px;text-transform:uppercase;color:#8a5a00;margin-bottom:4px}
+.tnote{margin-top:8px;padding-top:6px;border-top:1px dashed #b9cfb2;font-size:13.5px;color:#5a4a1a}
+.tnote b{font:800 10.5px var(--f-body);letter-spacing:1.3px;text-transform:uppercase;color:#8a5a00;margin-right:6px}
+
+/* ---------- EXERCISE BLOCK ---------- */
+.ex-head{margin:24px 0 12px;padding-top:18px;border-top:2px solid var(--gb)}
+.ex-head:first-child{margin-top:6px;padding-top:4px;border-top:0}
+.ex-title-row{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.exh{margin:0;font:800 18px/1.3 var(--f-body);color:var(--g);text-transform:uppercase;letter-spacing:.5px}
+.ex-pts{font:700 12px var(--f-body);background:var(--yl);color:var(--yd);padding:3px 10px;border-radius:999px}
+.exd{margin:6px 0 8px;font:500 15px/1.55 var(--f-body);color:var(--ink)}
+
+/* ---------- ENGLISH HELPER ---------- */
+.en-help{margin:6px 0 10px;padding:8px 12px;border-left:4px solid var(--g);background:var(--gl);border-radius:0 10px 10px 0;font-size:13.8px;color:var(--ink2);line-height:1.5}
+.en-help b{color:var(--g);font-size:11px;letter-spacing:.8px;text-transform:uppercase;margin-right:6px}
+body.hide-en .en-help, body.hide-en .q-en{display:none}
+.q-en{display:block;font:500 13.5px/1.45 var(--f-body);color:var(--g);margin-top:3px}
+
+/* ---------- OFFICIAL AUDIO BOX ---------- */
+.aud-box{margin:10px 0 14px;padding:12px 14px;border-radius:14px;background:linear-gradient(135deg,#f6f8fa,#eef3f6);border:1.5px solid var(--gb)}
+.aud-controls{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.aud-link{display:inline-flex;align-items:center;gap:6px;background:var(--g);color:#fff;text-decoration:none;border-radius:999px;padding:8px 15px;font:700 13px/1 var(--f-body);transition:background .15s}
+.aud-link:hover{background:#2d5570}
+.aud-file{height:36px;max-width:300px}
+.aud-btn{border:1.5px solid var(--gb);border-radius:999px;padding:7px 13px;font:700 12.5px/1 var(--f-body);cursor:pointer;background:#fff;color:var(--g)}
+.aud-btn.active{background:var(--y);color:#fff;border-color:var(--y)}
+.transcript{display:none;margin-top:10px;padding:10px 12px;background:#fff;border-radius:10px;border:1px dashed var(--gb);font-size:14px;line-height:1.6}
+.transcript.open{display:block}
+.transcript .fr{color:var(--ink);font-weight:500;margin-bottom:4px}
+.transcript .en{color:var(--mute);font-size:13px;font-style:italic}
+.tr-wrap{display:none}
+body.open .tr-wrap, body.gv .tr-wrap{display:inline-block}
+
+/* ---------- READING DOCUMENT BOX ---------- */
+.doc-box{margin:10px 0 16px;padding:16px 18px;border-radius:14px;background:#fbfaf5;border:1.5px solid var(--line)}
+.doc-box.ad{border-left:5px solid var(--y)}
+.doc-box.sign{border:2px solid var(--g);background:#f4f8fa}
+.doc-box.web{border-top:26px solid #d9dee2;position:relative;padding-top:14px}
+.doc-box.web::before{content:"● ● ●   http://www.universite.fr";position:absolute;top:-22px;left:12px;font:600 11px var(--f-body);color:#4a5560}
+.ads-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:10px 0 16px}
+.ad-card{padding:12px 14px;border-radius:12px;background:#fbfaf5;border:1.5px solid var(--line);font-size:14.2px;line-height:1.5}
+.ad-card h4{margin:0 0 4px;font:800 13px var(--f-body);color:var(--r);text-transform:uppercase}
+
+/* ---------- QUESTION ITEM ---------- */
+.it{padding:15px 0;border-bottom:1px dashed var(--line)}
+.it:last-child{border-bottom:0}
+.q{font:600 16.5px/1.45 var(--f-body);margin:0 0 10px;display:flex;gap:10px;align-items:flex-start}
+.q .qn{flex:none;width:28px;height:28px;border-radius:9px;background:var(--gl);color:var(--g);display:grid;place-items:center;font:800 13px var(--f-body);margin-top:1px}
+.it.filled .q .qn{background:var(--g);color:#fff}
+.q .qtxt{flex:1;min-width:0}
+.q .pts{flex:none;font:700 11.5px var(--f-body);color:var(--mute);background:var(--paper);padding:3px 8px;border-radius:999px;margin-left:auto}
+.score{display:none;font:800 12px var(--f-body);padding:4px 9px;border-radius:7px;margin-left:6px;background:var(--line)}
+body.gv.res .score,body.open.res .score{display:inline-block}
+.score.s1{background:var(--ok);color:#fff} .score.s5{background:var(--y);color:#fff} .score.s0{background:var(--r);color:#fff}
+.qimg{display:block;max-width:100%;max-height:360px;margin:8px 0 10px;border-radius:12px;border:1.5px solid var(--line);background:#fff}
+
+/* ---------- MCQ OPTIONS ---------- */
+.opts{display:flex;flex-wrap:wrap;gap:8px}
+.opt{border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 15px;cursor:pointer;font-size:15px;line-height:1.35;text-align:left;transition:all .16s var(--ease)}
+.opt:hover{border-color:var(--y)}
+.opt.on{background:var(--g);border-color:var(--g);color:#fff;transform:translateY(-1px);box-shadow:0 5px 14px rgba(var(--sh),.18)}
+
+/* ---------- MATCHING GRID ---------- */
+.match-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:10px}
+@media(max-width:640px){.match-grid{grid-template-columns:repeat(2,1fr)}}
+.match-card{background:var(--paper);border:1.5px solid var(--line);border-radius:12px;padding:10px;text-align:center}
+.match-card b{display:block;font:800 13px var(--f-body);color:var(--g);margin-bottom:6px}
+.match-card select{width:100%;padding:6px 8px;border-radius:8px;border:1.5px solid var(--gb);background:#fff;font-weight:600}
+
+/* ---------- DRAWING CANVAS ---------- */
+.plan-wrap{position:relative;display:inline-block;max-width:100%;border:2px solid var(--gb);border-radius:14px;overflow:hidden;background:#fff;touch-action:none}
+.plan-wrap img{display:block;max-width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.plan-wrap canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair}
+.plan-tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.sol-btn{display:none}
+body.gv.showans .sol-btn, body.open.showans .sol-btn{display:inline-block}
+
+/* ---------- HOTEL FORM ---------- */
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px 16px;background:#fbfaf5;padding:16px;border-radius:14px;border:1.5px solid var(--line)}
+@media(max-width:600px){.form-grid{grid-template-columns:1fr}}
+.f-row label{display:block;font:700 12.5px var(--f-body);color:var(--g);margin-bottom:2px}
+.f-row small{display:block;font:500 11.5px var(--f-body);color:var(--mute);margin-bottom:3px}
+
+/* ---------- WORD METER ---------- */
+.meter{display:flex;align-items:center;gap:10px;margin-top:8px;font:700 12.5px var(--f-body);color:var(--mute)}
+.meter i{flex:1;height:8px;border-radius:9px;background:var(--line);overflow:hidden;position:relative}
+.meter i b{position:absolute;inset:0 auto 0 0;width:var(--w,0%);background:var(--y);border-radius:9px;transition:width .3s var(--ease)}
+.meter.ok i b{background:var(--ok)}
+.meter.ok{color:var(--ok)}
+
+/* ---------- ANSWER BOX (only gv/open) ---------- */
+.ans{display:none;margin-top:10px;padding:10px 14px;border-radius:12px;background:var(--okl);border-left:5px solid var(--ok);font-size:14.2px;color:var(--ink)}
+.ans::before{content:"ANSWER & HINT";display:block;font:800 10.5px var(--f-body);letter-spacing:1.4px;color:var(--ok);margin-bottom:3px}
+body.gv.showans .ans,body.open.showans .ans{display:block}
+body.gv.showans .ans:empty,body.open.showans .ans:empty{display:none}
+
+/* ---------- ACTIONS & MODALS ---------- */
+.actions{margin:28px 0 44px}
+.actions .card{padding:22px 20px;text-align:center}
+.actions h3{font:400 30px/1.1 var(--f-big);margin:0 0 6px;text-transform:uppercase}
+.actions p{margin:0 0 16px;color:var(--mute);font-size:14.5px}
+.row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.b{border:0;border-radius:12px;padding:11px 18px;font:700 14.5px/1 var(--f-body);cursor:pointer;background:var(--gl);color:var(--g);transition:transform .15s,box-shadow .2s}
+.b:hover{transform:translateY(-1px);box-shadow:0 6px 14px rgba(var(--sh),.15)}
+.b.pri{background:var(--g);color:#fff}
+.b.ok{background:var(--ok);color:#fff}
+.b.warn{background:var(--rl);color:var(--r)}
+.modal{display:none;position:fixed;inset:0;z-index:60;background:rgba(13,27,38,.55);backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:16px}
+.modal.show{display:flex}
+.modal .box{background:#fff;border-radius:18px;max-width:680px;width:100%;max-height:88vh;overflow:auto;padding:22px;position:relative;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.modal .x{position:absolute;top:12px;right:14px;border:0;background:var(--paper);width:32px;height:32px;border-radius:50%;cursor:pointer;font-weight:800}
+.sumtb{width:100%;border-collapse:collapse;font-size:13.5px;margin-top:10px}
+.sumtb th,.sumtb td{border-bottom:1px solid var(--line);padding:7px 8px;text-align:left}
+.sumtb th{background:var(--paper);font-weight:800}
+.sumtb td.n{text-align:center;font-weight:700}
+.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%) translateY(20px);opacity:0;background:var(--ink);color:#fff;padding:10px 18px;border-radius:999px;font:600 13.5px var(--f-body);z-index:80;transition:all .25s;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.foot{text-align:center;padding:10px 0 36px;color:var(--mute);font-size:13px}
+.cf{position:fixed;inset:0;pointer-events:none;z-index:99}
+
+@media(max-width:640px){
+  .info .card{grid-template-columns:1fr}
+  .banner .bt{grid-template-columns:auto 1fr}
+  .banner .n{font-size:46px}
+  .banner h2{font-size:22px}
+}
+@media print{
+  .nav,.mode,.aud-box,.plan-tools,.actions,.badge-box{display:none!important}
+  .hero{min-height:140px}
+  body{background:#fff}
+  .card,.pbody{box-shadow:none;border:1px solid #ccc}
+}
+</style>
+</head>
+<body>
+
+<div class="mode" id="modeBar"><div class="wrap"></div></div>
+
+<header class="hero">
+  <img class="bgi" src="../img/s01-cover.jpg" alt="Parisian café morning">
+  <div class="wrap">
+    <div class="tt">
+      <span class="kick">DELF A1 TOUT PUBLIC · TEACHER EDITION</span>
+      <h1>DELF A1 Tout Public · Sujet Démo</h1>
+      <div class="au">Interactive French Exam Worksheet · Listening, Reading &amp; Writing</div>
+      <div class="meta">France Éducation International · 3 Collective Sections · 75 Points</div>
+    </div>
+    <div class="badge-box">
+      <div class="big">A1</div>
+      <small>Pass: 50/100<br>Min 5/25 per skill</small>
+    </div>
+  </div>
+</header>
+
+<section class="info wrap">
+  <div class="card">
+    <div><label for="fN">Candidate Name</label><input class="inp" id="fN" placeholder="e.g. Alex Morgan"></div>
+    <div><label for="fL">Class / Group</label><input class="inp" id="fL" placeholder="e.g. French A1"></div>
+    <div><label for="fG">Team / Note</label><input class="inp" id="fG" placeholder="e.g. Group A"></div>
+  </div>
+  <div class="intro-strip">
+    <strong>Official Audio:</strong> Use the official France Éducation International audio tracks from <a href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">exemples-sujets (Niveau A1)</a> (or play local MP3s placed in <code>audio/</code>). Toggle <em>EN Helpers</em> anytime for English support.
+  </div>
+</section>
+
+<nav class="nav" aria-label="Sections">
+  <div class="wrap">
+    <a href="#p1" data-pi="0" class="cur"><span class="dot" id="dot0"><span>1</span></span> Listening</a>
+    <span class="sep"></span>
+    <a href="#p2" data-pi="1"><span class="dot" id="dot1"><span>2</span></span> Reading</a>
+    <span class="sep"></span>
+    <a href="#p3" data-pi="2"><span class="dot" id="dot2"><span>3</span></span> Writing</a>
+    <div class="nav-tools">
+      <span class="tot" id="tot">Done 0%</span>
+      <button type="button" class="pill-btn on" id="btnEn" onclick="toggleEn()">EN Helpers: ON</button>
+    </div>
+  </div>
+</nav>
+
+<main class="wrap" id="app">
+
+<!-- ==================== PART 1: LISTENING ==================== -->
+<section class="part" id="p1">
+  <div class="banner">
+    <img src="../img/banner-listening.jpg" alt="Listening banner">
+    <div class="bt">
+      <div class="n">1</div>
+      <div>
+        <h2>Compréhension de l'oral</h2>
+        <div class="m">Listening Comprehension · 25 Points · ~20 Minutes</div>
+      </div>
+      <div class="pscore" id="ps0"></div>
+    </div>
+  </div>
+  <div class="pbody">
+    <div class="gvnote" data-gn="p1"></div>
+    <div class="en-help"><b>🇬🇧 Exam Tip:</b> In the real DELF A1 exam, you hear each official recording <strong>twice</strong> with 30 seconds to read and 30 seconds to answer.</div>
+
+    <!-- EX 1 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 1 · Message de Solange</h3><span class="ex-pts">4 points</span></div>
+      <p class="exd">Votre amie Solange laisse un message sur votre répondeur téléphonique.</p>
+      <div class="en-help"><b>🇬🇧 Context:</b> Your friend Solange leaves a voicemail message on your phone.</div>
+      <div class="aud-box">
+        <div class="aud-controls">
+          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 1)</a>
+          <audio class="aud-file" controls preload="none" src="../audio/ex1.mp3"></audio>
+          <span class="tr-wrap"><button type="button" class="aud-btn" onclick="toggleTr(this)">📄 Transcript (Key)</button></span>
+        </div>
+        <div class="transcript">
+          <div class="fr">« Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes... Bon, alors à samedi ! »</div>
+          <div class="en">EN: "Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home. You can come around 8 p.m. Oh! Can you bring two baguettes? We also invited Didier and Michelle... They're bringing dessert: an apple tart... Okay, see you Saturday!"</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="it" data-id="co1_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">Solange vous invite à...<span class="q-en">Solange invites you to...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="co1_1">
+        <button type="button" class="opt" data-i="0">A. prendre le petit-déjeuner</button>
+        <button type="button" class="opt" data-i="1">B. déjeuner</button>
+        <button type="button" class="opt" data-i="2">C. dîner</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co1_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">Quel jour est le rendez-vous ?<span class="q-en">What day is the get-together?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="co1_2" placeholder="Write the day in French...">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co1_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">À quelle heure est le rendez-vous ?<span class="q-en">What time is the get-together?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="co1_3">
+        <button type="button" class="opt" data-i="0">A. 08:00</button>
+        <button type="button" class="opt" data-i="1">B. 12:00</button>
+        <button type="button" class="opt" data-i="2">C. 20:00</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co1_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">Qu’est-ce que vous devez apporter ?<span class="q-en">What do you have to bring?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="co1_4" placeholder="Write what you need to bring in French...">
+      <div class="ans"></div>
+    </div>
+
+    <!-- EX 2 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 2 · Annonce à l'aéroport</h3><span class="ex-pts">5 points</span></div>
+      <p class="exd">Vous êtes en France. Vous entendez l’annonce suivante dans un aéroport.</p>
+      <div class="en-help"><b>🇬🇧 Context:</b> You are in France and hear this announcement at an airport.</div>
+      <div class="aud-box">
+        <div class="aud-controls">
+          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 2)</a>
+          <audio class="aud-file" controls preload="none" src="../audio/ex2.mp3"></audio>
+          <span class="tr-wrap"><button type="button" class="aud-btn" onclick="toggleTr(this)">📄 Transcript (Key)</button></span>
+        </div>
+        <div class="transcript">
+          <div class="fr">« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. Nous invitons tous les passagers à se présenter porte 28. Nous vous remercions de voyager sur la compagnie Air France et nous vous souhaitons un bon voyage. »</div>
+          <div class="en">EN: "Flight AF335 departing from Paris to Nice will depart at 15:40. We invite all passengers to go to gate 28. Thank you for flying with Air France and we wish you a pleasant journey."</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="it" data-id="co2_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">Quel est le numéro du vol ?<span class="q-en">What is the flight number?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="co2_1">
+        <button type="button" class="opt" data-i="0">A. AF335</button>
+        <button type="button" class="opt" data-i="1">B. AR315</button>
+        <button type="button" class="opt" data-i="2">C. AS305</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co2_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">L’avion part de…<span class="q-en">The plane departs from...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="co2_2">
+        <button type="button" class="opt" data-i="0">A. Lille</button>
+        <button type="button" class="opt" data-i="1">B. Nice</button>
+        <button type="button" class="opt" data-i="2">C. Paris</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co2_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">À quelle heure est le vol ?<span class="q-en">What time is the flight?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="co2_3" placeholder="e.g. 15h40">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co2_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">Où doivent aller les passagers ?<span class="q-en">Where must the passengers go?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <input class="inp" data-k="co2_4" placeholder="e.g. Porte ...">
+      <div class="ans"></div>
+    </div>
+
+    <!-- EX 3 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 3 · Programme de la journée</h3><span class="ex-pts">6 points</span></div>
+      <p class="exd">Vous travaillez en France. Votre assistant vous laisse un message sur votre répondeur téléphonique.</p>
+      <div class="en-help"><b>🇬🇧 Context:</b> You work in France. Your assistant leaves a voicemail reminding you of tomorrow's schedule.</div>
+      <div class="aud-box">
+        <div class="aud-controls">
+          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 3)</a>
+          <audio class="aud-file" controls preload="none" src="../audio/ex3.mp3"></audio>
+          <span class="tr-wrap"><button type="button" class="aud-btn" onclick="toggleTr(this)">📄 Transcript (Key)</button></span>
+        </div>
+        <div class="transcript">
+          <div class="fr">« Bonsoir. Je vous rappelle vos rendez-vous de demain, mardi. À 11 h, vous avez rendez-vous chez le dentiste. À 12 h 30, vous allez déjeuner au Club des Arts avec Madame Seguin. Et à 16 h, vous devez revenir au bureau pour la réunion avec le directeur de l'entreprise Nysol. Bonne soirée ! »</div>
+          <div class="en">EN: "Good evening. I'm reminding you of your appointments for tomorrow, Tuesday. At 11:00, you have a dentist appointment. At 12:30, you're having lunch at the Club des Arts with Mrs. Seguin. And at 4:00 p.m., you must come back to the office for the meeting with the director of Nysol. Have a good evening!"</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="it" data-id="co3_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">C’est le programme de la journée de…<span class="q-en">This is the schedule for...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="co3_1">
+        <button type="button" class="opt" data-i="0">A. lundi</button>
+        <button type="button" class="opt" data-i="1">B. mardi</button>
+        <button type="button" class="opt" data-i="2">C. mercredi</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co3_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">À 11 h, vous avez rendez-vous…<span class="q-en">At 11:00, you have an appointment...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="co3_2">
+        <button type="button" class="opt" data-i="0">A. au bureau</button>
+        <button type="button" class="opt" data-i="1">B. chez le dentiste</button>
+        <button type="button" class="opt" data-i="2">C. chez Madame Seguin</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co3_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">Où déjeunez-vous ?<span class="q-en">Where are you having lunch?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <input class="inp" data-k="co3_3" placeholder="Write the place name...">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="co3_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">À quelle heure est votre réunion avec l’entreprise Nysol ?<span class="q-en">What time is your meeting with Nysol?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <input class="inp" data-k="co3_4" placeholder="e.g. 16 h">
+      <div class="ans"></div>
+    </div>
+
+    <!-- EX 4 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 4 · Cinq situations (Images A–F)</h3><span class="ex-pts">10 points</span></div>
+      <p class="exd">Vous allez entendre cinq petits dialogues correspondant à cinq situations différentes. Notez, sous chaque image, le numéro du dialogue qui correspond. Attention, il y a six images (A, B, C, D, E et F) mais seulement cinq dialogues.</p>
+      <div class="en-help"><b>🇬🇧 Context:</b> Listen to the 5 official dialogues from FEI and match each image (A–F) to Situation n° 1–5. One image is unused.</div>
+      <div class="aud-box">
+        <div class="aud-controls">
+          <a class="aud-link" href="https://www.france-education-international.fr/diplome/delf-tout-public/niveau-a1/exemples-sujets" target="_blank" rel="noopener">🎧 Official FEI Audio (Ex 4)</a>
+          <audio class="aud-file" controls preload="none" src="../audio/ex4.mp3"></audio>
+        </div>
+      </div>
+    </div>
+
+    <div class="it" data-id="co4_all">
+      <div class="q"><span class="qn">★</span><div class="qtxt">Associez chaque image au numéro de dialogue.<span class="q-en">Match each image to its dialogue number.</span></div><span class="pts">10 pts</span><span class="score"></span></div>
+      <img class="qimg" src="../img/co-ex4-images.png" alt="Six situations A to F">
+      <div class="match-grid">
+        <div class="match-card"><b>Image A</b><select data-m="A"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
+        <div class="match-card"><b>Image B</b><select data-m="B"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
+        <div class="match-card"><b>Image C</b><select data-m="C"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
+        <div class="match-card"><b>Image D</b><select data-m="D"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
+        <div class="match-card"><b>Image E</b><select data-m="E"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
+        <div class="match-card"><b>Image F</b><select data-m="F"><option value="">— Select —</option><option value="1">Situation n° 1</option><option value="2">Situation n° 2</option><option value="3">Situation n° 3</option><option value="4">Situation n° 4</option><option value="5">Situation n° 5</option><option value="none">Unused</option></select></div>
+      </div>
+      <div class="ans"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== PART 2: READING ==================== -->
+<section class="part" id="p2">
+  <div class="banner">
+    <img src="../img/banner-reading.jpg" alt="Reading banner">
+    <div class="bt">
+      <div class="n">2</div>
+      <div>
+        <h2>Compréhension des écrits</h2>
+        <div class="m">Reading Comprehension · 25 Points · 30 Minutes</div>
+      </div>
+      <div class="pscore" id="ps1"></div>
+    </div>
+  </div>
+  <div class="pbody">
+    <div class="gvnote" data-gn="p2"></div>
+
+    <!-- READING EX 1 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 1 · Annonce dans un centre commercial</h3><span class="ex-pts">6 points</span></div>
+      <p class="exd">Vous habitez en France. Vous lisez cette annonce dans un centre commercial. Répondez aux questions.</p>
+      <div class="doc-box ad">
+        <em>Bonjour,</em><br>
+        Je recherche une personne pour garder mes enfants de 1 et 7 ans. Il faut être disponible pour travailler les jeudis, vendredis et samedis soirs après 17 heures. Vous devez habiter dans le centre de Limoges ou avoir une voiture.<br>
+        Tarifs : 45 € pour une soirée.<br>
+        Expérience avec les enfants souhaitée.<br>
+        Si vous êtes intéressé, appelez-moi au <strong>06 45 08 52 49</strong>.<br>
+        <div style="text-align:right;font-weight:700;margin-top:6px">Anna Lemaître</div>
+      </div>
+      <div class="en-help"><b>🇬🇧 Translation:</b> "Hello, I am looking for someone to babysit my children aged 1 and 7. Must be available Thursday, Friday, and Saturday evenings after 5 p.m. Must live in central Limoges or have a car. Pay: €45 per evening. Experience with children preferred. Call 06 45 08 52 49."</div>
+    </div>
+
+    <div class="it" data-id="ce1_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">Cette annonce concerne quel travail ?<span class="q-en">What job is this ad about?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <img class="qimg" src="../img/ce-ex1-q1.png" alt="Job options A B C">
+      <div class="opts" data-k="ce1_1">
+        <button type="button" class="opt" data-i="0">Image A</button>
+        <button type="button" class="opt" data-i="1">Image B</button>
+        <button type="button" class="opt" data-i="2">Image C</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce1_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">Quel jour devez-vous travailler ?<span class="q-en">Which day must you work?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="ce1_2">
+        <button type="button" class="opt" data-i="0">A. Le lundi</button>
+        <button type="button" class="opt" data-i="1">B. Le mercredi</button>
+        <button type="button" class="opt" data-i="2">C. Le vendredi</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce1_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">Il faut être disponible...<span class="q-en">You must be available...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="ce1_3">
+        <button type="button" class="opt" data-i="0">A. le matin</button>
+        <button type="button" class="opt" data-i="1">B. le midi</button>
+        <button type="button" class="opt" data-i="2">C. le soir</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce1_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">Combien est-on payé pour une soirée ?<span class="q-en">How much are you paid for one evening?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce1_4" placeholder="e.g. 45 €">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce1_5">
+      <div class="q"><span class="qn">5</span><div class="qtxt">Si vous êtes intéressé par l’annonce, que devez-vous faire ?<span class="q-en">If interested, what should you do?</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <input class="inp" data-k="ce1_5" placeholder="Write the action + phone number...">
+      <div class="ans"></div>
+    </div>
+
+    <!-- READING EX 2 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 2 · À la bibliothèque municipale</h3><span class="ex-pts">6 points</span></div>
+      <p class="exd">Vous êtes en France, dans une bibliothèque. Vous lisez le panneau suivant. Répondez aux questions.</p>
+      <div class="doc-box sign">
+        <strong>BIENVENUE À LA BIBLIOTHÈQUE MUNICIPALE !</strong><br>
+        • Au premier étage : les livres pour enfants, les journaux.<br>
+        • Au deuxième étage : les livres pour adultes, une salle de travail, une salle internet et la cafétéria.<br>
+        Pour aller à la salle internet à partir de l’escalier, marchez jusqu’à l’accueil, puis tournez à gauche. La salle internet est la deuxième salle après les toilettes, à gauche.<br>
+        <strong>Horaires d’ouverture :</strong><br>
+        – du lundi au vendredi : 8 h - 12 h<br>
+        – le samedi : 8 h - 19 h
+      </div>
+      <div class="en-help"><b>🇬🇧 Translation:</b> 1st floor: children's books, newspapers. 2nd floor: adult books, study room, internet room, cafeteria. Directions from stairs: walk to reception (accueil), turn left; internet room is the 2nd room after the restrooms, on the left. Hours: Mon–Fri 8am–12pm; Sat 8am–7pm.</div>
+    </div>
+
+    <div class="it" data-id="ce2_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">Les livres pour enfants sont...<span class="q-en">Children's books are...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="ce2_1">
+        <button type="button" class="opt" data-i="0">A. au premier étage, avec les journaux.</button>
+        <button type="button" class="opt" data-i="1">B. au deuxième étage, à côté des toilettes.</button>
+        <button type="button" class="opt" data-i="2">C. au deuxième étage, derrière la salle internet.</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce2_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">Dans la bibliothèque, il y a…<span class="q-en">In the library, there is...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <div class="opts" data-k="ce2_2">
+        <button type="button" class="opt" data-i="0">A. une cafétéria.</button>
+        <button type="button" class="opt" data-i="1">B. une salle de cinéma.</button>
+        <button type="button" class="opt" data-i="2">C. une salle de spectacle.</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce2_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">Dessinez, sur le plan, le chemin pour aller à la salle Internet. Marquez d’une croix (X) où se trouve la salle Internet.<span class="q-en">Draw the path from the stairs to the Internet room and mark X.</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="plan-wrap" id="planWrap">
+        <img src="../img/ce-ex2-plan.png" alt="Library floor plan" id="planImg">
+        <canvas id="planCanvas"></canvas>
+      </div>
+      <div class="plan-tools">
+        <button type="button" class="b" onclick="clearPlan()">🧹 Clear Drawing</button>
+        <button type="button" class="b pri sol-btn" onclick="drawSolutionPlan()">✨ Show Correct Route</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce2_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">À quelle heure la bibliothèque ouvre-t-elle le matin ?<span class="q-en">What time does the library open in the morning?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce2_4" placeholder="e.g. 8 h">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce2_5">
+      <div class="q"><span class="qn">5</span><div class="qtxt">Quel jour est-ce que la bibliothèque est ouverte l’après-midi ?<span class="q-en">Which day is the library open in the afternoon?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce2_5" placeholder="Write the day in French...">
+      <div class="ans"></div>
+    </div>
+
+    <!-- READING EX 3 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 3 · Les petites annonces</h3><span class="ex-pts">6 points</span></div>
+      <p class="exd">Vous êtes en France. Vous cherchez du travail. Vous lisez ces annonces dans le journal. Répondez aux questions.</p>
+      <div class="ads-grid">
+        <div class="ad-card"><h4>Annonce 1</h4>« Sport plus » cherche un vendeur de chaussures à partir d’octobre.</div>
+        <div class="ad-card"><h4>Annonce 2</h4>Le restaurant « Bon appétit » recherche des serveurs pour l’été (juin - septembre).</div>
+        <div class="ad-card"><h4>Annonce 3</h4>Médecin recherche une secrétaire pour 3 semaines en août. Tel : 04 44 57 65 00.</div>
+        <div class="ad-card"><h4>Annonce 4</h4>URGENT ! Jeune homme cherche un / une professeur(e) de danse pour apprendre la valse avant la date du mariage, le 30 mai. Tel : 06 89 64 53 20.</div>
+        <div class="ad-card"><h4>Annonce 5</h4>Le club de football de Briançon recherche un joueur (15-17 ans) du 1er septembre au 30 février. Contacter Michel au 04 92 21 43 28.</div>
+      </div>
+      <div class="en-help"><b>🇬🇧 Vocab Clues:</b> <em>vendeur de chaussures</em> = shoe salesperson · <em>serveurs</em> = waiters · <em>médecin</em> = doctor · <em>mariage</em> = wedding.</div>
+    </div>
+
+    <div class="it" data-id="ce3_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">Qui propose un travail de serveur ?<span class="q-en">Who is offering a job as a waiter?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce3_1" placeholder="Write the name of the place...">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce3_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">Le docteur offre un travail pour combien de temps ?<span class="q-en">For how long is the doctor offering a job?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce3_2" placeholder="e.g. 3 semaines">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce3_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">Quelle est la date du mariage ?<span class="q-en">What is the date of the wedding?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce3_3" placeholder="e.g. le 30 mai">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce3_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">Quand commence le travail à « Sport plus » ?<span class="q-en">When does the job at "Sport plus" start?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce3_4" placeholder="e.g. en octobre">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce3_5">
+      <div class="q"><span class="qn">5</span><div class="qtxt">Michel travaille…<span class="q-en">Michel works...</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="opts" data-k="ce3_5">
+        <button type="button" class="opt" data-i="0">A. dans un restaurant.</button>
+        <button type="button" class="opt" data-i="1">B. dans un club de sport.</button>
+        <button type="button" class="opt" data-i="2">C. dans un magasin de chaussures.</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <!-- READING EX 4 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 4 · Que faire à Paris ?</h3><span class="ex-pts">7 points</span></div>
+      <p class="exd">Vous faites des études à Paris. Vous voulez faire une sortie avec d’autres étudiants. Vous lisez cet article sur le site internet de l’université.</p>
+      <div class="doc-box web">
+        <strong>Que faire à Paris ?</strong><br><br>
+        S’il fait beau, l’après-midi vous pouvez aller au jardin du Luxembourg et, le soir, vous pouvez faire un tour en bateau jusqu’à la Tour Eiffel.<br>
+        S’il pleut, allez visiter le musée Carnavalet sur l’Histoire de Paris et finissez la journée avec une pièce de théâtre à la Comédie-Française.<br>
+        Au restaurant Paris Musical, près des Champs Élysées, vous pouvez voir des spectacles et manger pour 21 €.<br>
+        Réservez vos billets dans le bureau 127 de l’université, du lundi au vendredi (10 h - 18 h).
+      </div>
+      <div class="en-help"><b>🇬🇧 Translation:</b> If nice weather: afternoon at Luxembourg Garden, evening boat tour to Eiffel Tower. If it rains: visit Carnavalet Museum and end with a play at Comédie-Française. At Paris Musical restaurant (near Champs-Élysées): shows + meal for €21. Book in office 127 at university, Mon–Fri 10am–6pm.</div>
+    </div>
+
+    <div class="it" data-id="ce4_1">
+      <div class="q"><span class="qn">1</span><div class="qtxt">L’après-midi, s’il y a du soleil, dans l’article on vous conseille...<span class="q-en">In the afternoon, if sunny, the article advises you...</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="opts" data-k="ce4_1">
+        <button type="button" class="opt" data-i="0">A. de visiter un musée.</button>
+        <button type="button" class="opt" data-i="1">B. d’aller dans un parc.</button>
+        <button type="button" class="opt" data-i="2">C. de faire un tour de bateau sur la Seine.</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce4_2">
+      <div class="q"><span class="qn">2</span><div class="qtxt">Quel musée on vous conseille de visiter s’il pleut ?<span class="q-en">Which museum do they recommend if it rains?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce4_2" placeholder="Write the museum name...">
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce4_3">
+      <div class="q"><span class="qn">3</span><div class="qtxt">Le soir, s’il ne fait pas beau, on vous propose...<span class="q-en">In the evening, if bad weather, they suggest...</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <img class="qimg" src="../img/ce-ex4-q3.png" alt="Evening activities A B C">
+      <div class="opts" data-k="ce4_3">
+        <button type="button" class="opt" data-i="0">Image A</button>
+        <button type="button" class="opt" data-i="1">Image B</button>
+        <button type="button" class="opt" data-i="2">Image C</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce4_4">
+      <div class="q"><span class="qn">4</span><div class="qtxt">Le restaurant proposé dans l’article est à côté…<span class="q-en">The suggested restaurant is next to...</span></div><span class="pts">2 pts</span><span class="score"></span></div>
+      <div class="opts" data-k="ce4_4">
+        <button type="button" class="opt" data-i="0">A. de la Tour Eiffel.</button>
+        <button type="button" class="opt" data-i="1">B. des Champs-Élysées.</button>
+        <button type="button" class="opt" data-i="2">C. du musée Carnavalet.</button>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <div class="it" data-id="ce4_5">
+      <div class="q"><span class="qn">5</span><div class="qtxt">Où pouvez-vous réserver ?<span class="q-en">Where can you book?</span></div><span class="pts">1 pt</span><span class="score"></span></div>
+      <input class="inp" data-k="ce4_5" placeholder="Write the office/place...">
+      <div class="ans"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== PART 3: WRITING ==================== -->
+<section class="part" id="p3">
+  <div class="banner">
+    <img src="../img/banner-writing.jpg" alt="Writing banner">
+    <div class="bt">
+      <div class="n">3</div>
+      <div>
+        <h2>Production écrite</h2>
+        <div class="m">Written Production · 25 Points · 30 Minutes</div>
+      </div>
+      <div class="pscore" id="ps2"></div>
+    </div>
+  </div>
+  <div class="pbody">
+    <div class="gvnote" data-gn="p3"></div>
+
+    <!-- WRITING EX 1 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 1 · Formulaire d'hôtel</h3><span class="ex-pts">10 points</span></div>
+      <p class="exd">Vous êtes en vacances en France. Vous remplissez ce formulaire dans un hôtel. (1 point par bonne réponse)</p>
+      <div class="en-help"><b>🇬🇧 Tip:</b> French dates use <strong>DD/MM/YYYY</strong> (e.g. 15/08/1998) and French postal codes have 5 digits.</div>
+    </div>
+
+    <div class="it" data-id="pe1">
+      <div class="q"><span class="qn">★</span><div class="qtxt">Complétez le formulaire.<span class="q-en">Complete the hotel registration form.</span></div><span class="pts">10 pts</span><span class="score"></span></div>
+      <div class="form-grid">
+        <div class="f-row"><label>Nom (Last Name)</label><small>Pre-filled in exam</small><input class="inp" value="DUPONT (XXXXXXXX)" disabled></div>
+        <div class="f-row"><label>Prénom (First Name)</label><small>Your given name</small><input class="inp" data-f="prenom" placeholder="e.g. Alex"></div>
+        <div class="f-row"><label>Date de naissance (Date of birth)</label><small>DD/MM/YYYY</small><input class="inp" data-f="dob" placeholder="e.g. 14/05/1999"></div>
+        <div class="f-row"><label>Nationalité (Nationality)</label><small>In French (feminine form)</small><input class="inp" data-f="nat" placeholder="e.g. américaine / vietnamienne"></div>
+        <div class="f-row"><label>Courriel (Email)</label><small>E-mail address</small><input class="inp" data-f="email" placeholder="e.g. alex@email.com"></div>
+        <div class="f-row"><label>Adresse (Street address)</label><small>Number + street name</small><input class="inp" data-f="addr" placeholder="e.g. 12 rue Victor Hugo"></div>
+        <div class="f-row"><label>Code postal (Postal code)</label><small>5 digits in France</small><input class="inp" data-f="zip" placeholder="e.g. 75005"></div>
+        <div class="f-row"><label>Pays (Country)</label><small>In French</small><input class="inp" data-f="pays" placeholder="e.g. États-Unis / France"></div>
+        <div class="f-row"><label>Téléphone (Phone)</label><small>10 digits in France</small><input class="inp" data-f="tel" placeholder="e.g. 06 12 34 56 78"></div>
+        <div class="f-row"><label>Profession (Occupation)</label><small>No article needed</small><input class="inp" data-f="prof" placeholder="e.g. Étudiant"></div>
+        <div class="f-row"><label>Date (Today's date)</label><small>DD/MM/YYYY</small><input class="inp" data-f="date" placeholder="e.g. 01/12/2026"></div>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+    <!-- WRITING EX 2 -->
+    <div class="ex-head">
+      <div class="ex-title-row"><h3 class="exh">Exercice 2 · Lettre d'invitation</h3><span class="ex-pts">15 points</span></div>
+      <p class="exd">Vous écrivez une lettre à un(e) ami(e) français(e) pour l’inviter dans votre pays pendant les vacances. Vous lui parlez des activités que vous pouvez faire ensemble. (<strong>40 mots minimum</strong>)</p>
+      <div class="en-help"><b>🇬🇧 Prompt:</b> Invite a French friend to your country during the holidays and describe activities you can do together (40+ words).</div>
+    </div>
+
+    <div class="it" data-id="pe2">
+      <div class="q"><span class="qn">★</span><div class="qtxt">Rédigez votre lettre (40 mots minimum).<span class="q-en">Write your letter (minimum 40 words).</span></div><span class="pts">15 pts</span><span class="score"></span></div>
+      <textarea class="inp" id="pe2Text" data-k="pe2" rows="6" placeholder="Salut Paul,&#10;Comment ça va ? Je t'invite à venir..."></textarea>
+      <div class="meter" id="pe2Meter">
+        <i><b id="pe2Bar"></b></i>
+        <span id="pe2Count">0 / 40 words minimum</span>
+      </div>
+      <div class="ans"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ==================== ACTIONS ==================== -->
+<section class="actions">
+  <div class="card">
+    <h3>Submit or Print Your Worksheet</h3>
+    <p>Generate a shareable result link to send to your teacher, or print a clean copy.</p>
+    <div class="row">
+      <button type="button" class="b pri" data-stud data-do="send">📤 Send to Teacher</button>
+      <button type="button" class="b" data-do="a4">🖨 Print A4</button>
+      <button type="button" class="b warn" data-stud data-do="reset">↺ Reset All</button>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">DELF A1 Tout Public · Interactive Worksheet · Adapted from France Éducation International Sujet Démo</footer>
+
+<!-- MODAL: SEND TO TEACHER -->
+<div class="modal" id="mSend">
+  <div class="box">
+    <button type="button" class="x" onclick="closeModal('mSend')">✕</button>
+    <h3 style="margin-top:0">Send Answers to Your Teacher</h3>
+    <p id="sWarn" style="color:var(--r);font-weight:600"></p>
+    <textarea class="inp" id="sLink" rows="3" readonly onclick="this.select()"></textarea>
+    <div class="row" style="margin-top:12px">
+      <button type="button" class="b pri" data-do="copy">📋 Copy Link</button>
+      <button type="button" class="b" data-do="mail">✉ Email</button>
+      <button type="button" class="b" data-do="qr">📱 QR Code</button>
+    </div>
+    <div id="qrOut" style="text-align:center;margin-top:12px"></div>
+  </div>
+</div>
+
+<!-- MODAL: TEACHER COLLECT RESULTS -->
+<div class="modal" id="mSum">
+  <div class="box">
+    <button type="button" class="x" onclick="closeModal('mSum')">✕</button>
+    <h3 style="margin-top:0">Collect &amp; Grade Student Results</h3>
+    <p style="font-size:14px;color:var(--mute)">Paste one or more student submission links (<code>#r=...</code>) below (separated by spaces or newlines):</p>
+    <textarea class="inp" id="sumIn" rows="4" placeholder="Paste student #r=... links here..."></textarea>
+    <div class="row" style="margin-top:10px;justify-content:flex-start">
+      <button type="button" class="b pri" data-do="read">✓ Grade Links</button>
+      <button type="button" class="b ok" id="bCsv" style="display:none" data-do="csv">⬇ Export CSV</button>
+    </div>
+    <div id="sumOut" style="margin-top:14px"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script id="wsdef" type="application/json">{"id": "delf-a1-demo", "gv": true}</script>
+<script id="wskey" type="text/plain">6vKraOhm7rLfFCJ1Gf2rycykvMCUQmR2ytheLuaZLn0uz58yLMGu6jeF8SN8c3NWwVSSngJNKg--C_k0leK-qqkmN-r5Oa3vL2mU6fz3tOwGzSqvGpGgUA7QVEE8_IQZgtuBQaJ_dcLQHE-asbUU-cG-cLqkIftFLoGUxJaberwRrgPA7510G_ESnJSML0kl7hXsu4CoVtN7b9rnSerkBliEq6PcuDJJXHY0pKeUZ0fn72-CXccjOn9ALlBqZXWidcMkjHAFKoTPU7-wAbC3awjWHxrll5EU3hmXQgLlUcgN-evvHVK334FBqbjxVEb3zvq3NevDOV1uQqQ7WVrOBhDbdY52xHLaIzcagGdlolnSNBh6at7F4xEl4BtINFnr_miRvBJGchIphP1PVJuJiuuz-jdC4WHbCWfC2ACMuNjd5Gno8zgeKGFJPrdkoTS3oHhQZkPiQIg_c7u9FPChH78OZ6PgfhCRokJDgb6SuHCmcH6-oH-amp6M3Mm3MbVexC63DZ5C_5-RM-G4-monCj0PLAouyaW7TGtIhLPXGEu33hSH50ZYXTc6UhZyx-_f2jVQZJHD8gT4SuaMjGUuTJa0fTkE-0kt7t6G813ZBM3yS4-Zsi-rRHgO70wwWkl3BosV_OdOz2I6de5dTFRfP738DakRYfHZaY8sKYTQboGVlP4mVYVDKihnWIbHPwf-e8p9Cx5B_5CNocNzx8YE9m04H9FmhV4MMmHT8-ER3VGclF1PJkcHux-X-PBmbZqpPlx5hOg6RrgqLp8_vxnnfhaGbGh3YIU5CYMzPUx-zd3Zayry27TrOZ10HFOriBSsBjmje-VMSQ2eKreaE9nZhsR21hzLVP-OSqwW4TX5pxJvmZ12qNIOHcLUqzuYvCJ-kztSpZvunACu9DjeHqu8Eh0Fq5z0dcZ8Ke1z4sfNHcBPpupY3FNnMmRrKPDyHmld3qDnYIam_pIajcII9o5i8Il2PrfvykUygti7rf1-qzKb4U7MYcyTdTqrBCEQZaPW_JgVQ4W09nUkw-GcLdzWA8ob4g7_cFFs8JJy5QRIvypr0znAeuJQDx2WbAAo9NfNFHMBBJBNKhzOY1-ynuV44ho53JupHithq-WkGUzqh7WWXqX2ctGLZmNhfe5P3QMZldGvDj2A-0uMxgbHkwMIdBnHWsm95Yq3I2k_nX7JJhY-F9TH0_Kdh3hfsChqWrT6UHAsscOgEsZBFGDtdpVmfNDW1G0TIkKyhGoItQroQlTflc-p38Jg7q8tQnTBJ2ivrYnhECjVxwS6Es3tB6zgSWenZ_k-UadeblYd3u8s05muUg5GqZNTti9HC-Ou-gVLPz3OIVTM9dBK5zsFRrxLqilk5kT9ihsmjxjNaCbMkR6IID2sksTe7J8y20qxlY-sXV0ueraCUsz8kpLIowZpAvkQzdwQBEEAuilmp_o1WKgM8dL8gnDePDNzdFarD0ZpQ4HyHNT2wNpifJAkxmN630sHF-niVocgHJ9JiaPKipbB57l3PfjAmdK9gsVYflFR-uUIV2i-8Vm6rX_AFYkUqHt5qI3KDoE0vQhdv1euwpJKvw8Jq8HZMm5VehEGxeV32nLutv_U58iymqcvX3FbCJqX7oo3o-B8gbAlBXyWGfcFQTl8z1Vm6vHaof1xGBaWyTqn-Yg6Upn9nqM0PuPFuZ8vnd3tTKtRwzqpl__gJ_T4reGlP9LrjdQUf8CRtlzh89RV2Ekr3Gjuxe1VeQn7ywQaWTUUV1Cg0kJ9FAHTM1nacYlTu5fbNFqs-JwNEz-5l4vG51XfP2eXEgVNAJBYhLFP2_Hpn5lBMc_EuVfqh962joY6n9gpThzDyDU8467Nr19g1uI7UNO4h-G91Xit2rwe_UK6g_0RW1QCc_JQpGHqd6DAQxIA3gMBJF9exAa9mTf9eGV73Povs1VsbLaUR5OqsiWhplSuBEW9XmLp2J2zmRue58NWPktsfF9_O1hdgxG7wEHMWAgrg0vqTCeW0ebk-UVdIT_h7gHJPnWmajDUZPd3A2FedBNWm1PyV049qYoMJ_h2ild7Ypf08bdA0I4njjIm6Yty3U5ZjkXGpLjCAQ_3d07GL4c3BT2VmPUDkI5jrv8tKzmsCfpgEo97jFHVHH-69c-2-t1Zvd9FGF3KCfucEOX39Iw4qSY0FhXjIn7tLGUAKLgSSrbI8l2PzV-cDiiaJSKXiQ4zEPdAzqM2iRAnFZSeH1wZ1YWX2Qhyndvru1_MBQFVyxDTjtn2Mo0jD3j94BbQliR-XOgoYgYKTfmwJGa0rnONIQGnhYVN2IrSgoJ7bePMykspnWJH6lKOOisNwVsTABSUPDUeU4r6yJJcZcFm0G8kfIuKAAR144vI0Om3A25KqB_onfqLq_hc9FwMx5G7m7ZS-2kKZ5dawLdr6b5eFpJEUqXtLVviSnFjAdlNTi56-hHGBOdsKCOkQR5fJU6GOqTUI5rc1pskjPGGnQ21YgOVIHkbEm8uyfc4k6Gw6nMa_VFJd9kdE1_krNg8yY85pXfGhnjaiqopBO8UFjzaoaL4QW9NUBw-nlXfzbYzKVBtHeI6kxJTSOVKxNcxUEB8USUUxzcDMb0kezXBr5npO3bZNu3YVZBiAiPGGi9jDHvu3uqg-Ig0Z5zEi7tRkR_YVyUpAZTec0OtZMao7B3PStUEHbQRjL7ug6dVrlsGKHaVnkzkX9KADpKKMb1ernYRXJsKkCFBVktWV59fZHJj4BfDzdT20Ru7LjSey8FH7XQzUItdYtTwN4KKHGUJD1qhutEhV7yeeCNIe7QoVEWuBqDCSf45RPFAftwZCCyJ3sxF11z3EjrSs8HAm4XHmlzxPaxVRBRkMeGQw6_9L89f9iIz9ix_90uzbQY3sGZfimG0H1mklE7qxSh2xh4aTpod022t43w0p4KtnN4yaxYHdsVelXgDshm8RlQU7l6ZWS0xbQJJheKUdjewXmvLj2oX6Z30xF-PTuPsIbte3SAqojLUSyam5bpW47_zLAWvafymH8wq9uOJhWK9WaKSBhYpiBfReIKVnQaKNUzM2NGVlXhNimP575rxhRU0e-oL3PWuWKBxuIYFfGCKtjFDrdWM4ZJ1in06ct9TBw3y146XLs1XOGIl4RdsxjAVzcYPLCQscqRd71Q5E0L7CohIVsC976S3Wdsjn6tdTz0t_tB7FzDAzStQ47io1HAtaCESvg05lRlsttX435cqS_HVvY_NdkVjECm2oiKsc99erCKhWrTwEKxAjPeecQOzzEtW_yGP6QqsjijLJdFdNMcmQ9tH_sLXTau_153gtulqaNkxgrG3ijB_pviMT4NkCE7rtG888mqpzfDGM5aNK_DD5TyEa1lcDXDnNaE7KmCsMqr7bCorAZ2EF7SfVdvz3Nej0U6ONy8IH25QLWTlUHRXXESgTEJLsmolg6XZCL6fEr3k-sw_vucLwTvMm_YvJWCQo5OAOrzehNP2TBZldvS8UTbA7oXj4cIQg9WL3LKPdpSCAu3vLY9c_r5Y0CD8I5FRhNhYXU-a4GLB_65NgdFDeH1b-OBZZpc7nLS-77q9jC2k3_LdIF1tBGWYLpbO1PH4slwnqa5iscnIXeFXGOCZyWQPNTrUPrp3v6YjKoq6lh0tmvfmt1ISOfni9aid3BdbBg_uvngH0b6ItcW3hq9eQp67-q57EHZsmjrotWaJmdGmWCtFoO2Lj2xfEirxaATEhlNo-Aspk423rV-2tIhrWKJerAEMMtpiVXKpjjpKsqwhG-WWzY72lhSVsCa-743in4lUS8WlnL2vWL5UT_1IURvVduaJsi6nxoQmhTJ658JwOO_otS_oXuXNibD6CXJWQBUQ_HT4zMWSmZd_nU104dq4CICxwj8_TOnPaGv0S4JusZBGVz5bk9e1R9rwuxq7urjG5DHn5ChwRYRCcFMfrrBQvYt_ooiFQKbpnEaootuQ9FBrzQZdd4lzwfJSedMEsfUR5gnLsBln0-4AYgnc63n62RtTexcT6ux-d_vHh98nmV77IT6TBQJD_JUdDdcbR--cXzM-8JjAQcfqAISIhD5D7csTGx3VvwPpCjwgSNlANYEXOBhOS9r9Mb_xmZHROqtKk_hKZeFrHKFt1l5F8DjVXA5XThggmbPlOwJ5yt7NP8NmuT59_R8juzeLXwzMd05sf1bwwcszPsgjYODyIZozjRySkVkS0KVoDTCMflVSUfvH3h-A7sKgwBorhWYOVUF1GQ9XBOI7NeJx1g4SyKMiJ3i4EXtHpiSvLpH0FdylE1BlTeK6z6ayu0UJ4t9iAKY7NOBG6MDaCl-yYbxcszInzzYtIVbPaBE6j8Hi4cNoTjAQq06bErgjm_xxtvZIkrrZ5CjoXafyB5y-n6yJCsIyKanTW_nJjLcMLWMzvVnmku0p4lITsyxfXyM5dMKUysMsM0ojYiVpz7W0R6QMGTS30gcCMcqOluD1En0X_Tds0DaFeF3f6CffivroKUZMsRTkCqW-HQ-MOb0kK1D7HKLawCMxevLtvF5Ul9p3tvU9V1UtUeBtxznMWaf0d9mOJdgzCn9P7Gi0fXEoqR2-JYEuPiUW-a3txfH3S6elu44W58wqdMv-wuYFz98j8Da2mPo2tpDRz8f5Wxv_GSQWZypzMEZ3i_zrpmKc2Bx7-k7Pf-P-X-dOG060esMicgDeCqvGHUvnq7VnXSJmLPkuqJssEBi_Nxb1tVawKZgFasaJzNK4ZJ40586NKp2kDtvfFBjEOVk-I0XbUtAG09NxjusGvMvyWPsW8A7I6-OUpZnx5H6S3QGyi_t_Alz4uQh5QUOIyUATsBlT_GV_zlRraDfypKYB_Mv6eLRX0v3suRmMGbYCCMNBr0ml9WD7w7bkJHHCVy50AV83y_fESsiUA-0dUWSOgOU6Vf20_OSbI6d0dDiEI6bPz1iPZSFa8nXXbxUvhCuWQUyBOhkK_JcAJDvXdCPh8H6cFmNtiw3-wa7qVYoQ_BnYxnEd52QuMaovV1-q5X7vKojTYthQripx8Bq5kjSMrBa5Yh2kNr9YJP4wWanhJZAyh1babAPi--vKfgN61KlQeKPMbIdcIB_o8Mq6CVbrOF6teOkUvhB7xW64GSHDh09UinPGnVyLewP_6Po83xFm2xFzFG9Cm6Yh-yjdcrJb_wbGwl9i33_xRIWn_YzUIJ2lsWsEduz9KlIHuIQKO753d1yIaXDNgazkZyJOB2CJX3sg9TLzEQS4shr-eGhwRN6mGFwY5oltWxqNFeqA8mX4lWopgTgLN7_GfKp2uOVReJIBhzioZ7xgZaakEfdBsHdzHitYx0cNO_bG9NcjLqFjvKAmhGdd8F5SsVPVhQGh8SxLt4J35Bmuy6o-iLZMepnd6CMMczbIHctX_2ZcGNGZ9IvodeHcy10ggud60tIICxwSiGzwGaAK3il3hfpeGxuOQNDEQ5W74UoxjyIQmxQwfJcWMyO_LV-XLsOf1x6BSBWKUN14Ok5UItgBv-8ES1lhpAguM4bGRo1E4bZC3YLO_wzrHd4WabBHLS7dfdbGHmPH4ohP_lzXSyt7ujnTyNjI0NZbHGrNgp5UTohLaq-gdT9j0uFgxoDw1Zb35o_Y3Rbf5pp67FTqwzP8blskayoK4yWoMMa6cBS6z5lz8aoWy4PMwOlsNK3_CeVVZ-FouGtbhDGHEu8V2QXF5n9_2yH61Y2jUFQ6tTWeLPbLZE5MWLFhCLg4DFxCHAkSzd7oMbRSgyzuGufWdxE_dECM5uEv9Rr0X2661fXQeEg5gn5CHRgnu10QAsQ3GaO9b_zTkpl6Qd5XbWl7NsG5i_UCXjYHDbPKHsPD2qDC1DOwc-8NijqCL2BHtlgnQc3eRTaEBGAIYz5uRi7bKHLNdHzSNKoe3PunLTe7zRec_DpBHfcUj_GfyvEAvWCBbrEleiZ_R3WrGVfDNztoRP-xYg4ezmoVN0sMt1hOUZ2aOLl8zfapq6NeBjAjjVwL5E7dKLvJNFJZ4KRhkgNvUpySUlmdj07S4D4EHkIoT2DI_8sGjeoxxfE7HJE_xXwK5Dkm4JWhpAzaqsmcvRSjl_ONh4MBQh7nxEfarOfd6V0jcDTu6QmqcEKvYkq3BwLfpdOrajJcoj-P2wdGvpkRuaeKF0g32JftZcyEPa550JcgVn_ZtyUmHjNQqswrgh6Nm1ZknTUP0r9WgpwdfQYDZ7K0SWGLN1GvhGs3I187rxyLdomg10f_dG_5zHYbVDNUc0_zwqr1UooF_-ey0YWn5usR1ywMWa-DZ_0Gu3ZGaGvJBy0oheYcSKYOw1NKoKMkUjRpZR8FSGWR5J0YnP3AH7VEuw8FZ3XXvlLJxR5q4czpKcC3cQen318D-mKZShWPDDfAP2Cl6jyERf-j9HpnuSxqOSP-WTWcCxz4OUQZectuqaWpKJDmp11Q-dV2D6hb0j9d73s_HlyktlJmAGvzo6YLb58UHUaDXZdqfErWyko3a7bhyp-YPBp3_vHJPjbLjeoxEdWQVm1DEO-FLsDPPjKH_CVM8LYv98VVJY9IwztpreVaeRQARoqAOrLylkokec9FebS7MJf3zfqCWE_j1w87kjm43nOJLqitPk8EiSy2gsQOKZQtxCy0AykSbsAWOKAJcdry1holMMiMj4mVTg_XujJGnKKoEScImPLL1K4KlFcPx1ZjC0ot1593Q4zV81FtM8SwWRwfiaC4ELo9I-G5CFBUT3g0bKhd30GRU2VLFiYzqZZkc3wLzsAxu8qtbZf41Ak9cDEZ8WC10V-BsJSr0GX2V4mu-U-x2C1Dpv9QO_grHLYAwZxuqt81Dh-8dP1exIKN_OrcVuyxEO5HjlFh3Mh7z6FtN5ukMfqgjqOgqNFkcSQ8tFHoI3N01-F8gna6270rGY-brRH5B5OHFKwr9gIIGtsMhYPBq3HoGqb2C35DEKB0nk4tgAzup9Ny9e2D8ISQ5TLYNhbcCJBF2VBi8CrRa2FYj-Y4OYurUhCcXbqX869WWFEVCXrcoc4ww-Os6oOWqgcPNhnGkZAiGnm022DHtcaxO0fLY-EHf6j8X18vaR6R3ugYMGfvs8Aka10rfAR5rTkZaeRy2FFFi84UxDZz9k6Q8506y8-i8n5phqlzHZ-p851fRe3ySwi0hIZrUQAvY4Nktz3rCxvXXidRFakAK9VXH6N40KW3u9NSZCnZfaeVwSlUKGlwiZFGA30pYYrr0GmDkLL1sexcOCgxTiTWGfLX7NkA-CXOv0qeyqq1ODrf1dAwasBKQdhrDA50HWpcsW1ItoZ2-kbeW-0UMhNrFYVagB7hHbbjSh6IQShXF11IJJFY72tkvoHLtdpGyWDhtecwUaRN9rwiK1m9PVVwYlrpg-yPRqNv5gveQUbFXlR6zblBbyuQNQ</script>
+
+<script>
+(() => {
+const $ = (s, r = document) => r.querySelector(s);
+const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+const D = JSON.parse($('#wsdef').textContent);
+const ENC = ($('#wskey').textContent || '').trim();
+const OPEN = ENC.startsWith('open:');
+const LSK = 'ws-' + D.id, KEYK = 'ws-gv-' + D.id;
+const BASE = location.href.split('#')[0];
+const LS = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); } catch(e){} },
+  del(k){ try{ localStorage.removeItem(k); } catch(e){} }
+};
+const esc = s => String(s || '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const b64u = {
+  enc: b => btoa(String.fromCharCode(...new Uint8Array(b))).replace(/\+/g,'-').replace(/\//g,'_').replace(/=+$/,''),
+  dec: s => Uint8Array.from(atob(s.replace(/-/g,'+').replace(/_/g,'/')), c => c.charCodeAt(0))
+};
+async function zip(bytes, dir){
+  const cs = dir === 'c' ? new CompressionStream('deflate-raw') : new DecompressionStream('deflate-raw');
+  const w = cs.writable.getWriter(); w.write(bytes); w.close();
+  return new Uint8Array(await new Response(cs.readable).arrayBuffer());
+}
+async function pack(o){
+  const b = new TextEncoder().encode(JSON.stringify(o));
+  if(window.CompressionStream) try{ return 'z' + b64u.enc(await zip(b, 'c')); } catch(e){}
+  return 'j' + b64u.enc(b);
+}
+async function unpack(s){
+  const b = b64u.dec(s.slice(1));
+  const raw = s[0] === 'z' ? await zip(b, 'd') : b;
+  return JSON.parse(new TextDecoder().decode(raw));
+}
+async function unlock(k){
+  const ck = await crypto.subtle.importKey('raw', b64u.dec(k), 'AES-GCM', false, ['decrypt']);
+  const all = b64u.dec(ENC);
+  const pt = await crypto.subtle.decrypt({ name:'AES-GCM', iv:all.slice(0,12) }, ck, all.slice(12));
+  return JSON.parse(new TextDecoder().decode(pt));
+}
+
+const H = new URLSearchParams(location.hash.slice(1));
+let K = null, RES = null, showAns = true;
+let st = LS.get(LSK, { info:{}, a:{}, f:{}, m:{}, drawn:false });
+const save = () => LS.set(LSK, st);
+const vals = () => RES ? (RES.a || {}) : st;
+
+// Audio graceful hide if local mp3 not present
+$$('.aud-file').forEach(a => a.addEventListener('error', () => { a.style.display = 'none'; }));
+
+// Toggles
+window.toggleEn = () => {
+  document.body.classList.toggle('hide-en');
+  const off = document.body.classList.contains('hide-en');
+  $('#btnEn').textContent = off ? 'EN Helpers: OFF' : 'EN Helpers: ON';
+  $('#btnEn').classList.toggle('on', !off);
+};
+window.toggleTr = btn => {
+  const tr = btn.closest('.aud-box').querySelector('.transcript');
+  tr.classList.toggle('open'); btn.classList.toggle('active');
+};
+window.closeModal = id => $('#' + id).classList.remove('show');
+
+// Drawing Canvas
+const canvas = $('#planCanvas'), ctx = canvas.getContext('2d');
+let drawing = false;
+function sizeCanvas(){
+  const img = $('#planImg');
+  if(!img.clientWidth) return;
+  canvas.width = img.clientWidth; canvas.height = img.clientHeight;
+}
+addEventListener('load', sizeCanvas);
+addEventListener('resize', sizeCanvas);
+function getPos(e){
+  const r = canvas.getBoundingClientRect();
+  const t = e.touches ? e.touches[0] : e;
+  return { x:(t.clientX-r.left)*(canvas.width/r.width), y:(t.clientY-r.top)*(canvas.height/r.height) };
+}
+canvas.addEventListener('pointerdown', e => {
+  if(RES) return;
+  drawing = true; st.drawn = true; save();
+  const p = getPos(e); ctx.beginPath(); ctx.moveTo(p.x, p.y);
+  ctx.strokeStyle = '#D9663A'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+  updateProgress();
+});
+canvas.addEventListener('pointermove', e => { if(!drawing) return; const p = getPos(e); ctx.lineTo(p.x, p.y); ctx.stroke(); });
+addEventListener('pointerup', () => drawing = false);
+window.clearPlan = () => { if(RES) return; ctx.clearRect(0,0,canvas.width,canvas.height); st.drawn = false; save(); updateProgress(); };
+window.drawSolutionPlan = () => {
+  sizeCanvas(); ctx.clearRect(0,0,canvas.width,canvas.height);
+  const w = canvas.width, h = canvas.height;
+  ctx.strokeStyle = '#3e7d44'; ctx.lineWidth = 4; ctx.lineCap = 'round';
+  ctx.beginPath(); ctx.moveTo(w*0.09,h*0.86); ctx.lineTo(w*0.66,h*0.86); ctx.lineTo(w*0.66,h*0.24); ctx.lineTo(w*0.56,h*0.24); ctx.stroke();
+  ctx.strokeStyle = '#D9663A'; ctx.lineWidth = 4.5;
+  ctx.beginPath(); ctx.moveTo(w*0.50,h*0.18); ctx.lineTo(w*0.58,h*0.28); ctx.moveTo(w*0.58,h*0.18); ctx.lineTo(w*0.50,h*0.28); ctx.stroke();
+};
+
+const norm = s => String(s||'').toLowerCase().trim().replace(/\s+/g,' ');
+const words = s => (String(s||'').trim().match(/\S+/g) || []).length;
+
+function gradeItem(id, vObj){
+  if(!K || !K[id]) return null;
+  const k = K[id], pts = k.pts || 1;
+  if(k.ok !== undefined){ const got = (vObj.a||{})[id] === k.ok ? pts : 0; return { got, pts, s: got/pts }; }
+  if(k.eq){ const v = norm((vObj.a||{})[id]); const ok = k.eq.some(e => v === norm(e) || v.includes(norm(e))); return { got: ok?pts:0, pts, s: ok?1:0 }; }
+  if(k.kw){ const v = norm((vObj.a||{})[id]); const ok = k.kw.some(w => v.includes(norm(w))); return { got: ok?pts:0, pts, s: ok?1:0 }; }
+  if(k.mp){ let got = 0; ['A','B','C','E','F'].forEach(l => { if((vObj.m||{})[l] === k.mp[l]) got += 2; }); return { got, pts, s: got/pts }; }
+  if(id === 'ce2_3'){ const got = vObj.drawn ? pts : 0; return { got, pts, s: got/pts }; }
+  if(id === 'pe1'){ const f = Object.values(vObj.f||{}).filter(x => String(x||'').trim()).length; const got = Math.min(10, f); return { got, pts:10, s: got/10 }; }
+  if(id === 'pe2'){ const w = words((vObj.a||{}).pe2); const got = w >= 40 ? 15 : w >= 20 ? 8 : 0; return { got, pts:15, s: got/15 }; }
+  return null;
+}
+
+function gradeAll(vObj){
+  const parts = ['p1','p2','p3'].map(pid => {
+    let got = 0, max = 0;
+    $$(`#${pid} .it`).forEach(el => {
+      const g = gradeItem(el.dataset.id, vObj);
+      if(g){ got += g.got; max += g.pts; }
+    });
+    return { got, max };
+  });
+  return { parts, got: parts.reduce((s,p)=>s+p.got,0), max: parts.reduce((s,p)=>s+p.max,0) };
+}
+
+function paintAll(){
+  const v = vals();
+  const inf = (RES ? RES.i : v.info) || {};
+  $('#fN').value = inf.n || ''; $('#fL').value = inf.l || ''; $('#fG').value = inf.g || '';
+  $$('.opts').forEach(box => {
+    const val = (v.a||{})[box.dataset.k];
+    $$('.opt', box).forEach((b,i) => b.classList.toggle('on', val === i));
+  });
+  $$('[data-k]').forEach(el => { if(el.tagName==='INPUT'||el.tagName==='TEXTAREA') el.value = (v.a||{})[el.dataset.k] || ''; });
+  $$('[data-f]').forEach(el => { el.value = (v.f||{})[el.dataset.f] || ''; });
+  $$('[data-m]').forEach(el => { el.value = (v.m||{})[el.dataset.m] || ''; });
+  const wc = words((v.a||{}).pe2);
+  $('#pe2Bar').style.width = Math.min(100, Math.round(wc/40*100)) + '%';
+  $('#pe2Count').textContent = `${wc} / 40 words minimum`;
+  $('#pe2Meter').classList.toggle('ok', wc >= 40);
+  updateProgress();
+}
+
+let doneSet = new Set(), booted = false;
+function updateProgress(){
+  const v = vals(); let all = 0, fil = 0;
+  ['p1','p2','p3'].forEach((pid, pi) => {
+    const items = $$(`#${pid} .it`); let f = 0;
+    items.forEach(it => {
+      const id = it.dataset.id; let isF = false;
+      if(id === 'co4_all') isF = ['A','B','C','E','F'].every(l => !!(v.m||{})[l]);
+      else if(id === 'ce2_3') isF = !!v.drawn;
+      else if(id === 'pe1') isF = Object.values(v.f||{}).filter(x => String(x||'').trim()).length >= 5;
+      else if(id === 'pe2') isF = words((v.a||{}).pe2) >= 10;
+      else isF = (v.a||{})[id] !== undefined && String((v.a||{})[id]).trim() !== '';
+      it.classList.toggle('filled', isF);
+      if(isF) f++;
+      if(K && RES){
+        const g = gradeItem(id, v), sc = $('.score', it);
+        if(g && sc){ sc.textContent = `${g.got}/${g.pts}`; sc.className = 'score ' + (g.s>=1?'s1':g.s>0?'s5':'s0'); }
+      }
+    });
+    all += items.length; fil += f;
+    const pc = Math.round(f/items.length*100);
+    const dot = $('#dot'+pi); dot.style.setProperty('--p', pc); dot.classList.toggle('done', pc === 100);
+    if(pc === 100 && !doneSet.has(pi)){ doneSet.add(pi); if(booted && !RES) confetti(); }
+  });
+  $('#tot').textContent = RES ? '' : `Done ${all ? Math.round(fil/all*100) : 0}%`;
+  if(K && RES){
+    const g = gradeAll(v);
+    g.parts.forEach((p,pi) => { $('#ps'+pi).textContent = `${p.got}/${p.max}`; });
+    const t = $('#gTot'); if(t) t.textContent = `${g.got} / ${g.max} pts`;
+  }
+}
+
+function fillAnswers(){
+  if(!K) return;
+  $$('.it').forEach(el => {
+    const k = K[el.dataset.id], box = $('.ans', el);
+    if(!k || !box) return;
+    let h = k.ans || '';
+    if(k.note) h += `<div class="tnote"><b>Teacher note</b> ${k.note}</div>`;
+    box.innerHTML = h;
+  });
+  ['p1','p2','p3'].forEach(pid => {
+    const g = K['_p_'+pid], box = $(`.gvnote[data-gn="${pid}"]`);
+    if(g && box) box.innerHTML = '<b>Teacher guide</b>' + g;
+  });
+}
+
+function modeBar(){
+  const b = $('#modeBar .wrap'); const i = RES ? RES.i || {} : {};
+  const who = RES ? `<span>Submission: <b>${esc(i.n||'(no name)')}</b> · ${esc(i.l||'')} · ${RES.t?new Date(RES.t).toLocaleString():''}</span>` : '';
+  if(OPEN && !document.body.classList.contains('gv')){
+    b.innerHTML = `<b>SELF-STUDY (ANSWER KEY)</b>${who||'<span>· answers &amp; transcripts unlocked</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}</span>`;
+  } else if(K){
+    b.innerHTML = `<b>TEACHER MODE</b>${who||'<span>· answers, notes &amp; grading tools active</span>'}<span class="sp">${RES?'<b id="gTot"></b>':''}<button class="sm" data-do="ans">Hide answers</button><button class="sm" data-do="sum">Collect results</button>${RES?'<button class="sm" data-do="fresh">Blank worksheet</button>':''}<button class="sm" data-do="logout">Lock</button></span>`;
+  } else if(RES){
+    b.innerHTML = `<b>SUBMITTED WORKSHEET</b>${who}<span class="sp"><button class="sm" data-do="fresh">Start fresh</button></span>`;
+  } else if(D.gv){
+    b.innerHTML = `<b>TEACHER EDITION (LOCKED)</b><span>· Open with your <code>#gv=…</code> link or click Unlock to enter key.</span><span class="sp"><button class="sm" data-do="unlockBtn">🔑 Unlock Teacher Key</button><button class="sm" data-do="sum">Collect results</button></span>`;
+  }
+}
+
+const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2600); };
+async function copyTxt(txt){ try{ await navigator.clipboard.writeText(txt); return true; } catch(e){ return false; } }
+let lastLink = '', SUM = [];
+
+const DO = {
+  send: async () => {
+    const i = st.info || {};
+    if(!String(i.n||'').trim()){ toast('Please enter your name first.'); $('#fN').focus(); return; }
+    lastLink = BASE + '#r=' + await pack({ v:1, id:D.id, i, a:{ a:st.a, f:st.f, m:st.m, drawn:st.drawn }, t:Date.now() });
+    $('#sLink').value = lastLink;
+    $('#sWarn').textContent = '';
+    $('#qrOut').innerHTML = '';
+    $('#mSend').classList.add('show');
+  },
+  copy: async () => toast(await copyTxt(lastLink) ? 'Link copied! Send it to your teacher.' : 'Please select and copy the link.'),
+  mail: () => { location.href = 'mailto:?subject=' + encodeURIComponent('DELF A1 Answers · ' + (st.info.n||'')) + '&body=' + encodeURIComponent(lastLink); },
+  qr: () => {
+    const box = $('#qrOut');
+    if(lastLink.length > 2800){ box.innerHTML = '<p style="color:var(--r)">Link too long for QR — please use Copy Link.</p>'; return; }
+    const draw = () => { const q = qrcode(0,'L'); q.addData(lastLink); q.make(); box.innerHTML = q.createSvgTag({cellSize:3,margin:2,scalable:true}); };
+    if(window.qrcode) return draw();
+    const s = document.createElement('script'); s.src = 'https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js';
+    s.onload = draw; document.head.append(s);
+  },
+  a4: () => window.print(),
+  reset: () => { if(!confirm('Reset all your answers?')) return; st = { info:{}, a:{}, f:{}, m:{}, drawn:false }; save(); location.reload(); },
+  fresh: () => { location.href = BASE; },
+  ans: b => { showAns = !showAns; document.body.classList.toggle('showans', showAns); b.textContent = showAns ? 'Hide answers' : 'Show answers'; },
+  logout: () => { LS.del(KEYK); location.href = BASE; },
+  unlockBtn: async () => {
+    const k = prompt('Paste Teacher Key:');
+    if(!k) return;
+    try{ K = await unlock(k.trim()); LS.set(KEYK, k.trim()); document.body.classList.add('gv','showans'); fillAnswers(); modeBar(); paintAll(); toast('Teacher mode unlocked!'); }
+    catch(e){ toast('Invalid teacher key.'); }
+  },
+  sum: () => $('#mSum').classList.add('show'),
+  read: async () => {
+    const txt = $('#sumIn').value, ms = [...txt.matchAll(/[#&]r=([zj][A-Za-z0-9_-]+)/g)].map(m => m[1]);
+    const rows = [], seen = new Set();
+    for(const m of ms){
+      try{
+        const r = await unpack(m);
+        if(r.id !== D.id) continue;
+        const key = (r.i?.n||'') + '|' + r.t;
+        if(seen.has(key)) continue; seen.add(key);
+        rows.push({ r, m, g: gradeAll(r.a || {}) });
+      } catch(e){}
+    }
+    SUM = rows;
+    $('#sumOut').innerHTML = rows.length ? `<p><b>${rows.length}</b> submission(s) graded:</p><div style="overflow-x:auto"><table class="sumtb"><tr><th>#</th><th>Name</th><th>Class</th><th>P1</th><th>P2</th><th>P3</th><th>Total</th><th>Submitted</th><th></th></tr>` +
+      rows.map((x,i) => `<tr><td>${i+1}</td><td>${esc(x.r.i?.n)}</td><td>${esc(x.r.i?.l)}</td><td class="n">${x.g.parts[0].got}/${x.g.parts[0].max}</td><td class="n">${x.g.parts[1].got}/${x.g.parts[1].max}</td><td class="n">${x.g.parts[2].got}/${x.g.parts[2].max}</td><td class="n">${x.g.got}/${x.g.max}</td><td>${new Date(x.r.t).toLocaleString()}</td><td><a href="${BASE}#r=${x.m}" target="_blank">View</a></td></tr>`).join('') + '</table></div>'
+      : '<p style="color:var(--r)">No valid DELF A1 submission links found.</p>';
+    $('#bCsv').style.display = rows.length ? '' : 'none';
+  },
+  csv: () => {
+    const head = ['#','Name','Class','Team','P1 Listening','P2 Reading','P3 Writing','Total','Max','Submitted','Link'];
+    const q = v => '"' + String(v??'').replace(/"/g,'""') + '"';
+    const body = SUM.map((x,i) => [i+1, x.r.i?.n, x.r.i?.l, x.r.i?.g, x.g.parts[0].got, x.g.parts[1].got, x.g.parts[2].got, x.g.got, x.g.max, new Date(x.r.t).toLocaleString(), BASE+'#r='+x.m].map(q).join(','));
+    const blob = new Blob(['\uFEFF'+[head.map(q).join(','), ...body].join('\r\n')], {type:'text/csv'});
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = D.id + '-results.csv'; a.click();
+  }
+};
+
+document.addEventListener('click', e => {
+  const ac = e.target.closest('[data-do]'); if(ac){ DO[ac.dataset.do](ac); return; }
+  if(RES) return;
+  const o = e.target.closest('.opt');
+  if(o){
+    const box = o.closest('.opts'), k = box.dataset.k, i = +o.dataset.i;
+    st.a[k] = st.a[k] === i ? undefined : i; save(); paintAll();
+  }
+});
+document.addEventListener('input', e => {
+  if(RES) return; const t = e.target;
+  if(t.matches('#fN,#fL,#fG')){ st.info = { n:$('#fN').value, l:$('#fL').value, g:$('#fG').value }; save(); return; }
+  if(t.dataset.k){ st.a[t.dataset.k] = t.value; save(); paintAll(); }
+  if(t.dataset.f){ st.f = st.f||{}; st.f[t.dataset.f] = t.value; save(); updateProgress(); }
+});
+document.addEventListener('change', e => {
+  if(RES) return; const t = e.target;
+  if(t.dataset.m){ st.m = st.m||{}; st.m[t.dataset.m] = t.value; save(); updateProgress(); }
+});
+
+function confetti(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const c = document.createElement('canvas'); c.className = 'cf'; document.body.append(c);
+  const x = c.getContext('2d'); c.width = innerWidth; c.height = innerHeight;
+  const col = ['#E3A740','#D9663A','#3F6E8C','#3e7d44','#EFEBDD'];
+  const P = Array.from({length:80}, () => ({ x:innerWidth/2, y:innerHeight*.35, vx:(Math.random()-.5)*14, vy:Math.random()*-12-3, s:Math.random()*7+4, c:col[Math.random()*5|0], r:Math.random()*6 }));
+  let f = 0;
+  (function step(){
+    x.clearRect(0,0,c.width,c.height);
+    P.forEach(p => { p.vy+=.35; p.x+=p.vx; p.y+=p.vy; p.r+=.2; x.save(); x.translate(p.x,p.y); x.rotate(p.r); x.fillStyle=p.c; x.fillRect(-p.s/2,-p.s/4,p.s,p.s/2); x.restore(); });
+    if(++f < 100) requestAnimationFrame(step); else c.remove();
+  })();
+}
+
+(async () => {
+  let k = H.get('gv') || LS.get(KEYK, null);
+  if(OPEN){
+    K = JSON.parse(new TextDecoder().decode(b64u.dec(ENC.slice(5))));
+    document.body.classList.add('open','showans'); fillAnswers();
+  } else if(k && ENC){
+    try{ K = await unlock(k); LS.set(KEYK, k); document.body.classList.add('gv','showans'); fillAnswers(); }
+    catch(e){ if(H.get('gv')) toast('Invalid teacher key.'); LS.del(KEYK); }
+  }
+  if(H.get('r')){
+    try{ RES = await unpack(H.get('r')); document.body.classList.add('res'); $('#app').classList.add('ro'); $('.info').classList.add('ro'); }
+    catch(e){ toast('Broken submission link.'); }
+  }
+  if(H.get('gv')) history.replaceState(null, '', location.pathname + (H.get('r') ? '#r=' + H.get('r') : ''));
+  if(D.gv) document.body.classList.add('gvpage');
+  $$('.actions [data-stud]').forEach(x => x.style.display = (RES || D.gv) ? 'none' : '');
+  modeBar(); paintAll(); booted = true;
+  const io = new IntersectionObserver(es => es.forEach(en => {
+    if(en.isIntersecting){
+      const pi = ['p1','p2','p3'].indexOf(en.target.id);
+      $$('.nav a').forEach((a,i) => a.classList.toggle('cur', i === pi));
+    }
+  }), { rootMargin: '-35% 0px -55% 0px' });
+  $$('.part').forEach(s => io.observe(s));
+})();
+})();
+</script>
+</body>
+</html>
