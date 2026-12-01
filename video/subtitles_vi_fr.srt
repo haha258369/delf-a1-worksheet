@@ -15,16 +15,16 @@ Phần 1, Bài 1: Bạn của bạn, Solange, để lại lời nhắn trên đi
 Hãy lắng nghe đoạn băng ghi âm chính thức.
 
 5
-00:00:21,493 --> 00:00:28,365
-« Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »
+00:00:21,493 --> 00:00:29,165
+Alô... mình là Solange đây. Mình gọi để xác nhận bữa tối tối thứ Bảy tại nhà.
 
 6
-00:00:28,365 --> 00:00:34,691
-« Vous pouvez venir vers 20 h. Est-ce que vous pouvez apporter deux baguettes ? »
+00:00:29,165 --> 00:00:34,574
+Các bạn có thể đến khoảng 20 giờ. Các bạn có thể mang theo hai ổ bánh mì baguette không?
 
 7
-00:00:34,691 --> 00:00:42,343
-« Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »
+00:00:34,574 --> 00:00:42,343
+Tụi mình cũng mời Didier và Michelle nữa... Họ sẽ mang món tráng miệng: một cái bánh táo.
 
 8
 00:00:42,343 --> 00:00:46,993
@@ -67,12 +67,12 @@ BẠN phải mang « deux baguettes ». Didier và Michelle mới là người m
 Bài 2: Bạn đang ở sân bay Pháp. Hãy nghe kỹ số hiệu chuyến bay, nơi khởi hành, giờ bay và cửa ra.
 
 18
-00:01:33,149 --> 00:01:50,536
-« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. »
+00:01:33,149 --> 00:01:52,098
+Chuyến bay AF335 khởi hành từ Paris và đi tới Nice sẽ cất cánh lúc 15 giờ 40.
 
 19
-00:01:50,536 --> 00:02:04,133
-« Nous invitons tous les passagers à se présenter porte 28. »
+00:01:52,098 --> 00:02:04,133
+Kính mời tất cả hành khách có mặt tại cửa số 28.
 
 20
 00:02:04,133 --> 00:02:08,783
@@ -95,12 +95,12 @@ Chú ý cái bẫy ở Câu 2:
 Bài 3: Trợ lý của bạn để lại lời nhắn về lịch làm việc ngày mai. Hãy nghe kỹ.
 
 25
-00:02:35,359 --> 00:02:48,548
-« Bonsoir. Je vous rappelle vos rendez-vous de demain, mardi. À 11 h, rendez-vous chez le dentiste. »
+00:02:35,359 --> 00:02:48,668
+Chào buổi tối. Tôi nhắc lại các cuộc hẹn ngày mai, thứ Ba. Lúc 11 giờ, bạn có hẹn ở phòng khám nha sĩ.
 
 26
-00:02:48,548 --> 00:03:01,475
-« À 12 h 30, vous allez déjeuner au Club des Arts avec Madame Seguin. À 16 h, réunion avec Nysol. »
+00:02:48,668 --> 00:03:01,475
+Lúc 12 giờ 30, bạn ăn trưa tại Club des Arts với bà Seguin. Lúc 16 giờ, họp với công ty Nysol.
 
 27
 00:03:01,475 --> 00:03:09,051

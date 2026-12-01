@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DELF A1 Video · Designer Slide Preview (16:9)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Lora:ital,wght@0,600;0,700;1,500&family=Playfair+Display:ital,wght@0,700;0,800;1,500&family=Plus+Jakarta+Sans:ital,wght@0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* Restrained 4-color editorial palette */
+  --paper:#EFEBDD; --card:#FFFFFF; --ink:#1B3346; --ink2:#445867;
+  --blue:#3F6E8C; --blue-l:#E6ECF0; --gold:#E3A740; --gold-l:#FAEFDD;
+  --terra:#D9663A; --terra-l:#F9E8E1; --line:#D5D4CA; --dark:#0D1B26;
+  /* Default Preset A: Editorial Parisian */
+  --f-head:'Playfair Display',Georgia,serif;
+  --f-body:'Be Vietnam Pro',system-ui,sans-serif;
+}
+body.preset-b{ --f-head:'Anton',Impact,sans-serif; --f-body:'Be Vietnam Pro',system-ui,sans-serif; }
+body.preset-c{ --f-head:'Lora',Georgia,serif; --f-body:'Plus Jakarta Sans',system-ui,sans-serif; }
+
+*{box-sizing:border-box}
+body{margin:0;background:#141b22;color:var(--ink);font-family:var(--f-body);display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:18px}
+
+/* Toolbar */
+.bar{width:100%;max-width:1280px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px;background:#1e2934;padding:10px 16px;border-radius:14px;color:#fff}
+.bar-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.btn{border:1.5px solid rgba(255,255,255,.22);background:transparent;color:#fff;padding:7px 14px;border-radius:999px;font:700 13px var(--f-body);cursor:pointer;transition:all .15s}
+.btn:hover{border-color:var(--gold)}
+.btn.on{background:var(--gold);color:var(--dark);border-color:var(--gold)}
+.counter{font:700 13px var(--f-body);color:var(--gold-l);padding:0 6px}
+
+/* 16:9 Stage */
+.stage-wrap{width:100%;max-width:1280px;aspect-ratio:16/9;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);background:var(--paper)}
+.slide{position:absolute;inset:0;display:none;flex-direction:column;background:var(--paper);animation:fadeIn .35s ease}
+.slide.active{display:flex}
+@keyframes fadeIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+
+/* Top Banner (compact so content gets 82% of height!) */
+.banner{height:15.5%;position:relative;display:flex;align-items:center;padding:0 36px;color:#fff;background:var(--dark);overflow:hidden;flex:none}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34}
+.banner .in{position:relative;z-index:2;display:flex;align-items:center;gap:18px;width:100%}
+.banner .num{font-family:var(--f-head);font-size:66px;font-weight:800;line-height:1;color:var(--gold)}
+.banner h1{font-family:var(--f-head);font-size:34px;margin:0;letter-spacing:.4px;line-height:1.1}
+.banner .sub{font-style:italic;font-size:17px;color:var(--gold-l);margin-top:3px}
+.banner .pill{margin-left:auto;background:var(--terra);color:#fff;font-weight:800;font-size:15px;padding:8px 18px;border-radius:999px;letter-spacing:.8px}
+
+/* Body grid */
+.body{flex:1;padding:22px 32px 26px;display:grid;gap:22px;min-height:0}
+.cols-overview{grid-template-columns:34% 1fr}
+.cols-equal{grid-template-columns:1fr 1fr}
+.card{background:var(--card);border-radius:20px;border:1.5px solid var(--line);padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between;min-height:0;box-shadow:0 8px 24px rgba(27,51,70,.06)}
+
+/* Solange Portrait Card */
+.art-card{padding:16px;align-items:center;text-align:center}
+.art-frame{width:100%;flex:1;border-radius:14px;overflow:hidden;position:relative;background:var(--paper)}
+.art-frame img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.scene-tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
+.stag{background:var(--gold-l);border:1px solid var(--gold);color:var(--ink);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+
+/* Questions & Pills (BIG typography, zero dead whitespace) */
+.qblock{margin-bottom:14px}
+.qblock:last-child{margin-bottom:0}
+.qtitle{font-size:23px;font-weight:800;color:var(--ink);margin:0 0 8px;line-height:1.25}
+.qsub{font-style:italic;font-size:17px;color:var(--blue);margin:-4px 0 12px}
+.pills{display:flex;flex-wrap:wrap;gap:10px}
+.opt{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px 8px 8px;font-size:19px;font-weight:700;color:var(--ink)}
+.opt .c{width:32px;height:32px;border-radius:50%;background:var(--paper);color:var(--ink2);display:grid;place-items:center;font-weight:800;font-size:16px;flex:none}
+.opt.ok{background:var(--blue-l);border-color:var(--blue);border-width:2.5px}
+.opt.ok .c{background:var(--blue);color:#fff}
+.opt.trap{background:var(--terra-l);border-color:var(--terra)}
+.opt.trap .c{background:var(--terra);color:#fff}
+.blank-line{height:30px;border-bottom:2.5px dotted var(--ink2);width:78%;margin-top:4px}
+
+/* Spiral Notebook Spread (Inspired by user's reference!) */
+.notebook{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:20px;border:2px solid var(--line);box-shadow:0 12px 32px rgba(27,51,70,.1);overflow:hidden;height:100%}
+.nb-page{padding:28px 36px;display:flex;flex-direction:column;justify-content:center}
+.nb-page.left{border-right:2px dashed #c8c6bc;background:linear-gradient(90deg,#fff 94%,#f4f2ea)}
+.nb-page.right{background:linear-gradient(270deg,#fff 94%,#f4f2ea)}
+.nb-head{font-family:var(--f-head);font-size:24px;font-weight:800;color:var(--blue);text-align:center;margin:0 0 18px;letter-spacing:.6px;text-transform:uppercase;border-bottom:2px solid var(--gold);padding-bottom:8px}
+.nb-page.right .nb-head{color:var(--terra)}
+.nb-line{font-size:21px;line-height:1.58;margin-bottom:14px;color:var(--ink)}
+.nb-line b{color:var(--blue)}
+.rings{position:absolute;left:50%;top:22px;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
+.ring{width:28px;height:10px;border-radius:6px;background:linear-gradient(90deg,#64748b,#cbd5e1,#475569);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+
+/* Highlighted Transcript & Cloze */
+.tr-text{font-size:23px;line-height:1.72;color:var(--ink)}
+.hl{background:#FAE096;border-bottom:4px solid var(--blue);padding:1px 6px;border-radius:6px;font-weight:800}
+.hl-trap{background:var(--terra-l);border-bottom:4px solid var(--terra);padding:1px 6px;border-radius:6px;font-weight:800}
+.cloze-gap{display:inline-block;min-width:130px;border-bottom:3px solid var(--blue);background:var(--blue-l);color:var(--blue);font-weight:800;text-align:center;padding:0 10px;border-radius:6px 6px 0 0;margin:0 4px}
+.note-box{background:var(--gold-l);border:2px solid var(--gold);border-radius:16px;padding:16px 20px;font-size:18px;line-height:1.52;color:var(--ink)}
+
+/* Timer Dial */
+.dial-card{background:var(--dark);color:#fff;align-items:center;justify-content:center;text-align:center}
+.dial-ring{width:240px;height:240px;border-radius:50%;border:18px solid rgba(255,255,255,.15);border-top-color:var(--gold);border-right-color:var(--gold);display:grid;place-items:center;margin:18px 0;font-family:var(--f-head);font-size:66px;font-weight:800;color:#fff}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="bar-group">
+    <strong style="color:var(--gold)">FONT PRESETS:</strong>
+    <button class="btn on" onclick="setPreset('a',this)">A · Playfair + Be Vietnam (Recommended)</button>
+    <button class="btn" onclick="setPreset('b',this)">B · Anton + Be Vietnam (Worksheet)</button>
+    <button class="btn" onclick="setPreset('c',this)">C · Lora + Plus Jakarta (Warm Book)</button>
+  </div>
+  <div class="bar-group">
+    <button class="btn" onclick="go(-1)">← Prev</button>
+    <span class="counter" id="cnt">Slide 1 / 6</span>
+    <button class="btn on" onclick="go(1)">Next →</button>
+  </div>
+</div>
+
+<div class="stage-wrap">
+
+  <!-- SLIDE 1: OVERVIEW + SOLANGE ILLUSTRATION -->
+  <section class="slide active">
+    <div class="banner">
+      <img src="../img/banner-listening.jpg" alt="">
+      <div class="in">
+        <div class="num">1</div>
+        <div>
+          <h1>EXERCICE 1 · MESSAGE DE SOLANGE</h1>
+          <div class="sub">Votre amie Solange laisse un message sur votre répondeur téléphonique</div>
+        </div>
+        <div class="pill">4 POINTS</div>
+      </div>
+    </div>
+    <div class="body cols-overview">
+      <div class="card art-card">
+        <div class="art-frame">
+          <img src="file:///C:/Users/LENOVO/.gemini/antigravity/brain/7c7b395d-b3b6-4c0a-ab99-8ef49065bf29/.user_uploaded/media_1796064911848_f246a60a.jpg" alt="Solange">
+        </div>
+        <div style="font-weight:800;font-size:20px;margin-top:10px">Solange · Message vocal</div>
+        <div class="scene-tags">
+          <span class="stag">Samedi · 20:00</span>
+          <span class="stag">2 Baguettes</span>
+          <span class="stag">Tarte aux pommes</span>
+        </div>
+      </div>
+      <div class="card">
+        <div class="qblock">
+          <div class="qtitle">1. Solange vous invite à...</div>
+          <div class="pills">
+            <span class="opt"><span class="c">A</span>prendre le petit-déjeuner</span>
+            <span class="opt"><span class="c">B</span>déjeuner</span>
+            <span class="opt"><span class="c">C</span>dîner</span>
+          </div>
+        </div>
+        <div class="qblock">
+          <div class="qtitle">2. Quel jour est le rendez-vous ?</div>
+          <div class="blank-line"></div>
+        </div>
+        <div class="qblock">
+          <div class="qtitle">3. À quelle heure est le rendez-vous ?</div>
+          <div class="pills">
+            <span class="opt"><span class="c">A</span>08:00</span>
+            <span class="opt"><span class="c">B</span>12:00</span>
+            <span class="opt"><span class="c">C</span>20:00</span>
+          </div>
+        </div>
+        <div class="qblock">
+          <div class="qtitle">4. Qu'est-ce que vous devez apporter ?</div>
+          <div class="blank-line"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 2: SPIRAL NOTEBOOK BILINGUAL SPREAD (Listening Playback) -->
+  <section class="slide">
+    <div class="banner">
+      <img src="../img/banner-listening.jpg" alt="">
+      <div class="in">
+        <div class="num">1</div>
+        <div>
+          <h1>OFFICIAL AUDIO · BILINGUAL NOTEBOOK</h1>
+          <div class="sub">Listen to the official FEI recording and follow line by line</div>
+        </div>
+        <div class="pill">LISTEN</div>
+      </div>
+    </div>
+    <div class="body" style="grid-template-columns:1fr">
+      <div class="notebook">
+        <div class="nb-page left">
+          <h2 class="nb-head">Transcription (Français)</h2>
+          <div class="nb-line"><b>(1)</b> « Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »</div>
+          <div class="nb-line"><b>(2)</b> « Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? »</div>
+          <div class="nb-line"><b>(3)</b> « Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »</div>
+          <div class="nb-line"><b>(4)</b> « Bon, alors à samedi ! »</div>
+        </div>
+        <div class="nb-page right">
+          <h2 class="nb-head">Translation (English)</h2>
+          <div class="nb-line"><b>(1)</b> "Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home."</div>
+          <div class="nb-line"><b>(2)</b> "You can come around 8 p.m. Oh! Can you bring two baguettes?"</div>
+          <div class="nb-line"><b>(3)</b> "We also invited Didier and Michelle... They're bringing dessert: an apple tart."</div>
+          <div class="nb-line"><b>(4)</b> "Okay, see you Saturday!"</div>
+        </div>
+        <div class="rings">
+          <span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 3: LISTENING CLOZE (NGHE ĐỤC LỖ) -->
+  <section class="slide">
+    <div class="banner">
+      <img src="../img/banner-listening.jpg" alt="">
+      <div class="in">
+        <div class="num">1</div>
+        <div>
+          <h1>DICTÉE À TROUS · FILL IN THE BLANKS</h1>
+          <div class="sub">Listen again and catch the 5 missing key words (Nghe đục lỗ)</div>
+        </div>
+        <div class="pill">CLOZE</div>
+      </div>
+    </div>
+    <div class="body" style="grid-template-columns:1fr">
+      <div class="card" style="justify-content:center;gap:22px;padding:34px 48px">
+        <div class="tr-text" style="font-size:27px;line-height:2.0">
+          « Allô... c'est Solange. Je t'appelle pour confirmer le <span class="cloze-gap">(1) dîner</span> <span class="cloze-gap">(2) samedi</span> soir à la maison.<br>
+          Vous pouvez venir vers <span class="cloze-gap">(3) 20</span> h. Ah ! Est-ce que vous pouvez apporter <span class="cloze-gap">(4) deux baguettes</span> ?<br>
+          Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une <span class="cloze-gap">(5) tarte aux pommes</span>... Bon, alors à samedi ! »
+        </div>
+        <div class="note-box">
+          <strong>Why Cloze Practice works:</strong> Training your ear on exact high-frequency words (<em>dîner, samedi, 20 h, deux baguettes</em>) builds instant DELF A1 listening confidence!
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 4: COUNTDOWN DIAL -->
+  <section class="slide">
+    <div class="banner">
+      <img src="../img/banner-listening.jpg" alt="">
+      <div class="in">
+        <div class="num">1</div>
+        <div>
+          <h1>YOUR TURN · PAUSE &amp; CHOOSE</h1>
+          <div class="sub">Take a breath and lock in your 4 answers before we explain</div>
+        </div>
+        <div class="pill">TRY IT</div>
+      </div>
+    </div>
+    <div class="body" style="grid-template-columns:64% 1fr">
+      <div class="card">
+        <div class="qblock"><div class="qtitle">1. Solange vous invite à...</div><div class="pills"><span class="opt"><span class="c">A</span>petit-déjeuner</span><span class="opt"><span class="c">B</span>déjeuner</span><span class="opt"><span class="c">C</span>dîner</span></div></div>
+        <div class="qblock"><div class="qtitle">2. Quel jour est le rendez-vous ?</div><div class="blank-line"></div></div>
+        <div class="qblock"><div class="qtitle">3. À quelle heure est le rendez-vous ?</div><div class="pills"><span class="opt"><span class="c">A</span>08:00</span><span class="opt"><span class="c">B</span>12:00</span><span class="opt"><span class="c">C</span>20:00</span></div></div>
+        <div class="qblock"><div class="qtitle">4. Qu'est-ce que vous devez apporter ?</div><div class="blank-line"></div></div>
+      </div>
+      <div class="card dial-card">
+        <div style="font-size:26px;font-weight:800;color:var(--gold)">Pause &amp; Try!</div>
+        <div class="dial-ring">5s</div>
+        <div style="font-style:italic;color:var(--gold-l);font-size:17px">Soft lo-fi study beat plays while you think</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 5: QUESTION 1 DEEP DIVE -->
+  <section class="slide">
+    <div class="banner">
+      <img src="../img/banner-listening.jpg" alt="">
+      <div class="in">
+        <div class="num">1</div>
+        <div>
+          <h1>QUESTION 1 · EXPLANATION</h1>
+          <div class="sub">Word-by-word breakdown &amp; instant highlighted clue</div>
+        </div>
+        <div class="pill">ANSWER</div>
+      </div>
+    </div>
+    <div class="body cols-equal">
+      <div class="card">
+        <div>
+          <div class="qtitle" style="font-size:28px">1. Solange vous invite à...</div>
+          <div class="qsub">Solange invites you to...</div>
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
+            <span class="opt"><span class="c">A</span>prendre le petit-déjeuner.</span>
+            <span class="opt"><span class="c">B</span>déjeuner.</span>
+            <span class="opt ok"><span class="c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>dîner.</span>
+          </div>
+        </div>
+        <div class="note-box">
+          <strong>Word-by-Word Translation:</strong><br>
+          « Je t'appelle pour confirmer le dîner samedi soir à la maison. »<br>
+          = <em>I'm calling to confirm dinner Saturday evening at home.</em><br>
+          • <strong>petit-déjeuner</strong> = breakfast · <strong>déjeuner</strong> = lunch · <strong>dîner</strong> = dinner
+        </div>
+      </div>
+      <div class="card" style="border:2.5px solid var(--gold);justify-content:flex-start;gap:18px">
+        <div style="font-family:var(--f-head);font-size:26px;font-weight:800;color:var(--blue)">Official Transcript (Clue Highlighted)</div>
+        <div class="tr-text">
+          « Allô... c'est Solange. Je t'appelle pour <span class="hl">confirmer le dîner</span> samedi soir à la maison. Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes... Bon, alors à samedi ! »
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SLIDE 6: QUESTION 4 TRAP DEEP DIVE -->
+  <section class="slide">
+    <div class="banner">
+      <img src="../img/banner-listening.jpg" alt="">
+      <div class="in">
+        <div class="num">1</div>
+        <div>
+          <h1>QUESTION 4 · WATCH THE TRAP!</h1>
+          <div class="sub">Distinguish what YOU bring vs. what Didier &amp; Michelle bring</div>
+        </div>
+        <div class="pill">TRAP</div>
+      </div>
+    </div>
+    <div class="body cols-equal">
+      <div class="card">
+        <div>
+          <div class="qtitle" style="font-size:28px">4. Qu'est-ce que vous devez apporter ?</div>
+          <div class="qsub">What do you have to bring?</div>
+          <div style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
+            <span class="opt ok"><span class="c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>deux baguettes (2 French baguettes)</span>
+            <span class="opt trap"><span class="c"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>une tarte aux pommes (Trap!)</span>
+          </div>
+        </div>
+        <div class="note-box">
+          <strong>Why it's a trap:</strong><br>
+          « Est-ce que vous pouvez apporter deux baguettes ? » = <em>Can YOU bring two baguettes?</em><br>
+          « Ils apportent le dessert : une tarte aux pommes. » = <em>THEY (Didier &amp; Michelle) bring the apple tart — not you!</em>
+        </div>
+      </div>
+      <div class="card" style="border:2.5px solid var(--gold);justify-content:flex-start;gap:18px">
+        <div style="font-family:var(--f-head);font-size:26px;font-weight:800;color:var(--blue)">Official Transcript (Clue vs. Trap)</div>
+        <div class="tr-text">
+          « Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez <span class="hl">apporter deux baguettes</span> ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : <span class="hl-trap">une tarte aux pommes</span>... Bon, alors à samedi ! »
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+const slides = [...document.querySelectorAll('.slide')];
+let idx = 0;
+function show(i){
+  idx = (i + slides.length) % slides.length;
+  slides.forEach((s, n) => s.classList.toggle('active', n === idx));
+  document.getElementById('cnt').textContent = `Slide ${idx+1} / ${slides.length}`;
+}
+window.go = d => show(idx + d);
+window.setPreset = (p, btn) => {
+  document.body.classList.remove('preset-b','preset-c');
+  if(p !== 'a') document.body.classList.add('preset-' + p);
+  btn.parentNode.querySelectorAll('.btn').forEach(b => b.classList.remove('on'));
+  btn.classList.add('on');
+};
+document.addEventListener('keydown', e => { if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); });
+</script>
+</body>
+</html>

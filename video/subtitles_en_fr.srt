@@ -15,16 +15,16 @@ Part 1, Exercise 1: Your friend Solange leaves a voicemail on your phone.
 Listen to the official recording.
 
 5
-00:00:21,493 --> 00:00:28,365
-« Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »
+00:00:21,493 --> 00:00:29,165
+Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home.
 
 6
-00:00:28,365 --> 00:00:34,691
-« Vous pouvez venir vers 20 h. Est-ce que vous pouvez apporter deux baguettes ? »
+00:00:29,165 --> 00:00:34,574
+You can come around 8 p.m. Can you bring two baguettes?
 
 7
-00:00:34,691 --> 00:00:42,343
-« Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »
+00:00:34,574 --> 00:00:42,343
+We also invited Didier and Michelle... They're bringing dessert: an apple tart.
 
 8
 00:00:42,343 --> 00:00:46,993
@@ -67,12 +67,12 @@ YOU must bring « deux baguettes ». Didier and Michelle bring the apple tart!
 Exercise 2: You are at a French airport. Listen for the flight number, departure city, time, and gate.
 
 18
-00:01:33,149 --> 00:01:50,536
-« Vol AF335 au départ de Paris et à destination de Nice va partir à 15 h 40. »
+00:01:33,149 --> 00:01:52,098
+Flight AF335 departing from Paris and bound for Nice will depart at 15:40.
 
 19
-00:01:50,536 --> 00:02:04,133
-« Nous invitons tous les passagers à se présenter porte 28. »
+00:01:52,098 --> 00:02:04,133
+We invite all passengers to proceed to gate 28.
 
 20
 00:02:04,133 --> 00:02:08,783
@@ -95,12 +95,12 @@ Watch the trap in Question 2:
 Exercise 3: Your assistant leaves a voicemail about tomorrow's schedule. Listen carefully.
 
 25
-00:02:35,359 --> 00:02:48,548
-« Bonsoir. Je vous rappelle vos rendez-vous de demain, mardi. À 11 h, rendez-vous chez le dentiste. »
+00:02:35,359 --> 00:02:48,668
+Good evening. I'm reminding you of your appointments for tomorrow, Tuesday. At 11:00, dentist appointment.
 
 26
-00:02:48,548 --> 00:03:01,475
-« À 12 h 30, vous allez déjeuner au Club des Arts avec Madame Seguin. À 16 h, réunion avec Nysol. »
+00:02:48,668 --> 00:03:01,475
+At 12:30, you're having lunch at the Club des Arts with Mrs. Seguin. At 4:00 p.m., meeting with Nysol.
 
 27
 00:03:01,475 --> 00:03:09,051
