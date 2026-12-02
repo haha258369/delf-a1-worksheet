@@ -134,17 +134,14 @@
 
 ## Exercice 4: Nối 5 đoạn hội thoại với 6 bức tranh (10 điểm)
 **Bối cảnh:** Có 5 đoạn hội thoại ngắn (Situation 1 → 5) và 6 bức tranh (A, B, C, D, E, F). Có **1 bức tranh thừa** (nhiễu).
-*(Lưu ý: Trên worksheet tương tác, bộ audio & hội thoại được mô phỏng theo đúng bối cảnh 6 bức tranh trong đề thi gốc để học viên luyện phản xạ nghe-nhận diện tình huống).*
 
-### Mô tả 6 bức tranh trong đề gốc
-- **Image A:** Hai sinh viên đeo ba lô nói chuyện trong giảng đường đại học (*amphithéâtre / université*).
-- **Image B:** Cuộc họp văn phòng quanh bàn tròn có biểu đồ (*réunion d'entreprise / présentation*).
-- **Image C:** Hai người xem tranh trong bảo tàng/phòng triển lãm (*musée / exposition de peinture*).
-- **Image D:** Hai người đàn ông chào nhau ngay cửa phòng (*à la porte / accueil*).
-- **Image E:** Hai cô gái ngồi ở bàn học/làm việc cùng sổ tay và bút (*classe / cours / travail en binôme*).
-- **Image F:** Một người đàn ông xách cặp và một phụ nữ cầm ô trong sảnh chung cư có hòm thư (*entrée d'immeuble / pluie*).
-
-*(Xem chi tiết 5 đoạn hội thoại luyện tập và đáp án tương ứng trực tiếp trong phần **Show Transcript** của Exercice 4 trên worksheet.)*
+### Đáp án & Transcript chính thức theo từng hình (A → F)
+- **Image A — Aucune (intrus / hình nhiễu):** Hai sinh viên đeo ba lô nói chuyện trong giảng đường đại học. *(Bẫy cho Situation n° 2 khi nghe từ « université », nhưng Dorian đang ở sảnh chung cư trời mưa → Image F).*
+- **Image B → Situation n° 1:** *« Bonjour à tous et bienvenue à la formation. — Euh, je peux m'asseoir ici ? — Oui, bien sûr, prenez place. Asseyez-vous. Vous avez des petites bouteilles d'eau si vous avez soif. »* (Cuộc họp/đào tạo có các chai nước nhỏ trên bàn).
+- **Image C → Situation n° 4:** *« Moi, j'adore le peintre Monet. Et toi ? Qu'est-ce que tu penses de cette peinture ? — J'aime beaucoup cette exposition. Il est bien, ce musée. Je vais revenir avec les enfants la semaine prochaine. »* (Xem tranh ở bảo tàng).
+- **Image D → Situation n° 3:** *« Bonjour, Monsieur. — Bonjour. Je suis le professeur Duquesne. Où est la salle 33 ? — C'est ici, Monsieur. »* (Hai người đàn ông ở cửa phòng học).
+- **Image E → Situation n° 5:** *« Tu n'as pas de stylo ? — Non, je ne le trouve pas. Il est peut-être chez moi. — Tiens, prends celui-ci. — Merci ! »* (Hai cô gái ngồi bàn học, một bạn đưa bút).
+- **Image F → Situation n° 2:** *« Bonjour Dorian, ça va ? — Bonjour Madame Laurent ! Oui, ça va, merci. — Tu vas à l'université ? — Oui, je commence à 8 h 30. Il pleut beaucoup aujourd'hui. »* (Sảnh chung cư, hai người cầm ô trời mưa).
 
 ---
 
@@ -228,7 +225,7 @@
    - **Quy tắc chấm điểm:** *2 points si le chemin est tracé, 0 point s’il n’y a que l’arrivée* (Bắt buộc phải **vẽ đường đi**, nếu chỉ đánh dấu X ở đích thì **0 điểm**!).
    - **Hướng dẫn vẽ trên sơ đồ:**
      1. Bắt đầu từ **cầu thang** (góc dưới bên trái, mũi tên chỉ vào).
-     2. Đi thẳng sang phải dọc hành lang qua chữ *LIVRES* cho đến **ACCUEIL** (quầy lễ tân).
+     2. Đi thẳng (*marchez jusqu'à l'accueil*) tới **ACCUEIL** (quầy lễ tân).
      3. **Rẽ trái** (*tournez à gauche* — tức đi thẳng lên phía trên của bản đồ).
      4. Đi qua biểu tượng **nhà vệ sinh** (*toilettes* bên trái).
      5. Đếm bên trái: phòng đầu tiên ngay sau *toilettes* là phòng 1 → **phòng thứ 2 ở bên trái** (*la deuxième salle après les toilettes, à gauche*) chính là **Salle Internet** → đánh dấu **X** vào phòng đó!
@@ -318,17 +315,17 @@
 
 | Mục trong phiếu | Nghĩa tiếng Việt | Ví dụ điền chuẩn Pháp | Lưu ý khi dạy |
 | :--- | :--- | :--- | :--- |
-| **Nom** | Họ | *(Đã điền sẵn XXXX)* | Họ luôn viết trước trong giấy tờ Pháp |
-| **Prénom** | Tên | `Minh` | Viết chữ cái đầu viết hoa |
+| **Nom** | Họ | `NGUYEN` (viết IN HOA) | Họ luôn viết trước trong giấy tờ Pháp |
+| **Prénom** | Tên | `Lan` | Viết chữ cái đầu viết hoa |
 | **Date de naissance** | Ngày sinh | `15/08/1998` | Định dạng Pháp: **Ngày/Tháng/Năm** (`JJ/MM/AAAA`) |
-| **Nationalité** | Quốc tịch | `Vietnamienne` | Giống cái đi với *la nationalité* (hoặc *française, anglaise*) |
-| **Courriel** | Email | `minh.nguyen@email.com` | Từ chuẩn Pháp của *e-mail* (*courrier électronique*) |
-| **Adresse** | Địa chỉ (số nhà + đường) | `12 rue Victor Hugo` | Số nhà trước, tên đường sau |
-| **Code postal** | Mã bưu điện | `75005` | Ở Pháp mã bưu điện gồm **5 chữ số** |
-| **Pays** | Quốc gia | `Vietnam` (hoặc `France`) | Viết bằng tiếng Pháp (*Viêt Nam / Vietnam*) |
-| **Téléphone** | Số điện thoại | `06 12 34 56 78` | Ở Pháp số di động gồm 10 số bắt đầu bằng `06` hoặc `07` |
-| **Profession** | Nghề nghiệp | `Étudiant` / `Ingénieur` | Không cần mạo từ (*un/une*) trong form |
-| **Date** | Ngày điền phiếu | `30/11/2026` | Ngày hiện tại theo `JJ/MM/AAAA` |
+| **Nationalité** | Quốc tịch | `vietnamien` (nam) / `vietnamienne` (nữ) | Chia theo giới tính người viết |
+| **Courriel** | Email | `lan.nguyen@email.com` | Từ chuẩn Pháp của *e-mail* (*courrier électronique*) |
+| **Adresse** | Địa chỉ (số nhà + đường) | `25 rue Hàng Bông` | Địa chỉ nhà thật của học viên |
+| **Code postal** | Mã bưu điện | `10000` | Mã bưu chính của nước học viên |
+| **Pays** | Quốc gia | `Vietnam` | Viết bằng tiếng Pháp |
+| **Téléphone** | Số điện thoại | `+84 912 345 678` | Kèm mã quốc gia |
+| **Profession** | Nghề nghiệp | `étudiant` (nam) / `étudiante` (nữ) | Không dùng mạo từ (*un/une*) trong form |
+| **Date** | Ngày điền phiếu | `02/12/2026` | Ngày hiện tại theo `JJ/MM/AAAA` |
 
 ---
 
