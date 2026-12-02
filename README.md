@@ -21,6 +21,6 @@ Bộ tài liệu, video dạy học YouTube và website worksheet tương tác c
 ---
 
 ## 🎬 Video & Phụ đề YouTube
-- `video/DELF-A1-Complete-Guide-v5.mp4` — Full video hướng dẫn toàn bộ đề thi (1920×1080 30fps).
+- `video/DELF-A1-Complete-Guide-FR-EN-Fraunces.mp4` — Full video giảng dạy 39 slides (mode `FR·EN`, `Font B · Fraunces`, `1920×1080` 30fps, giọng giảng EN + trích dẫn FR + audio gốc FEI).
 - `video/subtitles_en_fr.srt` & `video/subtitles_vi_fr.srt` — Phụ đề ngắt đúng cụm câu, giữ nguyên câu tiếng Pháp trong ngoặc kép `« ... »`.
 - `video/YOUTUBE-DESCRIPTION.md` — Mẫu mô tả đăng YouTube.
