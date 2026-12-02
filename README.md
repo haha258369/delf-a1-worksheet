@@ -10,10 +10,11 @@ Bộ tài liệu, video dạy học YouTube và website worksheet tương tác c
 | :--- | :--- | :--- |
 | **1. Student Worksheet (No Key)** | Học viên làm bài & gửi link `#r=...` cho giáo viên | https://haha258369.github.io/delf-a1-worksheet/ |
 | **2. Self-Study Worksheet (With Key)** | Người tự học (đáp án, dịch chi tiết FR–EN/FR–VI & transcript) | https://haha258369.github.io/delf-a1-worksheet/co-dap-an/ |
-| **3. Teacher Edition (Unlocked)** | Giáo viên (đáp án, ghi chú **EN / VI / Both**, chấm & thu bài CSV) | https://haha258369.github.io/delf-a1-worksheet/gv/#gv=delf-a1-gv |
-| **4. Quizlet · FR–EN (121 thẻ)** | `[DELF A1] Sujet Démo 01 · FR–EN · Vocab, Verbs & Back-Drilling` | https://quizlet.com/vn/1241216617/delf-a1-sujet-demo-01-fren-vocab-verbs-back-drilling-flash-cards/ |
-| **5. Quizlet · FR–VI (121 thẻ)** | `[DELF A1] Sujet Démo 01 · FR–VI · Từ vựng, Chia động từ & Back-Drilling` | https://quizlet.com/vn/1241217730/delf-a1-sujet-demo-01-frvi-tu-vung-chia-dong-tu-back-drilling-flash-cards/ |
-| **6. Quizlet Folder (Học phần)** | Thư mục `DELF A1 · Tout Public` | https://quizlet.com/user/msha258369/folders/delf-a1-tout-public |
+| **3. Teacher Edition (Unlocked)** | Giáo viên (đáp án, ghi chú **FR / FR·VI / FR·EN**, chấm & thu bài CSV) | https://haha258369.github.io/delf-a1-worksheet/gv/#gv=delf-a1-gv |
+| **4. Interactive Study Slides (17 Slides)** | Trọn bộ 10 bài thi (morphing art, nhạc study, cloze & dạy live) | https://haha258369.github.io/delf-a1-worksheet/video/slide-preview.html |
+| **5. Quizlet · FR–EN (121 thẻ)** | `[DELF A1] Sujet Démo 01 · FR–EN · Vocab, Verbs & Back-Drilling` | https://quizlet.com/vn/1241216617/delf-a1-sujet-demo-01-fren-vocab-verbs-back-drilling-flash-cards/ |
+| **6. Quizlet · FR–VI (121 thẻ)** | `[DELF A1] Sujet Démo 01 · FR–VI · Từ vựng, Chia động từ & Back-Drilling` | https://quizlet.com/vn/1241217730/delf-a1-sujet-demo-01-frvi-tu-vung-chia-dong-tu-back-drilling-flash-cards/ |
+| **7. Quizlet Folder (Học phần)** | Thư mục `DELF A1 · Tout Public` | https://quizlet.com/user/msha258369/folders/delf-a1-tout-public |
 
 > **Teacher Key (nhập trực tiếp trên thanh đỏ ở `/gv/`):** `delf-a1-gv`
 

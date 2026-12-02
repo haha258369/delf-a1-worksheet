@@ -1,361 +1,1583 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>DELF A1 Video · Designer Slide Preview (16:9)</title>
+<title>DELF A1 Tout Public · Sujet Démo 01 · Interactive Study Slides</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Lora:ital,wght@0,600;0,700;1,500&family=Playfair+Display:ital,wght@0,700;0,800;1,500&family=Plus+Jakarta+Sans:ital,wght@0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,600&family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Pacifico&family=Playfair+Display:ital,wght@0,700;1,500&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <style>
+/* ==========================================================================
+   DELF A1 STUDY DECK — RESTRAINED 3-COLOR + WARM PAPER PALETTE
+   Zero emoji clutter · Pixel-aligned grid · 100% Synchronized FR / FR·VI / FR·EN
+   ========================================================================== */
 :root{
-  /* Restrained 4-color editorial palette */
-  --paper:#EFEBDD; --card:#FFFFFF; --ink:#1B3346; --ink2:#445867;
-  --blue:#3F6E8C; --blue-l:#E6ECF0; --gold:#E3A740; --gold-l:#FAEFDD;
-  --terra:#D9663A; --terra-l:#F9E8E1; --line:#D5D4CA; --dark:#0D1B26;
-  /* Default Preset A: Editorial Parisian */
-  --f-head:'Playfair Display',Georgia,serif;
+  --outer:#1D252C;
+  --paper:#F5F2EB;
+  --card:#FAF8F3;
+  --parchment:#EFEBE0;
+  --ink:#1F303D;
+  --ink-soft:#526473;
+  --line:#DED8C9;
+
+  /* 3 Harmonious Core Colors */
+  --blue:#3B627A;
+  --blue-dark:#243E4F;
+  --blue-soft:#E7EFF3;
+
+  --ochre:#C9933B;
+  --ochre-dark:#8A5F1A;
+  --ochre-soft:#F6ECD8;
+
+  --clay:#B85C44;
+  --clay-dark:#8A3D29;
+  --clay-soft:#F4E4DF;
+
+  --ok:#356E4D;
+  --ok-soft:#E3EFE7;
+
+  /* Typography Presets */
+  --f-head:'Cormorant Garamond',Georgia,serif;
   --f-body:'Be Vietnam Pro',system-ui,sans-serif;
+  --f-script:'Pacifico',cursive;
+
+  --ease:cubic-bezier(0.22, 1, 0.36, 1);
 }
-body.preset-b{ --f-head:'Anton',Impact,sans-serif; --f-body:'Be Vietnam Pro',system-ui,sans-serif; }
-body.preset-c{ --f-head:'Lora',Georgia,serif; --f-body:'Plus Jakarta Sans',system-ui,sans-serif; }
 
-*{box-sizing:border-box}
-body{margin:0;background:#141b22;color:var(--ink);font-family:var(--f-body);display:flex;flex-direction:column;align-items:center;min-height:100vh;padding:18px}
+body.preset-b{ --f-head:'Fraunces',Georgia,serif; --f-body:'Plus Jakarta Sans',system-ui,sans-serif; }
+body.preset-c{ --f-head:'Playfair Display',Georgia,serif; --f-body:'Lora',Georgia,serif; }
 
-/* Toolbar */
-.bar{width:100%;max-width:1280px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:14px;background:#1e2934;padding:10px 16px;border-radius:14px;color:#fff}
-.bar-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.btn{border:1.5px solid rgba(255,255,255,.22);background:transparent;color:#fff;padding:7px 14px;border-radius:999px;font:700 13px var(--f-body);cursor:pointer;transition:all .15s}
-.btn:hover{border-color:var(--gold)}
-.btn.on{background:var(--gold);color:var(--dark);border-color:var(--gold)}
-.counter{font:700 13px var(--f-body);color:var(--gold-l);padding:0 6px}
+body.eye-care{
+  --outer:#181613;
+  --paper:#ECE5D5;
+  --card:#F3EEE1;
+  --parchment:#E4DCC8;
+  --ink:#2A2823;
+  --ink-soft:#5C574D;
+  --line:#D3CBB8;
+  --blue-soft:#E0E7E8;
+  --ochre-soft:#EEE3CB;
+  --clay-soft:#EDDDD5;
+}
 
-/* 16:9 Stage */
-.stage-wrap{width:100%;max-width:1280px;aspect-ratio:16/9;position:relative;border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.55);background:var(--paper)}
-.slide{position:absolute;inset:0;display:none;flex-direction:column;background:var(--paper);animation:fadeIn .35s ease}
-.slide.active{display:flex}
-@keyframes fadeIn{from{opacity:0;transform:translateX(14px)}to{opacity:1;transform:none}}
+/* Strict 3-Mode Language Visibility (FR | FR·VI | FR·EN) */
+body.lang-vi .t-en, body.lang-vi .t-fr-only{display:none!important}
+body.lang-en .t-vi, body.lang-en .t-fr-only{display:none!important}
+body.lang-fr .t-vi, body.lang-fr .t-en, body.lang-fr .helper-block{display:none!important}
 
-/* Top Banner (compact so content gets 82% of height!) */
-.banner{height:15.5%;position:relative;display:flex;align-items:center;padding:0 36px;color:#fff;background:var(--dark);overflow:hidden;flex:none}
-.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.34}
-.banner .in{position:relative;z-index:2;display:flex;align-items:center;gap:18px;width:100%}
-.banner .num{font-family:var(--f-head);font-size:66px;font-weight:800;line-height:1;color:var(--gold)}
-.banner h1{font-family:var(--f-head);font-size:34px;margin:0;letter-spacing:.4px;line-height:1.1}
-.banner .sub{font-style:italic;font-size:17px;color:var(--gold-l);margin-top:3px}
-.banner .pill{margin-left:auto;background:var(--terra);color:#fff;font-weight:800;font-size:15px;padding:8px 18px;border-radius:999px;letter-spacing:.8px}
+/* Live Teaching Mode: Hide Answer Key until revealed */
+body.hide-key .ans-reveal{
+  filter:blur(6px);
+  opacity:.32;
+  user-select:none;
+  pointer-events:none;
+  transition:filter .25s ease, opacity .25s ease;
+}
+body.hide-key .hl, body.hide-key .hl-blue, body.hide-key .hl-trap{
+  background:transparent!important;
+  border-bottom-color:transparent!important;
+  color:inherit!important;
+  font-weight:inherit!important;
+  padding:0!important;
+}
+body.hide-key .opt-pill.ok, body.hide-key .opt-pill.trap{
+  background:var(--card)!important;
+  border-color:var(--line)!important;
+  color:var(--ink)!important;
+}
+body.hide-key .opt-pill.ok .dot, body.hide-key .opt-pill.trap .dot{
+  background:var(--parchment)!important;
+  color:transparent!important;
+}
+body.hide-key .plan-route-svg{opacity:0}
 
-/* Body grid */
-.body{flex:1;padding:22px 32px 26px;display:grid;gap:22px;min-height:0}
-.cols-overview{grid-template-columns:34% 1fr}
-.cols-equal{grid-template-columns:1fr 1fr}
-.card{background:var(--card);border-radius:20px;border:1.5px solid var(--line);padding:24px 28px;display:flex;flex-direction:column;justify-content:space-between;min-height:0;box-shadow:0 8px 24px rgba(27,51,70,.06)}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden}
+body{
+  background:var(--outer);
+  color:var(--ink);
+  font-family:var(--f-body);
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:space-between;
+  padding:8px 14px 10px;
+  gap:8px;
+  -webkit-font-smoothing:antialiased;
+  transition:background .3s ease;
+}
 
-/* Solange Portrait Card */
-.art-card{padding:16px;align-items:center;text-align:center}
-.art-frame{width:100%;flex:1;border-radius:14px;overflow:hidden;position:relative;background:var(--paper)}
-.art-frame img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
-.scene-tags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:12px}
-.stag{background:var(--gold-l);border:1px solid var(--gold);color:var(--ink);font-size:13px;font-weight:700;padding:4px 10px;border-radius:999px}
+/* ==========================================================================
+   COMPACT TOP CONTROL BAR (Clean typographic controls, zero icon clutter)
+   ========================================================================== */
+.topbar{
+  width:100%;max-width:1280px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;
+  padding:6px 12px;
+  color:#EAE6DD;
+  flex:none;
+}
+.tb-group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.seg-group{
+  display:inline-flex;background:rgba(0,0,0,.25);border:1px solid rgba(255,255,255,.14);
+  border-radius:999px;padding:2px;
+}
+.seg-btn{
+  border:0;background:transparent;color:#CFD6DC;
+  padding:4px 10px;border-radius:999px;font:600 11.5px/1.2 var(--f-body);
+  cursor:pointer;transition:all .16s ease;
+}
+.seg-btn.on{background:var(--ochre);color:#1B242C;font-weight:700}
 
-/* Questions & Pills (BIG typography, zero dead whitespace) */
-.qblock{margin-bottom:14px}
-.qblock:last-child{margin-bottom:0}
-.qtitle{font-size:23px;font-weight:800;color:var(--ink);margin:0 0 8px;line-height:1.25}
-.qsub{font-style:italic;font-size:17px;color:var(--blue);margin:-4px 0 12px}
-.pills{display:flex;flex-wrap:wrap;gap:10px}
-.opt{display:inline-flex;align-items:center;gap:10px;border:2px solid var(--line);background:#fff;border-radius:999px;padding:8px 18px 8px 8px;font-size:19px;font-weight:700;color:var(--ink)}
-.opt .c{width:32px;height:32px;border-radius:50%;background:var(--paper);color:var(--ink2);display:grid;place-items:center;font-weight:800;font-size:16px;flex:none}
-.opt.ok{background:var(--blue-l);border-color:var(--blue);border-width:2.5px}
-.opt.ok .c{background:var(--blue);color:#fff}
-.opt.trap{background:var(--terra-l);border-color:var(--terra)}
-.opt.trap .c{background:var(--terra);color:#fff}
-.blank-line{height:30px;border-bottom:2.5px dotted var(--ink2);width:78%;margin-top:4px}
+.ctrl-btn{
+  border:1px solid rgba(255,255,255,.16);
+  background:transparent;color:#EAE6DD;
+  padding:5px 11px;border-radius:999px;
+  font:600 11.5px/1.2 var(--f-body);
+  cursor:pointer;transition:all .16s ease;
+  white-space:nowrap;
+}
+.ctrl-btn:hover{border-color:#D8C49A;background:rgba(255,255,255,.07)}
+.ctrl-btn.on{background:var(--ochre);color:#1B242C;border-color:var(--ochre);font-weight:700}
+.ctrl-btn.active-blue{background:var(--blue);color:#FAF8F3;border-color:#6C95AE}
 
-/* Spiral Notebook Spread (Inspired by user's reference!) */
-.notebook{position:relative;display:grid;grid-template-columns:1fr 1fr;background:#fff;border-radius:20px;border:2px solid var(--line);box-shadow:0 12px 32px rgba(27,51,70,.1);overflow:hidden;height:100%}
-.nb-page{padding:28px 36px;display:flex;flex-direction:column;justify-content:center}
-.nb-page.left{border-right:2px dashed #c8c6bc;background:linear-gradient(90deg,#fff 94%,#f4f2ea)}
-.nb-page.right{background:linear-gradient(270deg,#fff 94%,#f4f2ea)}
-.nb-head{font-family:var(--f-head);font-size:24px;font-weight:800;color:var(--blue);text-align:center;margin:0 0 18px;letter-spacing:.6px;text-transform:uppercase;border-bottom:2px solid var(--gold);padding-bottom:8px}
-.nb-page.right .nb-head{color:var(--terra)}
-.nb-line{font-size:21px;line-height:1.58;margin-bottom:14px;color:var(--ink)}
-.nb-line b{color:var(--blue)}
-.rings{position:absolute;left:50%;top:22px;bottom:22px;transform:translateX(-50%);display:flex;flex-direction:column;justify-content:space-between;pointer-events:none}
-.ring{width:28px;height:10px;border-radius:6px;background:linear-gradient(90deg,#64748b,#cbd5e1,#475569);box-shadow:0 2px 4px rgba(0,0,0,.25)}
+.ctrl-sel{
+  background:rgba(255,255,255,.08);color:#EAE6DD;border:1px solid rgba(255,255,255,.16);
+  border-radius:999px;padding:4px 10px;font:600 11.5px/1.2 var(--f-body);cursor:pointer;outline:none;
+}
+.ctrl-sel option{background:#1D252C;color:#FAF8F3}
+.vol-slider{width:54px;accent-color:var(--ochre);cursor:pointer;vertical-align:middle}
+.tb-sep{width:1px;height:16px;background:rgba(255,255,255,.14);margin:0 2px}
 
-/* Highlighted Transcript & Cloze */
-.tr-text{font-size:23px;line-height:1.72;color:var(--ink)}
-.hl{background:#FAE096;border-bottom:4px solid var(--blue);padding:1px 6px;border-radius:6px;font-weight:800}
-.hl-trap{background:var(--terra-l);border-bottom:4px solid var(--terra);padding:1px 6px;border-radius:6px;font-weight:800}
-.cloze-gap{display:inline-block;min-width:130px;border-bottom:3px solid var(--blue);background:var(--blue-l);color:var(--blue);font-weight:800;text-align:center;padding:0 10px;border-radius:6px 6px 0 0;margin:0 4px}
-.note-box{background:var(--gold-l);border:2px solid var(--gold);border-radius:16px;padding:16px 20px;font-size:18px;line-height:1.52;color:var(--ink)}
+/* ==========================================================================
+   SCALED 16:9 STAGE (1280 x 720 Fixed Coordinate Grid)
+   ========================================================================== */
+.viewport{flex:1;min-height:0;width:100%;display:grid;place-items:center;overflow:hidden}
+.stage{
+  width:1280px;height:720px;
+  position:relative;border-radius:18px;overflow:hidden;
+  background:var(--paper);
+  box-shadow:0 22px 60px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.07);
+  transform-origin:center center;
+  transition:background .3s ease;
+}
 
-/* Timer Dial */
-.dial-card{background:var(--dark);color:#fff;align-items:center;justify-content:center;text-align:center}
-.dial-ring{width:240px;height:240px;border-radius:50%;border:18px solid rgba(255,255,255,.15);border-top-color:var(--gold);border-right-color:var(--gold);display:grid;place-items:center;margin:18px 0;font-family:var(--f-head);font-size:66px;font-weight:800;color:#fff}
+.morph-bg-circle{position:absolute;border-radius:50%;pointer-events:none;z-index:1;transition:transform .7s var(--ease)}
+#mCircle1{width:420px;height:420px;background:radial-gradient(circle, rgba(59,98,122,.07), transparent 70%);top:-120px;right:-80px}
+#mCircle2{width:360px;height:360px;background:radial-gradient(circle, rgba(201,147,59,.09), transparent 70%);bottom:-110px;left:-60px}
+
+/* Persistent Morphing Illustration Frame */
+.morph-art{
+  position:absolute;z-index:12;overflow:hidden;
+  background:var(--parchment);border:1.5px solid var(--line);
+  box-shadow:0 10px 28px rgba(31,48,61,.10);
+  transition:
+    left .56s var(--ease), top .56s var(--ease),
+    width .56s var(--ease), height .56s var(--ease),
+    border-radius .56s var(--ease), opacity .4s ease;
+  pointer-events:none;
+}
+.morph-art img{
+  position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  opacity:0;transition:opacity .45s ease, transform .6s var(--ease);transform:scale(1.03);
+}
+.morph-art img.show{opacity:1;transform:scale(1)}
+.morph-art .art-cap{
+  position:absolute;left:12px;right:12px;bottom:12px;
+  background:rgba(250,248,243,.94);backdrop-filter:blur(6px);
+  border:1px solid var(--line);border-radius:11px;padding:9px 12px;
+  transition:opacity .28s ease;
+}
+.morph-art .art-cap-title{font-weight:700;font-size:13.5px;color:var(--ink);line-height:1.3}
+.morph-art .art-cap-tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:5px}
+.morph-art .art-tag{
+  font-size:11px;font-weight:600;padding:2px 8px;border-radius:999px;
+  background:var(--ochre-soft);color:var(--ochre-dark);border:1px solid rgba(201,147,59,.32);
+}
+
+.morph-art[data-pos="cover"]{left:772px;top:116px;width:456px;height:524px;border-radius:22px;opacity:1}
+.morph-art[data-pos="hero-left"]{left:40px;top:114px;width:364px;height:554px;border-radius:18px;opacity:1}
+.morph-art[data-pos="corner"]{left:1148px;top:15px;width:92px;height:66px;border-radius:11px;opacity:1;border-color:rgba(250,248,243,.32);box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.morph-art[data-pos="corner"] .art-cap{opacity:0}
+.morph-art[data-pos="hidden"]{left:1160px;top:16px;width:72px;height:52px;border-radius:11px;opacity:0}
+.morph-art[data-pos="hidden"] .art-cap{opacity:0}
+
+/* Persistent Top Header Strip (Aligned right edge!) */
+.slide-header{
+  position:absolute;left:0;right:0;top:0;height:96px;
+  background:var(--blue-dark);color:#FAF8F3;
+  display:flex;align-items:center;padding:0 40px;gap:16px;z-index:10;
+  transition:opacity .32s ease, transform .42s var(--ease);
+}
+.stage.is-cover .slide-header{opacity:0;transform:translateY(-18px);pointer-events:none}
+.sh-num{
+  width:48px;height:48px;border-radius:12px;
+  background:rgba(201,147,59,.16);border:1.5px solid var(--ochre);color:#F2D398;
+  font-family:var(--f-head);font-size:28px;font-weight:700;line-height:1;
+  display:grid;place-items:center;flex:none;
+}
+.sh-meta{display:flex;flex-direction:column;gap:2px;min-width:0}
+.sh-kicker{font-size:11px;font-weight:700;letter-spacing:1.3px;text-transform:uppercase;color:#E7C98B;line-height:1.2}
+.sh-title{font-family:var(--f-head);font-size:29px;font-weight:700;line-height:1.24;color:#FAF8F3;letter-spacing:.15px}
+.sh-sub{font-size:13px;color:#CFDCE4;line-height:1.35}
+.sh-badge{
+  margin-left:auto;margin-right:0;
+  padding:6px 14px;border-radius:999px;
+  font-size:11.5px;font-weight:700;letter-spacing:.7px;text-transform:uppercase;
+  background:rgba(250,248,243,.12);border:1px solid rgba(250,248,243,.24);color:#FAF8F3;
+  transition:margin-right .45s var(--ease);flex:none;
+}
+/* Only offset badge when corner thumbnail is visible! */
+.stage.has-corner .sh-badge{margin-right:108px}
+.sh-badge.clay{background:var(--clay);border-color:var(--clay)}
+.sh-badge.ochre{background:var(--ochre);border-color:var(--ochre);color:#1E2A33}
+
+.stage-progress{position:absolute;left:0;right:0;bottom:0;height:4px;background:var(--line);z-index:20}
+.stage-progress-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--ochre));width:5%;transition:width .4s var(--ease)}
+
+/* ==========================================================================
+   SLIDE LAYOUT & ALIGNED TYPOGRAPHY
+   ========================================================================== */
+.slide{
+  position:absolute;inset:0;padding:114px 40px 26px;
+  display:flex;flex-direction:column;
+  opacity:0;transform:translateY(12px) scale(0.994);
+  pointer-events:none;transition:opacity .38s var(--ease), transform .44s var(--ease);z-index:5;
+}
+.slide.active{opacity:1;transform:none;pointer-events:auto;z-index:8}
+.slide.cover-slide{padding:48px 52px 36px;justify-content:center}
+
+.grid{display:grid;gap:20px;height:100%;min-height:0;align-items:stretch}
+.grid-hero-left{grid-template-columns:364px 1fr}
+.grid-2{grid-template-columns:1fr 1fr}
+.grid-60-40{grid-template-columns:1.36fr 1fr}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+
+.card{
+  background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  padding:20px 24px;display:flex;flex-direction:column;justify-content:flex-start;
+  gap:13px;min-height:0;box-shadow:0 5px 18px rgba(31,48,61,.04);
+}
+.card.accent-blue{border-top:3.5px solid var(--blue)}
+.card.accent-ochre{border-top:3.5px solid var(--ochre)}
+.card.accent-clay{border-top:3.5px solid var(--clay)}
+.card-title{
+  font-family:var(--f-head);font-size:23px;font-weight:700;line-height:1.25;color:var(--blue-dark);
+  display:flex;align-items:baseline;justify-content:space-between;gap:10px;
+  padding-bottom:8px;border-bottom:1px solid var(--line);
+}
+.script-accent{font-family:var(--f-script);font-weight:400;color:var(--clay);font-size:17.5px}
+
+/* Audio Strip with 0.8x Speed Support */
+.audio-strip{
+  display:flex;align-items:center;gap:10px;
+  background:var(--blue-soft);border:1px solid rgba(59,98,122,.24);
+  border-radius:11px;padding:7px 12px;flex:none;
+}
+.audio-strip .aud-lbl{font-size:12px;font-weight:700;color:var(--blue-dark);letter-spacing:.3px;text-transform:uppercase;white-space:nowrap}
+.audio-strip audio{height:30px;flex:1;min-width:160px}
+.spd-chip{
+  border:1px solid rgba(59,98,122,.35);background:var(--card);color:var(--blue-dark);
+  border-radius:999px;padding:3px 9px;font:700 11px/1.2 var(--f-body);cursor:pointer;white-space:nowrap;
+}
+.spd-chip.slow{background:var(--ochre);color:#1B242C;border-color:var(--ochre)}
+
+/* Exam Question List (Clean vertical alignment) */
+.q-list{display:flex;flex-direction:column;gap:10px}
+.q-item{
+  background:var(--paper);border:1px solid var(--line);border-radius:12px;
+  padding:10px 14px;
+}
+.q-head{font-size:15.5px;font-weight:700;color:var(--ink);line-height:1.46;display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.q-pts{font-size:11px;font-weight:700;color:var(--ink-soft);background:var(--card);border:1px solid var(--line);padding:1px 7px;border-radius:999px;white-space:nowrap;flex:none}
+.q-sub{font-size:13px;color:var(--ink-soft);margin-top:3px;line-height:1.45}
+.q-opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.opt-pill{
+  display:inline-flex;align-items:center;gap:7px;min-height:33px;
+  padding:4px 12px 4px 5px;border-radius:999px;
+  background:var(--card);border:1.5px solid var(--line);
+  font-size:14px;font-weight:600;line-height:1.35;color:var(--ink);
+}
+.opt-pill .dot{
+  width:22px;height:22px;border-radius:50%;
+  background:var(--parchment);color:var(--ink-soft);
+  display:grid;place-items:center;font-size:11.5px;font-weight:800;flex:none;
+}
+.opt-pill.ok{background:var(--ok-soft);border-color:var(--ok);color:#1E4630}
+.opt-pill.ok .dot{background:var(--ok);color:#FAF8F3}
+.opt-pill.trap{background:var(--clay-soft);border-color:var(--clay);color:var(--clay-dark)}
+.opt-pill.trap .dot{background:var(--clay);color:#FAF8F3}
+
+/* Row-Aligned Bilingual Notebook (Every row aligns horizontally 100%!) */
+.notebook-grid{
+  background:var(--card);border:1.5px solid var(--line);border-radius:16px;
+  overflow:hidden;display:flex;flex-direction:column;justify-content:center;
+  padding:16px 24px;gap:8px;box-shadow:0 6px 22px rgba(31,48,61,.05);
+}
+.nb-row{
+  display:grid;grid-template-columns:1fr 1fr;column-gap:32px;
+  align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--line);
+}
+.nb-row:last-child{border-bottom:none;padding-bottom:0}
+.nb-row.nb-head-row{border-bottom:2px solid var(--ochre);padding-bottom:6px;margin-bottom:2px}
+.nb-h{font-family:var(--f-head);font-size:20px;font-weight:700;color:var(--blue-dark)}
+.nb-h.right{color:var(--clay-dark)}
+.nb-cell{font-size:14.8px;line-height:1.55;color:var(--ink)}
+.nb-cell.tr{color:var(--ink-soft)}
+.nb-cell b{color:var(--blue);margin-right:4px}
+body.lang-fr .nb-row{grid-template-columns:1fr}
+body.lang-fr .nb-cell.tr, body.lang-fr .nb-h.right{display:none}
+
+/* Interactive Dropdown Cloze (Single-line baseline aligned) */
+.cloze-box{
+  background:var(--card);border:1.5px solid var(--line);border-radius:15px;
+  padding:14px 20px;font-size:15.8px;line-height:1.95;color:var(--ink);
+}
+.cloze-top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px;flex-wrap:wrap}
+.cloze-sel{
+  font-family:var(--f-body);font-size:14.2px;font-weight:700;
+  color:var(--blue-dark);background:var(--blue-soft);
+  border:1.5px solid var(--blue);border-radius:8px;
+  height:29px;padding:0 8px;margin:0 3px;vertical-align:-1px;
+  cursor:pointer;outline:none;transition:all .16s ease;
+}
+.cloze-sel.correct{background:var(--ok-soft);border-color:var(--ok);color:#1E4630}
+.cloze-sel.wrong{background:var(--clay-soft);border-color:var(--clay);color:var(--clay-dark)}
+
+/* Transcripts, Highlights & Callouts */
+.transcript-p{font-size:16.5px;line-height:1.68;color:var(--ink)}
+.hl{background:var(--ochre-soft);border-bottom:2.5px solid var(--ochre);padding:1px 5px;border-radius:4px;font-weight:700;color:var(--ink)}
+.hl-blue{background:var(--blue-soft);border-bottom:2.5px solid var(--blue);padding:1px 5px;border-radius:4px;font-weight:700;color:var(--blue-dark)}
+.hl-trap{background:var(--clay-soft);border-bottom:2.5px solid var(--clay);padding:1px 5px;border-radius:4px;font-weight:700;color:var(--clay-dark)}
+
+.callout{
+  border-radius:12px;padding:11px 15px;font-size:14px;line-height:1.54;
+  background:var(--ochre-soft);border:1px solid rgba(201,147,59,.42);color:var(--ink);
+}
+.callout.blue{background:var(--blue-soft);border-color:rgba(59,98,122,.32)}
+.callout.clay{background:var(--clay-soft);border-color:rgba(184,92,68,.38)}
+.callout strong{color:var(--blue-dark)}
+.callout.clay strong{color:var(--clay-dark)}
+
+/* Vertically Centered Data Tables */
+.mini-table{width:100%;border-collapse:collapse;font-size:13.8px;line-height:1.48}
+.mini-table th,.mini-table td{padding:8px 11px;border-bottom:1px solid var(--line);text-align:left;vertical-align:middle}
+.mini-table th{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.7px;color:var(--ink-soft);background:var(--parchment)}
+.mini-table tr:last-child td{border-bottom:none}
+
+/* Exam Media & Pixel-Locked Floor Plan */
+.exam-img-wrap{
+  position:relative;border-radius:12px;overflow:hidden;border:1.5px solid var(--line);
+  background:#fff;display:grid;place-items:center;flex:1;min-height:0;padding:6px;
+}
+.exam-img-wrap img{max-width:100%;max-height:100%;object-fit:contain;display:block}
+.plan-locked{
+  position:relative;aspect-ratio:869 / 772;height:100%;max-height:390px;max-width:100%;
+}
+.plan-locked img{width:100%;height:100%;object-fit:fill;display:block}
+.plan-locked svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;transition:opacity .25s ease}
+
+/* Reading Ex 3 Classifieds Grid */
+.ads-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}
+.ad-card{
+  background:var(--card);border:1.5px solid var(--line);border-radius:12px;padding:11px 12px;
+  font-size:12.8px;line-height:1.48;display:flex;flex-direction:column;gap:4px;
+}
+.ad-num{font-size:10.5px;font-weight:800;color:var(--blue);text-transform:uppercase;letter-spacing:.7px}
+
+/* Cover Slide */
+.cover-left{width:684px;display:flex;flex-direction:column;gap:16px;z-index:6}
+.cover-kicker{
+  display:inline-flex;align-items:center;width:fit-content;
+  background:var(--blue-soft);color:var(--blue-dark);border:1px solid rgba(59,98,122,.28);
+  border-radius:999px;padding:5px 14px;font-size:11.5px;font-weight:700;letter-spacing:.9px;text-transform:uppercase;
+}
+.cover-h1{font-family:var(--f-head);font-size:56px;font-weight:700;line-height:1.1;color:var(--blue-dark)}
+.cover-script{font-family:var(--f-script);font-size:24px;color:var(--clay);margin-top:-4px}
+.cover-desc{font-size:16px;line-height:1.6;color:var(--ink-soft);max-width:620px}
+.cover-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:2px}
+.stat-box{background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:13px 15px}
+.stat-box .sv{font-family:var(--f-head);font-size:28px;font-weight:700;color:var(--blue-dark);line-height:1.05}
+.stat-box .sl{font-size:12.5px;color:var(--ink-soft);margin-top:4px;font-weight:600;line-height:1.4}
+
+/* Bottom Navigation Bar */
+.bottombar{
+  width:100%;max-width:1280px;
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);
+  border-radius:12px;padding:6px 12px;color:#EAE6DD;flex:none;
+}
+.chapter-tabs{display:flex;align-items:center;gap:5px;flex-wrap:wrap}
+.nav-controls{display:flex;align-items:center;gap:8px}
+.slide-cnt{font-size:12px;font-weight:700;color:#E7C98B;min-width:68px;text-align:center}
 </style>
 </head>
-<body>
+<body class="lang-vi">
 
-<div class="bar">
-  <div class="bar-group">
-    <strong style="color:var(--gold)">FONT PRESETS:</strong>
-    <button class="btn on" onclick="setPreset('a',this)">A · Playfair + Be Vietnam (Recommended)</button>
-    <button class="btn" onclick="setPreset('b',this)">B · Anton + Be Vietnam (Worksheet)</button>
-    <button class="btn" onclick="setPreset('c',this)">C · Lora + Plus Jakarta (Warm Book)</button>
+<!-- TOP CONTROL BAR (Clean, restrained, zero emoji clutter) -->
+<div class="topbar">
+  <div class="tb-group">
+    <select class="ctrl-sel" id="fontSel" onchange="setPreset(this.value)" aria-label="Font Preset">
+      <option value="a">Aa · Cormorant + Be Vietnam</option>
+      <option value="b">Aa · Fraunces + Jakarta</option>
+      <option value="c">Aa · Playfair + Lora</option>
+    </select>
+    <div class="tb-sep"></div>
+    <div class="seg-group" role="group" aria-label="Language Mode">
+      <button class="seg-btn" data-lang="fr" onclick="setLang('fr')">FR</button>
+      <button class="seg-btn on" data-lang="vi" onclick="setLang('vi')">FR · VI</button>
+      <button class="seg-btn" data-lang="en" onclick="setLang('en')">FR · EN</button>
+    </div>
+    <button class="ctrl-btn on" id="btnKey" onclick="toggleKey()">Key: On</button>
+    <button class="ctrl-btn" id="btnSlow" onclick="toggleGlobalSlow()">Audio 1.0×</button>
   </div>
-  <div class="bar-group">
-    <button class="btn" onclick="go(-1)">← Prev</button>
-    <span class="counter" id="cnt">Slide 1 / 6</span>
-    <button class="btn on" onclick="go(1)">Next →</button>
+
+  <div class="tb-group">
+    <button class="ctrl-btn" id="btnEye" onclick="toggleEyeCare()">Sepia</button>
+    <button class="ctrl-btn" id="btnMusic" onclick="toggleMusic()">Music: Off</button>
+    <select class="ctrl-sel" id="musicTrack" onchange="changeTrack()" aria-label="Study Music Track">
+      <option value="rhodes">Café Rhodes</option>
+      <option value="rain">Rain &amp; Piano</option>
+      <option value="drone">Soft Pad</option>
+    </select>
+    <input class="vol-slider" id="musicVol" type="range" min="0" max="100" value="38" oninput="setMusicVol(this.value)" title="Music Volume">
+    <div class="tb-sep"></div>
+    <button class="ctrl-btn" id="btnFs" onclick="toggleFs()">Fullscreen</button>
   </div>
 </div>
 
-<div class="stage-wrap">
+<!-- 16:9 STAGE -->
+<div class="viewport" id="viewport">
+  <div class="stage is-cover" id="stage">
 
-  <!-- SLIDE 1: OVERVIEW + SOLANGE ILLUSTRATION -->
-  <section class="slide active">
-    <div class="banner">
-      <img src="../img/banner-listening.jpg" alt="">
-      <div class="in">
-        <div class="num">1</div>
-        <div>
-          <h1>EXERCICE 1 · MESSAGE DE SOLANGE</h1>
-          <div class="sub">Votre amie Solange laisse un message sur votre répondeur téléphonique</div>
+    <div class="morph-bg-circle" id="mCircle1"></div>
+    <div class="morph-bg-circle" id="mCircle2"></div>
+
+    <!-- Persistent Morphing Illustration Frame (Listening Gouache Series + Cover) -->
+    <div class="morph-art" id="morphArt" data-pos="cover">
+      <img id="art-cover" src="../img/s01-cover.jpg" alt="DELF A1 Sujet Démo" class="show">
+      <img id="art-solange" src="../img/slides/scene-solange.jpg" alt="Exercice 1 - Solange">
+      <img id="art-airport" src="../img/slides/scene-airport.jpg" alt="Exercice 2 - Aéroport">
+      <img id="art-schedule" src="../img/slides/scene-schedule.jpg" alt="Exercice 3 - Agenda">
+      <div class="art-cap" id="artCap">
+        <div class="art-cap-title" id="artCapTitle">DELF A1 · Épreuves collectives</div>
+        <div class="art-cap-tags" id="artCapTags">
+          <span class="art-tag">75 points</span>
+          <span class="art-tag">Seuil : 50/100</span>
         </div>
-        <div class="pill">4 POINTS</div>
       </div>
     </div>
-    <div class="body cols-overview">
-      <div class="card art-card">
-        <div class="art-frame">
-          <img src="file:///C:/Users/LENOVO/.gemini/antigravity/brain/7c7b395d-b3b6-4c0a-ab99-8ef49065bf29/.user_uploaded/media_1796064911848_f246a60a.jpg" alt="Solange">
-        </div>
-        <div style="font-weight:800;font-size:20px;margin-top:10px">Solange · Message vocal</div>
-        <div class="scene-tags">
-          <span class="stag">Samedi · 20:00</span>
-          <span class="stag">2 Baguettes</span>
-          <span class="stag">Tarte aux pommes</span>
-        </div>
+
+    <!-- Persistent Morphing Header -->
+    <header class="slide-header" id="slideHeader">
+      <div class="sh-num" id="shNum">1</div>
+      <div class="sh-meta">
+        <div class="sh-kicker" id="shKicker">COMPRÉHENSION DE L'ORAL · 25 POINTS</div>
+        <div class="sh-title" id="shTitle">Exercice 1 · Message de Solange</div>
+        <div class="sh-sub" id="shSub">Votre amie Solange laisse un message sur votre répondeur téléphonique.</div>
       </div>
-      <div class="card">
-        <div class="qblock">
-          <div class="qtitle">1. Solange vous invite à...</div>
-          <div class="pills">
-            <span class="opt"><span class="c">A</span>prendre le petit-déjeuner</span>
-            <span class="opt"><span class="c">B</span>déjeuner</span>
-            <span class="opt"><span class="c">C</span>dîner</span>
+      <div class="sh-badge" id="shBadge">4 POINTS</div>
+    </header>
+
+    <!-- ==================================================================
+         SLIDE 1: COVER
+         ================================================================== -->
+    <section class="slide cover-slide active"
+      data-art="cover" data-pos="cover" data-cover="1"
+      data-cap="DELF A1 Tout Public · Sujet Démo 01"
+      data-tags="Oral 25 pts|Écrits 25 pts|Production 25 pts">
+      <div class="cover-left">
+        <span class="cover-kicker">France Éducation International · Épreuves Collectives</span>
+        <h1 class="cover-h1">DELF A1 Tout Public<br>Sujet Démo 01</h1>
+        <div class="cover-script">Apprendre en douceur, réussir avec confiance</div>
+        <p class="cover-desc">
+          <span class="t-fr-only">Support complet de préparation aux trois épreuves collectives du DELF A1 (Compréhension de l'oral, Compréhension des écrits, Production écrite) avec enregistrements officiels, dictées à trous et corrigés détaillés.</span>
+          <span class="t-vi">Trọn bộ 10 bài thi chính thức của đề mẫu DELF A1 (Nghe · Đọc · Viết) thiết kế đúng cấu trúc phòng thi FEI, kèm audio gốc, bài đục lỗ chọn từ và phân tích bẫy chi tiết.</span>
+          <span class="t-en">Complete guide to all 10 official DELF A1 collective exercises (Listening · Reading · Writing), faithfully structured after the FEI exam paper with official audio, cloze dropdowns, and trap analysis.</span>
+        </p>
+        <div class="cover-stats">
+          <div class="stat-box">
+            <div class="sv">25 pts</div>
+            <div class="sl">1 · Compréhension de l'oral<br><span class="t-vi">4 bài nghe (~20 phút)</span><span class="t-en">4 listening tasks (~20 min)</span><span class="t-fr-only">4 exercices (~20 min)</span></div>
+          </div>
+          <div class="stat-box">
+            <div class="sv">25 pts</div>
+            <div class="sl">2 · Compréhension des écrits<br><span class="t-vi">4 bài đọc (30 phút)</span><span class="t-en">4 reading tasks (30 min)</span><span class="t-fr-only">4 exercices (30 min)</span></div>
+          </div>
+          <div class="stat-box">
+            <div class="sv">25 pts</div>
+            <div class="sl">3 · Production écrite<br><span class="t-vi">Phiếu + Thư 40 từ (30 phút)</span><span class="t-en">Form + 40-word letter (30 min)</span><span class="t-fr-only">Formulaire + Lettre (30 min)</span></div>
           </div>
         </div>
-        <div class="qblock">
-          <div class="qtitle">2. Quel jour est le rendez-vous ?</div>
-          <div class="blank-line"></div>
+        <div style="display:flex;gap:10px;align-items:center;margin-top:4px">
+          <button class="ctrl-btn on" style="padding:9px 20px;font-size:13.5px" onclick="go(1)">
+            <span class="t-vi">Bắt đầu Bài 1 →</span><span class="t-en">Start Exercise 1 →</span><span class="t-fr-only">Commencer l'exercice 1 →</span>
+          </button>
+          <a class="ctrl-btn" style="color:var(--blue-dark);border-color:var(--blue);text-decoration:none;padding:9px 16px;font-size:13px" href="../co-dap-an/index.html">
+            <span class="t-vi">Mở Worksheet Tự học ↗</span><span class="t-en">Open Self-Study Worksheet ↗</span><span class="t-fr-only">Ouvrir la fiche interactive ↗</span>
+          </a>
         </div>
-        <div class="qblock">
-          <div class="qtitle">3. À quelle heure est le rendez-vous ?</div>
-          <div class="pills">
-            <span class="opt"><span class="c">A</span>08:00</span>
-            <span class="opt"><span class="c">B</span>12:00</span>
-            <span class="opt"><span class="c">C</span>20:00</span>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 2: P1 EX 1 OVERVIEW (Solange)
+         ================================================================== -->
+    <section class="slide"
+      data-art="solange" data-pos="hero-left"
+      data-num="1" data-kicker="PARTIE 1 · COMPRÉHENSION DE L'ORAL (25 POINTS)"
+      data-title="Exercice 1 · Message de Solange"
+      data-sub="Votre amie Solange laisse un message sur votre répondeur téléphonique."
+      data-badge="4 POINTS" data-bstyle=""
+      data-cap="Solange · Répondeur téléphonique" data-tags="Samedi · 20 h|2 baguettes|Tarte aux pommes">
+      <div class="grid grid-hero-left">
+        <div></div>
+        <div class="card accent-blue">
+          <div class="audio-strip">
+            <span class="aud-lbl">Audio Ex 1</span>
+            <audio controls preload="metadata" src="../audio/ex1.mp3"></audio>
+            <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+          </div>
+          <div class="q-list">
+            <div class="q-item">
+              <div class="q-head"><span>1. Solange vous invite à...</span><span class="q-pts">1 pt</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Solange mời bạn dùng bữa nào?</span><span class="t-en">Solange invites you to...</span></div>
+              <div class="q-opts">
+                <span class="opt-pill"><span class="dot">A</span>prendre le petit-déjeuner</span>
+                <span class="opt-pill"><span class="dot">B</span>déjeuner</span>
+                <span class="opt-pill"><span class="dot">C</span>dîner</span>
+              </div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>2. Quel jour est le rendez-vous ?</span><span class="q-pts">1 pt</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Cuộc hẹn diễn ra vào thứ mấy?</span><span class="t-en">What day is the get-together?</span></div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>3. À quelle heure est le rendez-vous ?</span><span class="q-pts">1 pt</span></div>
+              <div class="q-opts">
+                <span class="opt-pill"><span class="dot">A</span>08:00</span>
+                <span class="opt-pill"><span class="dot">B</span>12:00</span>
+                <span class="opt-pill"><span class="dot">C</span>20:00</span>
+              </div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>4. Qu'est-ce que vous devez apporter ?</span><span class="q-pts">1 pt</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Bạn phải mang theo món gì?</span><span class="t-en">What do you have to bring?</span></div>
+            </div>
           </div>
         </div>
-        <div class="qblock">
-          <div class="qtitle">4. Qu'est-ce que vous devez apporter ?</div>
-          <div class="blank-line"></div>
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SLIDE 2: SPIRAL NOTEBOOK BILINGUAL SPREAD (Listening Playback) -->
-  <section class="slide">
-    <div class="banner">
-      <img src="../img/banner-listening.jpg" alt="">
-      <div class="in">
-        <div class="num">1</div>
-        <div>
-          <h1>OFFICIAL AUDIO · BILINGUAL NOTEBOOK</h1>
-          <div class="sub">Listen to the official FEI recording and follow line by line</div>
-        </div>
-        <div class="pill">LISTEN</div>
-      </div>
-    </div>
-    <div class="body" style="grid-template-columns:1fr">
-      <div class="notebook">
-        <div class="nb-page left">
-          <h2 class="nb-head">Transcription (Français)</h2>
-          <div class="nb-line"><b>(1)</b> « Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »</div>
-          <div class="nb-line"><b>(2)</b> « Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? »</div>
-          <div class="nb-line"><b>(3)</b> « Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »</div>
-          <div class="nb-line"><b>(4)</b> « Bon, alors à samedi ! »</div>
-        </div>
-        <div class="nb-page right">
-          <h2 class="nb-head">Translation (English)</h2>
-          <div class="nb-line"><b>(1)</b> "Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home."</div>
-          <div class="nb-line"><b>(2)</b> "You can come around 8 p.m. Oh! Can you bring two baguettes?"</div>
-          <div class="nb-line"><b>(3)</b> "We also invited Didier and Michelle... They're bringing dessert: an apple tart."</div>
-          <div class="nb-line"><b>(4)</b> "Okay, see you Saturday!"</div>
-        </div>
-        <div class="rings">
-          <span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span><span class="ring"></span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SLIDE 3: LISTENING CLOZE (NGHE ĐỤC LỖ) -->
-  <section class="slide">
-    <div class="banner">
-      <img src="../img/banner-listening.jpg" alt="">
-      <div class="in">
-        <div class="num">1</div>
-        <div>
-          <h1>DICTÉE À TROUS · FILL IN THE BLANKS</h1>
-          <div class="sub">Listen again and catch the 5 missing key words (Nghe đục lỗ)</div>
-        </div>
-        <div class="pill">CLOZE</div>
-      </div>
-    </div>
-    <div class="body" style="grid-template-columns:1fr">
-      <div class="card" style="justify-content:center;gap:22px;padding:34px 48px">
-        <div class="tr-text" style="font-size:27px;line-height:2.0">
-          « Allô... c'est Solange. Je t'appelle pour confirmer le <span class="cloze-gap">(1) dîner</span> <span class="cloze-gap">(2) samedi</span> soir à la maison.<br>
-          Vous pouvez venir vers <span class="cloze-gap">(3) 20</span> h. Ah ! Est-ce que vous pouvez apporter <span class="cloze-gap">(4) deux baguettes</span> ?<br>
-          Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une <span class="cloze-gap">(5) tarte aux pommes</span>... Bon, alors à samedi ! »
-        </div>
-        <div class="note-box">
-          <strong>Why Cloze Practice works:</strong> Training your ear on exact high-frequency words (<em>dîner, samedi, 20 h, deux baguettes</em>) builds instant DELF A1 listening confidence!
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SLIDE 4: COUNTDOWN DIAL -->
-  <section class="slide">
-    <div class="banner">
-      <img src="../img/banner-listening.jpg" alt="">
-      <div class="in">
-        <div class="num">1</div>
-        <div>
-          <h1>YOUR TURN · PAUSE &amp; CHOOSE</h1>
-          <div class="sub">Take a breath and lock in your 4 answers before we explain</div>
-        </div>
-        <div class="pill">TRY IT</div>
-      </div>
-    </div>
-    <div class="body" style="grid-template-columns:64% 1fr">
-      <div class="card">
-        <div class="qblock"><div class="qtitle">1. Solange vous invite à...</div><div class="pills"><span class="opt"><span class="c">A</span>petit-déjeuner</span><span class="opt"><span class="c">B</span>déjeuner</span><span class="opt"><span class="c">C</span>dîner</span></div></div>
-        <div class="qblock"><div class="qtitle">2. Quel jour est le rendez-vous ?</div><div class="blank-line"></div></div>
-        <div class="qblock"><div class="qtitle">3. À quelle heure est le rendez-vous ?</div><div class="pills"><span class="opt"><span class="c">A</span>08:00</span><span class="opt"><span class="c">B</span>12:00</span><span class="opt"><span class="c">C</span>20:00</span></div></div>
-        <div class="qblock"><div class="qtitle">4. Qu'est-ce que vous devez apporter ?</div><div class="blank-line"></div></div>
-      </div>
-      <div class="card dial-card">
-        <div style="font-size:26px;font-weight:800;color:var(--gold)">Pause &amp; Try!</div>
-        <div class="dial-ring">5s</div>
-        <div style="font-style:italic;color:var(--gold-l);font-size:17px">Soft lo-fi study beat plays while you think</div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SLIDE 5: QUESTION 1 DEEP DIVE -->
-  <section class="slide">
-    <div class="banner">
-      <img src="../img/banner-listening.jpg" alt="">
-      <div class="in">
-        <div class="num">1</div>
-        <div>
-          <h1>QUESTION 1 · EXPLANATION</h1>
-          <div class="sub">Word-by-word breakdown &amp; instant highlighted clue</div>
-        </div>
-        <div class="pill">ANSWER</div>
-      </div>
-    </div>
-    <div class="body cols-equal">
-      <div class="card">
-        <div>
-          <div class="qtitle" style="font-size:28px">1. Solange vous invite à...</div>
-          <div class="qsub">Solange invites you to...</div>
-          <div style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
-            <span class="opt"><span class="c">A</span>prendre le petit-déjeuner.</span>
-            <span class="opt"><span class="c">B</span>déjeuner.</span>
-            <span class="opt ok"><span class="c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>dîner.</span>
+    <!-- ==================================================================
+         SLIDE 3: P1 EX 1 ROW-ALIGNED NOTEBOOK + CLOZE
+         ================================================================== -->
+    <section class="slide"
+      data-art="solange" data-pos="corner"
+      data-num="1" data-kicker="PARTIE 1 · EXERCICE 1 · TRANSCRIPTION & DICTÉE À TROUS"
+      data-title="Exercice 1 · Transcription & Dictée à trous"
+      data-sub="Écoutez l'enregistrement et choisissez les mots manquants dans le texte."
+      data-badge="PRATIQUE" data-bstyle="ochre">
+      <div style="display:flex;flex-direction:column;gap:14px;height:100%">
+        <div class="notebook-grid" style="flex:1;min-height:0">
+          <div class="nb-row nb-head-row">
+            <div class="nb-h">Transcription officielle (Français)</div>
+            <div class="nb-h right"><span class="t-vi">Nghĩa tiếng Việt</span><span class="t-en">English Translation</span></div>
+          </div>
+          <div class="nb-row">
+            <div class="nb-cell"><b>1.</b> « Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. »</div>
+            <div class="nb-cell tr"><span class="t-vi">Alô... Solange đây. Mình gọi để xác nhận bữa tối thứ Bảy tại nhà mình.</span><span class="t-en">"Hello... it's Solange. I'm calling to confirm dinner Saturday evening at home."</span></div>
+          </div>
+          <div class="nb-row">
+            <div class="nb-cell"><b>2.</b> « Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? »</div>
+            <div class="nb-cell tr"><span class="t-vi">Các bạn có thể đến khoảng 20 giờ. À, bạn mang giúp hai ổ bánh mì baguette được không?</span><span class="t-en">"You can come around 8 p.m. Oh! Can you bring two baguettes?"</span></div>
+          </div>
+          <div class="nb-row">
+            <div class="nb-cell"><b>3.</b> « Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes. »</div>
+            <div class="nb-cell tr"><span class="t-vi">Tụi mình cũng mời Didier và Michelle... Họ mang món tráng miệng: một chiếc bánh táo.</span><span class="t-en">"We also invited Didier and Michelle... They're bringing dessert: an apple tart."</span></div>
+          </div>
+          <div class="nb-row">
+            <div class="nb-cell"><b>4.</b> « Bon, alors à samedi ! »</div>
+            <div class="nb-cell tr"><span class="t-vi">Vậy nhé, hẹn gặp thứ Bảy!</span><span class="t-en">"Well then, see you Saturday!"</span></div>
           </div>
         </div>
-        <div class="note-box">
-          <strong>Word-by-Word Translation:</strong><br>
-          « Je t'appelle pour confirmer le dîner samedi soir à la maison. »<br>
-          = <em>I'm calling to confirm dinner Saturday evening at home.</em><br>
-          • <strong>petit-déjeuner</strong> = breakfast · <strong>déjeuner</strong> = lunch · <strong>dîner</strong> = dinner
-        </div>
-      </div>
-      <div class="card" style="border:2.5px solid var(--gold);justify-content:flex-start;gap:18px">
-        <div style="font-family:var(--f-head);font-size:26px;font-weight:800;color:var(--blue)">Official Transcript (Clue Highlighted)</div>
-        <div class="tr-text">
-          « Allô... c'est Solange. Je t'appelle pour <span class="hl">confirmer le dîner</span> samedi soir à la maison. Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez apporter deux baguettes ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : une tarte aux pommes... Bon, alors à samedi ! »
-        </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- SLIDE 6: QUESTION 4 TRAP DEEP DIVE -->
-  <section class="slide">
-    <div class="banner">
-      <img src="../img/banner-listening.jpg" alt="">
-      <div class="in">
-        <div class="num">1</div>
-        <div>
-          <h1>QUESTION 4 · WATCH THE TRAP!</h1>
-          <div class="sub">Distinguish what YOU bring vs. what Didier &amp; Michelle bring</div>
+        <div class="cloze-box">
+          <div class="cloze-top">
+            <strong style="color:var(--blue-dark);font-size:13.5px;text-transform:uppercase;letter-spacing:.5px">Dictée à trous · Exercice 1</strong>
+            <div style="display:flex;align-items:center;gap:8px">
+              <audio controls preload="metadata" src="../audio/ex1.mp3" style="height:26px;width:220px"></audio>
+              <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+            </div>
+            <span class="script-accent">Écoutez bien</span>
+          </div>
+          « Je t'appelle pour confirmer le
+          <select class="cloze-sel" data-ans="dîner" onchange="checkCloze(this)"><option value="">(1)</option><option>petit-déjeuner</option><option>déjeuner</option><option>dîner</option></select>
+          <select class="cloze-sel" data-ans="samedi" onchange="checkCloze(this)"><option value="">(2)</option><option>vendredi</option><option>samedi</option><option>dimanche</option></select>
+          soir à la maison. Vous pouvez venir vers
+          <select class="cloze-sel" data-ans="20" onchange="checkCloze(this)"><option value="">(3)</option><option>08</option><option>12</option><option>20</option></select> h.
+          Est-ce que vous pouvez apporter
+          <select class="cloze-sel" data-ans="deux baguettes" onchange="checkCloze(this)"><option value="">(4)</option><option>deux baguettes</option><option>du fromage</option><option>une tarte</option></select> ?
+          Ils apportent le dessert : une
+          <select class="cloze-sel" data-ans="tarte aux pommes" onchange="checkCloze(this)"><option value="">(5)</option><option>glace</option><option>tarte aux pommes</option><option>salade</option></select>. »
         </div>
-        <div class="pill">TRAP</div>
       </div>
-    </div>
-    <div class="body cols-equal">
-      <div class="card">
-        <div>
-          <div class="qtitle" style="font-size:28px">4. Qu'est-ce que vous devez apporter ?</div>
-          <div class="qsub">What do you have to bring?</div>
-          <div style="display:flex;flex-direction:column;gap:12px;margin-top:14px">
-            <span class="opt ok"><span class="c"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>deux baguettes (2 French baguettes)</span>
-            <span class="opt trap"><span class="c"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.5" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></span>une tarte aux pommes (Trap!)</span>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 4: P1 EX 1 CORRIGÉ & PIÈGE
+         ================================================================== -->
+    <section class="slide"
+      data-art="solange" data-pos="corner"
+      data-num="1" data-kicker="PARTIE 1 · EXERCICE 1 · CORRIGÉ & PIÈGE"
+      data-title="Exercice 1 · Corrigé détaillé (Questions 1 à 4)"
+      data-sub="Distinguer ce que vous apportez (vous) de ce que les autres invités apportent (ils)."
+      data-badge="CORRIGÉ" data-bstyle="clay">
+      <div class="grid grid-2">
+        <div class="card accent-blue">
+          <div class="card-title"><span>Réponses attendues (4 / 4 pts)</span><span class="script-accent">Très bien</span></div>
+          <div class="q-list">
+            <div class="q-item">
+              <div class="q-head"><span>1. Solange vous invite à...</span><span class="hl-blue ans-reveal">C. dîner</span></div>
+              <div class="q-sub"><span class="t-vi"><em>petit-déjeuner</em> (sáng) · <em>déjeuner</em> (trưa) · <strong>dîner</strong> (tối).</span><span class="t-en"><em>petit-déjeuner</em> (breakfast) · <em>déjeuner</em> (lunch) · <strong>dîner</strong> (dinner).</span><span class="t-fr-only">Indice : « confirmer le dîner samedi soir ».</span></div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>2. Quel jour ?</span><span class="hl-blue ans-reveal">samedi</span></div>
+              <div class="q-sub"><span class="t-vi">Thứ trong tuần tiếng Pháp không viết hoa chữ cái đầu.</span><span class="t-en">Days of the week are lowercase in French.</span><span class="t-fr-only">« samedi soir » / « à samedi ! ».</span></div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>3. À quelle heure ?</span><span class="hl-blue ans-reveal">C. 20:00</span></div>
+              <div class="q-sub"><span class="t-vi"><em>vers 20 h</em> = khoảng 20 giờ (8 giờ tối).</span><span class="t-en"><em>vers 20 h</em> = around 8:00 p.m. (20:00).</span><span class="t-fr-only">« Vous pouvez venir vers 20 h. »</span></div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>4. Qu'est-ce que vous devez apporter ?</span></div>
+              <div class="q-opts">
+                <span class="opt-pill ok"><span class="dot">✓</span>deux baguettes</span>
+                <span class="opt-pill trap"><span class="dot">×</span>une tarte aux pommes</span>
+              </div>
+            </div>
           </div>
         </div>
-        <div class="note-box">
-          <strong>Why it's a trap:</strong><br>
-          « Est-ce que vous pouvez apporter deux baguettes ? » = <em>Can YOU bring two baguettes?</em><br>
-          « Ils apportent le dessert : une tarte aux pommes. » = <em>THEY (Didier &amp; Michelle) bring the apple tart — not you!</em>
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Repérage dans le document</span></div>
+          <p class="transcript-p">
+            « Allô... c'est Solange. Je t'appelle pour confirmer <span class="hl">le dîner</span> <span class="hl">samedi</span> soir à la maison. Vous pouvez venir vers <span class="hl">20 h</span>. Ah ! Est-ce que vous pouvez <span class="hl-blue">apporter deux baguettes</span> ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : <span class="hl-trap">une tarte aux pommes</span>... Bon, alors à samedi ! »
+          </p>
+          <div class="callout clay">
+            <span class="t-vi"><strong>Bẫy câu 4:</strong> Đề hỏi <em>vous</em> (bạn phải mang gì → <strong>deux baguettes</strong>). Còn <em>une tarte aux pommes</em> đi với chủ ngữ <em>Ils</em> (Didier &amp; Michelle mang).</span>
+            <span class="t-en"><strong>Question 4 Trap:</strong> The question asks about <em>vous</em> (you bring <strong>deux baguettes</strong>). <em>Ils</em> (Didier &amp; Michelle) bring the apple tart!</span>
+            <span class="t-fr-only"><strong>Attention au pronom :</strong> « vous pouvez apporter deux baguettes » ≠ « Ils apportent une tarte aux pommes ».</span>
+          </div>
+          <div class="callout blue">
+            <span class="t-vi"><strong>Cấu trúc cần nhớ:</strong> <em>inviter qqn à + V-inf</em> · <em>devoir + V-inf</em> · <em>vers + giờ</em>.</span>
+            <span class="t-en"><strong>Key Structures:</strong> <em>inviter qqn à + inf.</em> · <em>devoir + inf.</em> · <em>vers + time</em>.</span>
+            <span class="t-fr-only"><strong>Grammaire :</strong> <em>inviter qqn à + inf.</em> · <em>devoir + inf.</em> · <em>vers + heure</em>.</span>
+          </div>
         </div>
       </div>
-      <div class="card" style="border:2.5px solid var(--gold);justify-content:flex-start;gap:18px">
-        <div style="font-family:var(--f-head);font-size:26px;font-weight:800;color:var(--blue)">Official Transcript (Clue vs. Trap)</div>
-        <div class="tr-text">
-          « Allô... c'est Solange. Je t'appelle pour confirmer le dîner samedi soir à la maison. Vous pouvez venir vers 20 h. Ah ! Est-ce que vous pouvez <span class="hl">apporter deux baguettes</span> ? Nous avons aussi invité Didier et Michelle... Ils apportent le dessert : <span class="hl-trap">une tarte aux pommes</span>... Bon, alors à samedi ! »
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
+    <!-- ==================================================================
+         SLIDE 5: P1 EX 2 OVERVIEW (Airport)
+         ================================================================== -->
+    <section class="slide"
+      data-art="airport" data-pos="hero-left"
+      data-num="2" data-kicker="PARTIE 1 · COMPRÉHENSION DE L'ORAL"
+      data-title="Exercice 2 · Annonce à l'aéroport"
+      data-sub="Vous êtes en France. Vous entendez l'annonce suivante dans un aéroport."
+      data-badge="5 POINTS" data-bstyle=""
+      data-cap="Aéroport · Vol Air France AF335" data-tags="Paris → Nice|15 h 40|Porte 28">
+      <div class="grid grid-hero-left">
+        <div></div>
+        <div class="card accent-blue">
+          <div class="audio-strip">
+            <span class="aud-lbl">Audio Ex 2</span>
+            <audio controls preload="metadata" src="../audio/ex2.mp3"></audio>
+            <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+          </div>
+          <div class="q-list">
+            <div class="q-item">
+              <div class="q-head"><span>1. Quel est le numéro du vol ?</span><span class="q-pts">1 pt</span></div>
+              <div class="q-opts">
+                <span class="opt-pill"><span class="dot">A</span>AF335</span>
+                <span class="opt-pill"><span class="dot">B</span>AR315</span>
+                <span class="opt-pill"><span class="dot">C</span>AS305</span>
+              </div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>2. L'avion part de...</span><span class="q-pts">1 pt</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Máy bay khởi hành từ đâu?</span><span class="t-en">The plane departs from...</span></div>
+              <div class="q-opts">
+                <span class="opt-pill"><span class="dot">A</span>Lille</span>
+                <span class="opt-pill"><span class="dot">B</span>Nice</span>
+                <span class="opt-pill"><span class="dot">C</span>Paris</span>
+              </div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>3. À quelle heure est le vol ?</span><span class="q-pts">1 pt</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Chuyến bay cất cánh lúc mấy giờ?</span><span class="t-en">What time is the flight?</span></div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>4. Où doivent aller les passagers ?</span><span class="q-pts">2 pts</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Hành khách phải đi tới cửa nào?</span><span class="t-en">Where must the passengers go?</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 6: P1 EX 2 CLOZE + CORRIGÉ
+         ================================================================== -->
+    <section class="slide"
+      data-art="airport" data-pos="corner"
+      data-num="2" data-kicker="PARTIE 1 · EXERCICE 2 · DICTÉE À TROUS & CORRIGÉ"
+      data-title="Exercice 2 · Départ vs Destination"
+      data-sub="Ne pas confondre « au départ de » (ville d'origine) et « à destination de » (arrivée)."
+      data-badge="5 POINTS" data-bstyle="ochre">
+      <div class="grid grid-2">
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Transcription &amp; Dictée à trous</span><span class="script-accent">Bon voyage</span></div>
+          <p class="transcript-p" style="font-size:15.5px">
+            « Vol <span class="hl">AF335</span> <span class="hl-blue">au départ de Paris</span> et <span class="hl-trap">à destination de Nice</span> va partir à <span class="hl">15 h 40</span>. Nous invitons tous les passagers à se présenter <span class="hl">porte 28</span>. »
+          </p>
+          <div class="cloze-box" style="font-size:14.8px;padding:12px 15px">
+            <div class="cloze-top" style="margin-bottom:4px">
+              <strong style="font-size:12.5px;text-transform:uppercase;color:var(--blue-dark)">Dictée à trous · Ex 2</strong>
+              <div style="display:flex;align-items:center;gap:6px">
+                <audio controls preload="metadata" src="../audio/ex2.mp3" style="height:25px;width:200px"></audio>
+                <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+              </div>
+            </div>
+            Vol <select class="cloze-sel" data-ans="AF335" onchange="checkCloze(this)"><option value="">(1)</option><option>AF335</option><option>AR315</option><option>AS305</option></select>
+            au départ de <select class="cloze-sel" data-ans="Paris" onchange="checkCloze(this)"><option value="">(2)</option><option>Lille</option><option>Nice</option><option>Paris</option></select>
+            va partir à <select class="cloze-sel" data-ans="15 h 40" onchange="checkCloze(this)"><option value="">(3)</option><option>14 h 30</option><option>15 h 40</option><option>16 h 20</option></select>,
+            <select class="cloze-sel" data-ans="porte 28" onchange="checkCloze(this)"><option value="">(4)</option><option>porte 18</option><option>porte 28</option><option>porte 38</option></select>.
+          </div>
+          <div class="callout clay">
+            <span class="t-vi"><strong>Bẫy kinh điển câu 2:</strong> <em>part de...</em> = khởi hành từ <strong>Paris</strong>. <em>Nice</em> là nơi đến (<em>à destination de</em>).</span>
+            <span class="t-en"><strong>Classic Q2 Trap:</strong> <em>part de...</em> = departs from <strong>Paris</strong>. <em>Nice</em> is the destination!</span>
+            <span class="t-fr-only"><strong>Piège Q2 :</strong> <em>partir de</em> = <em>au départ de</em> (<strong>Paris</strong>), et non <em>à destination de</em> (Nice).</span>
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Corrigé &amp; Repères</span></div>
+          <table class="mini-table">
+            <thead><tr><th>#</th><th>Réponse</th><th><span class="t-vi">Lưu ý nghe</span><span class="t-en">Listening Cue</span><span class="t-fr-only">Indice oral</span></th></tr></thead>
+            <tbody>
+              <tr><td><b>Q1</b></td><td><span class="hl-blue ans-reveal">A. AF335</span></td><td>A–F + <em>trois cent trente-cinq</em></td></tr>
+              <tr><td><b>Q2</b></td><td><span class="hl-blue ans-reveal">C. Paris</span></td><td><em>au départ de Paris</em></td></tr>
+              <tr><td><b>Q3</b></td><td><span class="hl-blue ans-reveal">15 h 40</span></td><td><em>quinze heures quarante</em></td></tr>
+              <tr><td><b>Q4</b></td><td><span class="hl-blue ans-reveal">porte 28</span></td><td><em>se présenter porte vingt-huit</em> (2 pts)</td></tr>
+            </tbody>
+          </table>
+          <div class="callout blue">
+            <span class="t-vi"><strong>Ngữ pháp:</strong> <em>va partir</em> (Futur proche = sắp khởi hành) · <em>se présenter porte 28</em> (có mặt tại cửa 28).</span>
+            <span class="t-en"><strong>Grammar:</strong> <em>va partir</em> (near future: going to depart) · <em>se présenter</em> (report to gate 28).</span>
+            <span class="t-fr-only"><strong>Grammaire :</strong> <em>aller + infinitif</em> (futur proche) · <em>se présenter à une porte</em>.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 7: P1 EX 3 OVERVIEW (Assistant Schedule)
+         ================================================================== -->
+    <section class="slide"
+      data-art="schedule" data-pos="hero-left"
+      data-num="3" data-kicker="PARTIE 1 · COMPRÉHENSION DE L'ORAL"
+      data-title="Exercice 3 · Message de votre assistant"
+      data-sub="Vous travaillez en France. Votre assistant vous laisse un message sur votre répondeur."
+      data-badge="6 POINTS" data-bstyle=""
+      data-cap="Agenda de mardi · 3 rendez-vous" data-tags="11 h · Dentiste|12 h 30 · Club des Arts|16 h · Nysol">
+      <div class="grid grid-hero-left">
+        <div></div>
+        <div class="card accent-blue">
+          <div class="audio-strip">
+            <span class="aud-lbl">Audio Ex 3</span>
+            <audio controls preload="metadata" src="../audio/ex3.mp3"></audio>
+            <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+          </div>
+          <div class="q-list">
+            <div class="q-item">
+              <div class="q-head"><span>1. C'est le programme de la journée de...</span><span class="q-pts">1 pt</span></div>
+              <div class="q-opts">
+                <span class="opt-pill"><span class="dot">A</span>lundi</span>
+                <span class="opt-pill"><span class="dot">B</span>mardi</span>
+                <span class="opt-pill"><span class="dot">C</span>mercredi</span>
+              </div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>2. À 11 h, vous avez rendez-vous...</span><span class="q-pts">1 pt</span></div>
+              <div class="q-opts">
+                <span class="opt-pill"><span class="dot">A</span>au bureau</span>
+                <span class="opt-pill"><span class="dot">B</span>chez le dentiste</span>
+                <span class="opt-pill"><span class="dot">C</span>chez Mme Seguin</span>
+              </div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>3. Où déjeunez-vous ?</span><span class="q-pts">2 pts</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Bạn ăn trưa ở đâu? (Ghi tên địa điểm)</span><span class="t-en">Where do you have lunch? (Place name)</span></div>
+            </div>
+            <div class="q-item">
+              <div class="q-head"><span>4. À quelle heure est votre réunion avec l'entreprise Nysol ?</span><span class="q-pts">2 pts</span></div>
+              <div class="q-sub helper-block"><span class="t-vi">Cuộc họp với công ty Nysol lúc mấy giờ?</span><span class="t-en">What time is your meeting with Nysol?</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 8: P1 EX 3 TIMELINE + CLOZE + CORRIGÉ
+         ================================================================== -->
+    <section class="slide"
+      data-art="schedule" data-pos="corner"
+      data-num="3" data-kicker="PARTIE 1 · EXERCICE 3 · AGENDA & CORRIGÉ"
+      data-title="Exercice 3 · Emploi du temps de mardi"
+      data-sub="Associer chaque horaire au bon lieu et maîtriser « chez » vs « au »."
+      data-badge="6 POINTS" data-bstyle="ochre">
+      <div class="grid grid-2">
+        <div class="card accent-blue">
+          <div class="card-title"><span>Chronologie <span class="ans-reveal">(Q1 : B. mardi)</span></span><span class="script-accent">Bien organisé</span></div>
+          <div class="q-list">
+            <div class="q-item" style="border-left:3.5px solid var(--blue)">
+              <div class="q-head"><span>11 h 00</span><span class="hl-blue ans-reveal">B. chez le dentiste (Q2)</span></div>
+              <div class="q-sub">« À 11 h, vous avez rendez-vous chez le dentiste. »</div>
+            </div>
+            <div class="q-item" style="border-left:3.5px solid var(--ochre)">
+              <div class="q-head"><span>12 h 30</span><span class="hl ans-reveal">au Club des Arts (Q3 · 2 pts)</span></div>
+              <div class="q-sub">« vous allez déjeuner au Club des Arts avec Madame Seguin. »</div>
+            </div>
+            <div class="q-item" style="border-left:3.5px solid var(--clay)">
+              <div class="q-head"><span>16 h 00</span><span class="hl-trap ans-reveal">16 h · réunion Nysol (Q4 · 2 pts)</span></div>
+              <div class="q-sub">« Et à 16 h, vous devez revenir au bureau pour la réunion avec Nysol. »</div>
+            </div>
+          </div>
+        </div>
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Dictée à trous &amp; Prépositions</span></div>
+          <div class="cloze-box" style="font-size:14.6px;padding:12px 15px">
+            <div class="cloze-top" style="margin-bottom:4px">
+              <strong style="font-size:12.5px;text-transform:uppercase;color:var(--blue-dark)">Dictée à trous · Ex 3</strong>
+              <div style="display:flex;align-items:center;gap:6px">
+                <audio controls preload="metadata" src="../audio/ex3.mp3" style="height:25px;width:200px"></audio>
+                <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+              </div>
+            </div>
+            Vos rendez-vous de demain, <select class="cloze-sel" data-ans="mardi" onchange="checkCloze(this)"><option value="">(1)</option><option>lundi</option><option>mardi</option><option>mercredi</option></select> :
+            à 11 h chez le <select class="cloze-sel" data-ans="dentiste" onchange="checkCloze(this)"><option value="">(2)</option><option>médecin</option><option>dentiste</option><option>directeur</option></select>,
+            à 12 h 30 au <select class="cloze-sel" data-ans="Club des Arts" onchange="checkCloze(this)"><option value="">(3)</option><option>bureau</option><option>Club des Arts</option><option>restaurant</option></select>,
+            et à <select class="cloze-sel" data-ans="16 h" onchange="checkCloze(this)"><option value="">(4)</option><option>14 h</option><option>16 h</option><option>18 h</option></select> réunion Nysol.
+          </div>
+          <div class="callout blue">
+            <span class="t-vi"><strong>Giới từ nơi chốn:</strong> <strong>chez</strong> + người/nghề nghiệp (<em>chez le dentiste, chez Mme Seguin</em>) · <strong>au</strong> (= <em>à + le</em>) + địa điểm giống đực (<em>au bureau, au Club des Arts</em>).</span>
+            <span class="t-en"><strong>Place Prepositions:</strong> <strong>chez</strong> + person/profession (<em>chez le dentiste</em>) · <strong>au</strong> (= <em>à + le</em>) + masculine place (<em>au bureau, au Club des Arts</em>).</span>
+            <span class="t-fr-only"><strong>Prépositions :</strong> <strong>chez</strong> + personne/profession · <strong>au</strong> (à + le) + nom de lieu masculin.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 9: P1 EX 4 (5 DIALOGUES / 6 IMAGES)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="4" data-kicker="PARTIE 1 · COMPRÉHENSION DE L'ORAL"
+      data-title="Exercice 4 · 5 Dialogues & 6 Images"
+      data-sub="Vous allez entendre 5 petits dialogues correspondant à 5 situations différentes."
+      data-badge="10 POINTS" data-bstyle="ochre">
+      <div class="grid grid-60-40">
+        <div class="card" style="padding:16px">
+          <div class="audio-strip">
+            <span class="aud-lbl">Audio Ex 4</span>
+            <audio controls preload="metadata" src="../audio/ex4.mp3"></audio>
+            <button type="button" class="spd-chip" onclick="toggleAudioRate(this)">1.0×</button>
+          </div>
+          <div class="exam-img-wrap">
+            <img src="../img/co-ex4-images.png" alt="Exercice 4 - Images A à F">
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Analyse des 6 images (A → F)</span></div>
+          <table class="mini-table" style="font-size:13.2px">
+            <tbody>
+              <tr><td><b>Image A</b></td><td><span class="t-vi">Giảng đường đại học (<em>université</em>)</span><span class="t-en">University lecture hall (<em>université</em>)</span><span class="t-fr-only">Amphithéâtre / université</span></td></tr>
+              <tr><td><b>Image B</b></td><td><span class="t-vi">Họp văn phòng có biểu đồ (<em>réunion</em>)</span><span class="t-en">Office meeting with chart (<em>réunion</em>)</span><span class="t-fr-only">Réunion d'entreprise</span></td></tr>
+              <tr><td><b>Image C</b></td><td><span class="t-vi">Xem tranh ở bảo tàng (<em>musée</em>)</span><span class="t-en">Viewing paintings in museum (<em>musée</em>)</span><span class="t-fr-only">Musée / exposition</span></td></tr>
+              <tr><td><b>Image D</b></td><td><span class="t-vi">Chào nhau tại cửa (<em>tranh nhiễu</em>)</span><span class="t-en">Greeting at the door (<em>distractor</em>)</span><span class="t-fr-only">Accueil à la porte (intrus)</span></td></tr>
+              <tr><td><b>Image E</b></td><td><span class="t-vi">Học nhóm cùng sổ và bút (<em>cours</em>)</span><span class="t-en">Studying together at desk (<em>cours</em>)</span><span class="t-fr-only">Travail en binôme / classe</span></td></tr>
+              <tr><td><b>Image F</b></td><td><span class="t-vi">Sảnh nhà, cầm ô trời mưa (<em>pluie</em>)</span><span class="t-en">Building lobby with umbrella (<em>pluie</em>)</span><span class="t-fr-only">Entrée d'immeuble / parapluie</span></td></tr>
+            </tbody>
+          </table>
+          <div class="callout">
+            <span class="t-vi"><strong>Chiến thuật phòng thi:</strong> Trong 15 giây trước khi băng chạy, nhìn 6 tranh và nhẩm sẵn 2 từ khóa tiếng Pháp cho mỗi bối cảnh. Có 1 tranh thừa!</span>
+            <span class="t-en"><strong>Exam Strategy:</strong> During the 15s preview, silently name 2 French keywords per picture. Remember: 1 image is unused!</span>
+            <span class="t-fr-only"><strong>Méthode :</strong> Anticipez 2 mots-clés par dessin avant l'écoute. Attention : il y a 6 images pour 5 dialogues.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 10: P2 EX 1 (Reading - Babysitting Ad)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="1" data-kicker="PARTIE 2 · COMPRÉHENSION DES ÉCRITS (25 POINTS)"
+      data-title="Exercice 1 · Annonce dans un centre commercial"
+      data-sub="Vous habitez en France. Vous lisez cette annonce affichée dans un centre commercial."
+      data-badge="6 POINTS" data-bstyle="">
+      <div class="grid grid-2">
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Document officiel</span></div>
+          <p class="transcript-p" style="font-size:15.5px;line-height:1.62">
+            Bonjour,<br>
+            Je recherche une personne pour <span class="hl">garder mes enfants</span> de 1 et 7 ans. Il faut être disponible pour travailler les jeudis, <span class="hl-blue">vendredis</span> et samedis <span class="hl">soirs</span> après 17 heures. Vous devez habiter dans le centre de Limoges ou avoir une voiture.<br>
+            Tarifs : <span class="hl-blue">45 € pour une soirée</span>.<br>
+            Expérience avec les enfants souhaitée.<br>
+            Si vous êtes intéressé, <span class="hl">appelez-moi au 06 45 08 52 49</span>.<br>
+            <em>Anna Lemaître</em>
+          </p>
+          <div class="exam-img-wrap" style="max-height:132px">
+            <img src="../img/ce-ex1-q1.png" alt="Exercice 1 Question 1 - Images A B C">
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Corrigé Q1 à Q5</span><span class="script-accent">Clair &amp; net</span></div>
+          <table class="mini-table">
+            <thead><tr><th>#</th><th>Réponse</th><th>Justification</th></tr></thead>
+            <tbody>
+              <tr><td><b>Q1</b></td><td><span class="hl-blue ans-reveal">Image A</span></td><td><em>garder mes enfants</em> <span class="t-vi">(trông trẻ)</span><span class="t-en">(babysitting)</span></td></tr>
+              <tr><td><b>Q2</b></td><td><span class="hl-blue ans-reveal">C. Le vendredi</span></td><td><em>jeudis, vendredis et samedis</em></td></tr>
+              <tr><td><b>Q3</b></td><td><span class="hl-blue ans-reveal">C. le soir</span></td><td><em>samedis soirs après 17 h</em></td></tr>
+              <tr><td><b>Q4</b></td><td><span class="hl-blue ans-reveal">45 €</span></td><td><em>Tarifs : 45 € pour une soirée</em></td></tr>
+              <tr><td><b>Q5</b></td><td><span class="hl-blue ans-reveal">Appeler le 06 45 08 52 49</span></td><td><em>appelez-moi au...</em> (2 pts)</td></tr>
+            </tbody>
+          </table>
+          <div class="callout blue">
+            <span class="t-vi"><strong>Ngữ pháp A1:</strong> <em>Il faut + V-inf</em> (cần phải) · <em>les vendredis</em> ở số nhiều nghĩa là lặp lại mỗi thứ Sáu hàng tuần.</span>
+            <span class="t-en"><strong>A1 Grammar:</strong> <em>Il faut + inf.</em> (it is necessary to) · plural <em>les vendredis</em> = every Friday.</span>
+            <span class="t-fr-only"><strong>À retenir :</strong> <em>Il faut + infinitif</em> (obligation) · le pluriel <em>les vendredis</em> exprime l'habitude.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 11: P2 EX 2 (Library Floor Plan - PIXEL-LOCKED SVG!)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="2" data-kicker="PARTIE 2 · COMPRÉHENSION DES ÉCRITS"
+      data-title="Exercice 2 · Plan de la bibliothèque (Question 3)"
+      data-sub="Dessinez le chemin jusqu'à la salle Internet et marquez d'une croix (X) son emplacement."
+      data-badge="2 POINTS" data-bstyle="clay">
+      <div class="grid grid-60-40">
+        <div class="card" style="padding:16px;align-items:center">
+          <div class="exam-img-wrap" style="width:100%">
+            <div class="plan-locked">
+              <img src="../img/ce-ex2-plan.png" alt="Plan de la bibliothèque municipale">
+              <!-- Pixel-locked to exact 869x772 image dimensions! -->
+              <svg class="plan-route-svg" viewBox="0 0 869 772">
+                <circle cx="78" cy="664" r="13" fill="#C9933B"/>
+                <path d="M 78 664 L 574 664 L 574 185 L 487 185" fill="none" stroke="#3B627A" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="18 11"/>
+                <polyline points="505,168 482,185 505,202" fill="none" stroke="#3B627A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M 435 139 L 504 216 M 504 139 L 435 216" stroke="#B85C44" stroke-width="13" stroke-linecap="round"/>
+              </svg>
+            </div>
+          </div>
+          <div class="callout clay" style="width:100%;padding:9px 14px">
+            <span class="t-vi"><strong>Quy tắc chấm chính thức FEI:</strong> Bắt buộc vẽ <strong>cả đường đi lẫn dấu X</strong> (2 điểm). Chỉ đánh dấu X mà không vẽ đường = <strong>0 điểm</strong>!</span>
+            <span class="t-en"><strong>Official FEI Grading Rule:</strong> You must draw <strong>both the path AND the X</strong> (2 pts). Marking only X without the path = <strong>0 pts</strong>!</span>
+            <span class="t-fr-only"><strong>Barème officiel :</strong> 2 points si le chemin est tracé + croix X ; 0 point s'il n'y a que l'arrivée.</span>
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Itinéraire étape par étape</span></div>
+          <div class="q-list" style="gap:9px">
+            <div class="q-item"><b>1.</b> <em>À partir de l'escalier</em> — <span class="t-vi">Xuất phát từ cầu thang góc dưới trái.</span><span class="t-en">Start from the stairs (bottom-left).</span><span class="t-fr-only">Départ en bas à gauche.</span></div>
+            <div class="q-item"><b>2.</b> <em>Marchez jusqu'à l'accueil</em> — <span class="t-vi">Đi thẳng sang phải tới quầy lễ tân ACCUEIL.</span><span class="t-en">Walk straight right to ACCUEIL (reception).</span><span class="t-fr-only">Avancez tout droit jusqu'au comptoir ACCUEIL.</span></div>
+            <div class="q-item"><b>3.</b> <em>Puis tournez à gauche</em> — <span class="t-vi">Rẽ trái (đi dọc hành lang lên phía trên sơ đồ).</span><span class="t-en">Turn left (head up the corridor on the map).</span><span class="t-fr-only">Remontez le couloir vers le haut du plan.</span></div>
+            <div class="q-item"><b>4.</b> <em>La 2e salle après les toilettes, à gauche</em> — <span class="t-vi">Qua nhà vệ sinh, đếm phòng thứ 2 bên trái → đánh dấu <strong>X</strong>.</span><span class="t-en">Pass the restrooms, 2nd room on the left → mark <strong>X</strong>.</span><span class="t-fr-only">Passez les toilettes, 2e porte à gauche → croix <strong>X</strong>.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 12: P2 EX 2 (Q1-Q5 Complete Key)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="2" data-kicker="PARTIE 2 · EXERCICE 2 · CORRIGÉ COMPLET"
+      data-title="Exercice 2 · Panneau de la bibliothèque (Q1 à Q5)"
+      data-sub="Repérer les étages et comparer les horaires d'ouverture du matin et de l'après-midi."
+      data-badge="6 POINTS" data-bstyle="ochre">
+      <div class="grid grid-2">
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Texte du panneau</span></div>
+          <div class="q-list">
+            <div class="q-item"><strong>Au premier étage :</strong> <span class="hl">les livres pour enfants, les journaux</span>.</div>
+            <div class="q-item"><strong>Au deuxième étage :</strong> les livres pour adultes, une salle de travail, une salle internet et <span class="hl-blue">la cafétéria</span>.</div>
+            <div class="q-item">
+              <strong>Horaires d'ouverture :</strong><br>
+              • du lundi au vendredi : <span class="hl">8 h</span> – 12 h<br>
+              • <span class="hl-blue">le samedi</span> : <span class="hl">8 h</span> – 19 h
+            </div>
+          </div>
+          <div class="callout">
+            <span class="t-vi"><strong>Văn hóa Pháp:</strong> Tầng trệt là <em>rez-de-chaussée</em>, còn <em>premier étage</em> là lầu 1 (tầng trên tầng trệt).</span>
+            <span class="t-en"><strong>French Culture Note:</strong> Ground floor is <em>rez-de-chaussée</em>; <em>premier étage</em> is one floor up.</span>
+            <span class="t-fr-only"><strong>Repère :</strong> <em>8 h – 12 h</em> = le matin uniquement ; <em>8 h – 19 h</em> = ouvert toute la journée (après-midi inclus).</span>
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Corrigé Q1 à Q5</span></div>
+          <table class="mini-table">
+            <thead><tr><th>#</th><th>Réponse</th><th><span class="t-vi">Giải thích</span><span class="t-en">Explanation</span><span class="t-fr-only">Justification</span></th></tr></thead>
+            <tbody>
+              <tr><td><b>Q1</b></td><td><span class="hl-blue ans-reveal">A. au 1er étage, avec les journaux</span></td><td><span class="t-vi">Dòng đầu tiên của bảng</span><span class="t-en">Stated in bullet 1</span><span class="t-fr-only">1re ligne du panneau</span></td></tr>
+              <tr><td><b>Q2</b></td><td><span class="hl-blue ans-reveal">A. une cafétéria</span></td><td><span class="t-vi">Có ở tầng 2</span><span class="t-en">Listed on 2nd floor</span><span class="t-fr-only">Mentionnée au 2e étage</span></td></tr>
+              <tr><td><b>Q3</b></td><td><span class="hl-blue ans-reveal">Chemin + croix X</span></td><td><span class="t-vi">2e phòng sau Toilettes (2 pts)</span><span class="t-en">2nd room past restrooms (2 pts)</span><span class="t-fr-only">2e salle après les toilettes</span></td></tr>
+              <tr><td><b>Q4</b></td><td><span class="hl-blue ans-reveal">8 h</span></td><td><span class="t-vi">Mở cửa buổi sáng lúc 8h</span><span class="t-en">Opens at 8:00 a.m. daily</span><span class="t-fr-only">Ouverture à 8 h</span></td></tr>
+              <tr><td><b>Q5</b></td><td><span class="hl-blue ans-reveal">le samedi</span></td><td><span class="t-vi">Chỉ thứ Bảy mở tới 19h</span><span class="t-en">Only Saturday stays open till 19:00</span><span class="t-fr-only">Ouvert jusqu'à 19 h</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 13: P2 EX 3 (5 Job Ads)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="3" data-kicker="PARTIE 2 · COMPRÉHENSION DES ÉCRITS"
+      data-title="Exercice 3 · Petites annonces d'emploi"
+      data-sub="Vous cherchez du travail en France. Vous lisez ces 5 annonces dans le journal."
+      data-badge="6 POINTS" data-bstyle="">
+      <div style="display:flex;flex-direction:column;gap:14px;height:100%">
+        <div class="ads-grid">
+          <div class="ad-card"><div class="ad-num">Annonce 1</div>« Sport plus » cherche un vendeur de chaussures <span class="hl">à partir d'octobre</span>.</div>
+          <div class="ad-card"><div class="ad-num">Annonce 2</div><span class="hl-blue">Le restaurant « Bon appétit »</span> recherche des <b>serveurs</b> pour l'été.</div>
+          <div class="ad-card"><div class="ad-num">Annonce 3</div><b>Médecin</b> recherche une secrétaire pour <span class="hl">3 semaines</span> en août.</div>
+          <div class="ad-card"><div class="ad-num">Annonce 4</div>Cherche professeur(e) de danse (valse) avant la date du mariage, <span class="hl-blue">le 30 mai</span>.</div>
+          <div class="ad-card"><div class="ad-num">Annonce 5</div>Le <span class="hl">club de football</span> de Briançon recherche un joueur. Contacter <b>Michel</b>.</div>
+        </div>
+        <div class="card accent-blue" style="flex:1">
+          <div class="card-title"><span>Corrigé &amp; Synonymes clés du DELF A1</span><span class="script-accent">Astuce</span></div>
+          <table class="mini-table">
+            <thead><tr><th>Question</th><th>Réponse</th><th><span class="t-vi">Từ đồng nghĩa / Dấu hiệu</span><span class="t-en">Synonym / Clue</span><span class="t-fr-only">Équivalence lexicale</span></th></tr></thead>
+            <tbody>
+              <tr><td><b>1.</b> Qui propose un travail de serveur ?</td><td><span class="hl-blue ans-reveal">Le restaurant « Bon appétit »</span></td><td>Annonce 2 · <em>recherche des serveurs</em></td></tr>
+              <tr><td><b>2.</b> Le docteur offre un travail pour combien de temps ?</td><td><span class="hl-blue ans-reveal">3 semaines</span></td><td><strong>le docteur = le médecin</strong> (Annonce 3)</td></tr>
+              <tr><td><b>3.</b> Quelle est la date du mariage ?</td><td><span class="hl-blue ans-reveal">le 30 mai</span></td><td>Annonce 4 · <em>date du mariage, le 30 mai</em></td></tr>
+              <tr><td><b>4.</b> Quand commence le travail à « Sport plus » ?</td><td><span class="hl-blue ans-reveal">en octobre</span></td><td>Annonce 1 · <em>à partir d'octobre</em></td></tr>
+              <tr><td><b>5.</b> Michel travaille... (2 pts)</td><td><span class="hl-blue ans-reveal">B. dans un club de sport</span></td><td><strong>club de football = club de sport</strong> (Annonce 5)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 14: P2 EX 4 (Que faire à Paris ?)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="4" data-kicker="PARTIE 2 · COMPRÉHENSION DES ÉCRITS"
+      data-title="Exercice 4 · Article « Que faire à Paris ? »"
+      data-sub="Vous faites des études à Paris et lisez cet article sur le site de l'université."
+      data-badge="7 POINTS" data-bstyle="ochre">
+      <div class="grid grid-2">
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Conditions météo dans l'article</span></div>
+          <div class="q-item" style="background:var(--ochre-soft);border-color:rgba(201,147,59,.4)">
+            <div class="q-head"><span>S'il fait beau (= il y a du soleil)</span></div>
+            <div style="font-size:14px;margin-top:4px;line-height:1.52">
+              • <strong>Après-midi :</strong> aller au <span class="hl-blue">jardin du Luxembourg</span> <span class="ans-reveal">(= un parc → <strong>Q1 : B</strong>)</span><br>
+              • <strong>Soir :</strong> tour de bateau sur la Seine
+            </div>
+          </div>
+          <div class="q-item" style="background:var(--blue-soft);border-color:rgba(59,98,122,.32)">
+            <div class="q-head"><span>S'il pleut (= il ne fait pas beau)</span></div>
+            <div style="font-size:14px;margin-top:4px;line-height:1.52">
+              • <strong>Visite :</strong> <span class="hl">le musée Carnavalet</span> <span class="ans-reveal">(→ <strong>Q2</strong>)</span><br>
+              • <strong>Soir :</strong> une pièce de théâtre à la Comédie-Française <span class="ans-reveal">(→ <strong>Q3 : A</strong>)</span>
+            </div>
+          </div>
+          <div class="exam-img-wrap" style="max-height:136px">
+            <img src="../img/ce-ex4-q3.png" alt="Question 3 - Images A B C">
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Corrigé Q1 à Q5</span></div>
+          <table class="mini-table">
+            <thead><tr><th>#</th><th>Réponse</th><th>Synonymes clés</th></tr></thead>
+            <tbody>
+              <tr><td><b>Q1</b> (2 pts)</td><td><span class="hl-blue ans-reveal">B. d'aller dans un parc</span></td><td><em>soleil ≈ beau</em> · <em>jardin ≈ parc</em></td></tr>
+              <tr><td><b>Q2</b> (1 pt)</td><td><span class="hl-blue ans-reveal">Le musée Carnavalet</span></td><td><em>S'il pleut, visiter le musée Carnavalet</em></td></tr>
+              <tr><td><b>Q3</b> (1 pt)</td><td><span class="hl-blue ans-reveal">Image A (Théâtre)</span></td><td><em>ne fait pas beau ≈ il pleut</em></td></tr>
+              <tr><td><b>Q4</b> (2 pts)</td><td><span class="hl-blue ans-reveal">B. des Champs-Élysées</span></td><td><em>à côté de ≈ près de</em></td></tr>
+              <tr><td><b>Q5</b> (1 pt)</td><td><span class="hl-blue ans-reveal">Dans le bureau 127</span></td><td><em>bureau 127 de l'université</em></td></tr>
+            </tbody>
+          </table>
+          <div class="callout clay">
+            <span class="t-vi"><strong>Bẫy câu 1:</strong> Đi thuyền trên sông Seine là vào <em>le soir</em> (buổi tối), trong khi câu 1 hỏi <em>l'après-midi</em> (buổi chiều)!</span>
+            <span class="t-en"><strong>Q1 Trap:</strong> The Seine boat tour is in the evening (<em>le soir</em>), whereas Q1 asks about <em>l'après-midi</em> (afternoon)!</span>
+            <span class="t-fr-only"><strong>Piège Q1 :</strong> Le tour de bateau est proposé <em>le soir</em>, alors que la question porte sur <em>l'après-midi</em>.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 15: P3 EX 1 (Writing - Hotel Form)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="1" data-kicker="PARTIE 3 · PRODUCTION ÉCRITE (25 POINTS)"
+      data-title="Exercice 1 · Formulaire d'inscription à l'hôtel"
+      data-sub="Vous êtes en vacances en France. Vous remplissez ce formulaire dans un hôtel."
+      data-badge="10 POINTS" data-bstyle="">
+      <div class="grid grid-60-40">
+        <div class="card accent-blue">
+          <div class="card-title"><span>Les 10 champs du formulaire (1 pt / champ)</span></div>
+          <table class="mini-table" style="font-size:13.3px">
+            <thead><tr><th>Champ officiel</th><th><span class="t-vi">Ý nghĩa</span><span class="t-en">Meaning</span><span class="t-fr-only">Consigne</span></th><th>Exemple conforme</th></tr></thead>
+            <tbody>
+              <tr><td><b>Prénom</b></td><td><span class="t-vi">Tên riêng (Nom đã in sẵn)</span><span class="t-en">First name (Surname pre-filled)</span><span class="t-fr-only">Votre prénom</span></td><td><code>Minh</code></td></tr>
+              <tr><td><b>Date de naissance</b></td><td><span class="t-vi">Ngày sinh (Ngày/Tháng/Năm)</span><span class="t-en">Birth date (DD/MM/YYYY)</span><span class="t-fr-only">Format JJ/MM/AAAA</span></td><td><code>15/08/1998</code></td></tr>
+              <tr><td><b>Nationalité</b></td><td><span class="t-vi">Quốc tịch (giống cái)</span><span class="t-en">Nationality (feminine adj.)</span><span class="t-fr-only">Accord au féminin</span></td><td><code>Vietnamienne</code></td></tr>
+              <tr><td><b>Courriel</b></td><td><span class="t-vi">Địa chỉ Email</span><span class="t-en">Email address</span><span class="t-fr-only">Adresse électronique</span></td><td><code>minh@email.com</code></td></tr>
+              <tr><td><b>Adresse</b></td><td><span class="t-vi">Số nhà + tên đường</span><span class="t-en">Street number + street name</span><span class="t-fr-only">Numéro + voie</span></td><td><code>12 rue Victor Hugo</code></td></tr>
+              <tr><td><b>Code postal / Pays</b></td><td><span class="t-vi">Mã bưu điện 5 số / Quốc gia</span><span class="t-en">5-digit postal code / Country</span><span class="t-fr-only">5 chiffres / Pays</span></td><td><code>75005</code> · <code>Vietnam</code></td></tr>
+              <tr><td><b>Téléphone</b></td><td><span class="t-vi">Số điện thoại (10 chữ số)</span><span class="t-en">Phone number (10 digits)</span><span class="t-fr-only">10 chiffres (06 / 07)</span></td><td><code>06 12 34 56 78</code></td></tr>
+              <tr><td><b>Profession / Date</b></td><td><span class="t-vi">Nghề nghiệp / Ngày điền</span><span class="t-en">Occupation / Today's date</span><span class="t-fr-only">Métier / Date du jour</span></td><td><code>Étudiant</code> · <code>02/12/2026</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card accent-ochre">
+          <div class="card-title"><span>3 erreurs fréquentes à éviter</span><span class="script-accent">Attention</span></div>
+          <div class="callout clay">
+            <span class="t-vi"><strong>1. Nhầm Nom và Prénom:</strong> <em>Nom</em> là Họ (đề thi đã che XXXXX sẵn), chỉ điền tên vào ô <em>Prénom</em>.</span>
+            <span class="t-en"><strong>1. Nom vs Prénom:</strong> <em>Nom</em> = Surname (already XXXXX on exam); write your given name in <em>Prénom</em>.</span>
+            <span class="t-fr-only"><strong>1. Nom / Prénom :</strong> Le <em>Nom</em> de famille est déjà masqué par XXXXX ; écrivez uniquement votre <em>Prénom</em>.</span>
+          </div>
+          <div class="callout">
+            <span class="t-vi"><strong>2. Thứ tự Ngày/Tháng/Năm:</strong> Pháp luôn viết <code>JJ/MM/AAAA</code> (ví dụ <code>15/08/1998</code>).</span>
+            <span class="t-en"><strong>2. French Date Order:</strong> Always use <code>DD/MM/YYYY</code> (never American MM/DD).</span>
+            <span class="t-fr-only"><strong>2. Format de date :</strong> Toujours écrire jour / mois / année (<code>JJ/MM/AAAA</code>).</span>
+          </div>
+          <div class="callout blue">
+            <span class="t-vi"><strong>3. Từ « Courriel »:</strong> Chính là <strong>e-mail</strong> (ghép từ <em>courrier électronique</em>) — đừng bỏ trống!</span>
+            <span class="t-en"><strong>3. "Courriel":</strong> Official French word for <strong>e-mail</strong> — never leave it blank!</span>
+            <span class="t-fr-only"><strong>3. Courriel :</strong> Terme officiel pour l'adresse <em>e-mail</em> (courrier électronique).</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 16: P3 EX 2 (Writing - Invitation Letter)
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="2" data-kicker="PARTIE 3 · PRODUCTION ÉCRITE"
+      data-title="Exercice 2 · Lettre amicale d'invitation (40 mots min.)"
+      data-sub="Inviter un(e) ami(e) français(e) dans votre pays pendant les vacances et proposer des activités."
+      data-badge="15 POINTS" data-bstyle="ochre">
+      <div class="grid grid-2">
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Modèle calibré DELF A1 (58 mots)</span><span class="script-accent">Amitiés</span></div>
+          <div class="transcript-p ans-reveal" style="font-size:15.8px;line-height:1.68;background:var(--paper);padding:15px 18px;border-radius:12px;border:1px solid var(--line)">
+            <em>Salut Paul,</em><br>
+            Comment ça va ? Cet été, <span class="hl-blue">je t'invite à venir</span> au Vietnam pendant les vacances ! Tu peux habiter chez moi à Hanoï. Ensemble, <span class="hl">nous pouvons visiter</span> la vieille ville, manger des plats délicieux comme le phở et aller à la plage. Le soir, <span class="hl">on peut se promener</span> autour du lac.<br>
+            Écris-moi vite !<br>
+            <em>Amitiés, Minh</em>
+          </div>
+          <div class="callout blue">
+            <span class="t-vi"><strong>Quy tắc đếm từ FEI:</strong> Tối thiểu <strong>40 từ</strong> (nên viết 50–60 từ). Cụm có dấu lược như <code>t'invite</code>, <code>l'été</code> được tính là <strong>2 từ</strong>.</span>
+            <span class="t-en"><strong>FEI Word Count Rule:</strong> Minimum <strong>40 words</strong> (aim for 50–60). Apostrophe forms like <code>t'invite</code> count as <strong>2 words</strong>.</span>
+            <span class="t-fr-only"><strong>Décompte des mots :</strong> Minimum 40 mots (visez 50 à 60 mots). <code>t'invite</code> = 2 mots.</span>
+          </div>
+        </div>
+        <div class="card accent-blue">
+          <div class="card-title"><span>Structure en 4 étapes &amp; Grille (15 pts)</span></div>
+          <div class="q-list" style="gap:8px">
+            <div class="q-item"><b>1. Appel :</b> <em>Salut [Prénom], / Cher / Chère [Prénom],</em></div>
+            <div class="q-item"><b>2. Invitation :</b> <em>Comment vas-tu ? Je t'invite à venir dans mon pays...</em></div>
+            <div class="q-item"><b>3. Activités :</b> <em>Nous pouvons + inf. / On peut + inf.</em> (2 à 3 idées)</div>
+            <div class="q-item"><b>4. Congé :</b> <em>Écris-moi vite ! À bientôt ! Amitiés, [Prénom]</em></div>
+          </div>
+          <div class="callout" style="font-size:13.5px">
+            <span class="t-vi"><strong>Thang điểm 15đ:</strong> Đúng yêu cầu đề (4đ) · Kể thông tin/hoạt động (4đ) · Từ vựng &amp; chính tả (3đ) · Ngữ pháp (3đ) · Mạch lạc &amp; bố cục thư (1đ).</span>
+            <span class="t-en"><strong>Official 15-pt Rubric:</strong> Task fulfillment (4) · Tell/describe activities (4) · Vocabulary/spelling (3) · Grammar (3) · Coherence/layout (1).</span>
+            <span class="t-fr-only"><strong>Barème officiel (15 pts) :</strong> Consigne (4) · Informer/décrire (4) · Lexique (3) · Morphosyntaxe (3) · Cohérence (1).</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         SLIDE 17: SUMMARY & EXAM DAY CHECKLIST
+         ================================================================== -->
+    <section class="slide"
+      data-art="cover" data-pos="hidden"
+      data-num="✓" data-kicker="BILAN & ENTRAÎNEMENT"
+      data-title="Synthèse avant l'examen & Accès aux fiches"
+      data-sub="Les 5 réflexes essentiels pour valider sereinement le DELF A1."
+      data-badge="BILAN" data-bstyle="ochre">
+      <div class="grid grid-3">
+        <div class="card accent-blue">
+          <div class="card-title"><span>5 Pièges à éviter</span></div>
+          <div class="q-list" style="gap:8px;font-size:13.6px">
+            <div class="q-item"><b>1.</b> <em>Vous ≠ Ils</em> (2 baguettes ≠ tarte)</div>
+            <div class="q-item"><b>2.</b> <em>Au départ de ≠ À destination de</em></div>
+            <div class="q-item"><b>3.</b> Plan : tracer <strong>le chemin + la croix X</strong></div>
+            <div class="q-item"><b>4.</b> Synonymes : <em>docteur = médecin, parc = jardin</em></div>
+            <div class="q-item"><b>5.</b> <em>Courriel = e-mail</em> · date <code>JJ/MM/AAAA</code></div>
+          </div>
+        </div>
+        <div class="card accent-ochre">
+          <div class="card-title"><span>Structures clés A1</span></div>
+          <div class="q-list" style="gap:8px;font-size:13.6px">
+            <div class="q-item">• <em>inviter qqn à + infinitif</em></div>
+            <div class="q-item">• <em>aller (présent) + infinitif</em> (futur proche)</div>
+            <div class="q-item">• <em>chez + personne</em> / <em>au + lieu</em></div>
+            <div class="q-item">• <em>Il faut + inf.</em> / <em>devoir + inf.</em></div>
+            <div class="q-item">• <em>S'il fait beau / S'il pleut...</em></div>
+          </div>
+        </div>
+        <div class="card accent-clay">
+          <div class="card-title"><span>Passer à la pratique</span><span class="script-accent">Bon courage</span></div>
+          <p style="font-size:14px;line-height:1.58;color:var(--ink-soft)">
+            <span class="t-vi">Chọn phiên bản Worksheet phù hợp để làm bài trực tiếp và kiểm tra điểm:</span>
+            <span class="t-en">Choose a Worksheet edition below to practice directly and check your score:</span>
+            <span class="t-fr-only">Choisissez votre version de la fiche interactive pour vous entraîner :</span>
+          </p>
+          <div style="display:flex;flex-direction:column;gap:9px;margin-top:4px">
+            <a class="ctrl-btn on" style="text-align:center;padding:10px;text-decoration:none;font-size:13.5px" href="../index.html">
+              <span class="t-vi">1 · Bản Học viên (Làm đề thi thử)</span><span class="t-en">1 · Student Edition (Practice Exam)</span><span class="t-fr-only">1 · Fiche Candidat (Sans corrigé)</span>
+            </a>
+            <a class="ctrl-btn" style="text-align:center;padding:10px;text-decoration:none;font-size:13.5px;color:var(--blue-dark);border-color:var(--blue)" href="../co-dap-an/index.html">
+              <span class="t-vi">2 · Bản Tự học (Chấm nhanh &amp; Đáp án)</span><span class="t-en">2 · Self-Study (Instant Check &amp; Key)</span><span class="t-fr-only">2 · Auto-apprentissage (Avec corrigé)</span>
+            </a>
+            <a class="ctrl-btn" style="text-align:center;padding:10px;text-decoration:none;font-size:13.5px;color:var(--clay-dark);border-color:var(--clay)" href="../gv/index.html">
+              <span class="t-vi">3 · Bản Giáo viên (Hướng dẫn &amp; Thu bài)</span><span class="t-en">3 · Teacher Edition (Notes &amp; Grading)</span><span class="t-fr-only">3 · Édition Enseignant</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="stage-progress"><div class="stage-progress-fill" id="progFill"></div></div>
+  </div>
+</div>
+
+<!-- BOTTOM CHAPTER NAVIGATION -->
+<div class="bottombar">
+  <div class="chapter-tabs" id="chapTabs">
+    <button class="ctrl-btn on" onclick="jumpTo(0)" data-vi="Mở đầu" data-en="Cover" data-fr="Accueil">Mở đầu</button>
+    <button class="ctrl-btn" onclick="jumpTo(1)" data-vi="Oral · Ex 1" data-en="Oral · Ex 1" data-fr="Oral · Ex 1">Oral · Ex 1</button>
+    <button class="ctrl-btn" onclick="jumpTo(4)" data-vi="Oral · Ex 2" data-en="Oral · Ex 2" data-fr="Oral · Ex 2">Oral · Ex 2</button>
+    <button class="ctrl-btn" onclick="jumpTo(6)" data-vi="Oral · Ex 3" data-en="Oral · Ex 3" data-fr="Oral · Ex 3">Oral · Ex 3</button>
+    <button class="ctrl-btn" onclick="jumpTo(8)" data-vi="Oral · Ex 4" data-en="Oral · Ex 4" data-fr="Oral · Ex 4">Oral · Ex 4</button>
+    <button class="ctrl-btn" onclick="jumpTo(9)" data-vi="Écrits · Ex 1–2" data-en="Reading · Ex 1–2" data-fr="Écrits · Ex 1–2">Écrits · Ex 1–2</button>
+    <button class="ctrl-btn" onclick="jumpTo(12)" data-vi="Écrits · Ex 3–4" data-en="Reading · Ex 3–4" data-fr="Écrits · Ex 3–4">Écrits · Ex 3–4</button>
+    <button class="ctrl-btn" onclick="jumpTo(14)" data-vi="Production · Ex 1–2" data-en="Writing · Ex 1–2" data-fr="Production · Ex 1–2">Production · Ex 1–2</button>
+    <button class="ctrl-btn" onclick="jumpTo(16)" data-vi="Tổng kết" data-en="Summary" data-fr="Bilan">Tổng kết</button>
+  </div>
+  <div class="nav-controls">
+    <button class="ctrl-btn" id="btnPrev" onclick="go(-1)">← Trước</button>
+    <span class="slide-cnt" id="cnt">1 / 17</span>
+    <button class="ctrl-btn on" id="btnNext" onclick="go(1)">Tiếp →</button>
+  </div>
 </div>
 
 <script>
-const slides = [...document.querySelectorAll('.slide')];
-let idx = 0;
-function show(i){
-  idx = (i + slides.length) % slides.length;
-  slides.forEach((s, n) => s.classList.toggle('active', n === idx));
-  document.getElementById('cnt').textContent = `Slide ${idx+1} / ${slides.length}`;
+/* ==========================================================================
+   1. RESPONSIVE 16:9 STAGE SCALING
+   ========================================================================== */
+const stage = document.getElementById('stage');
+const viewport = document.getElementById('viewport');
+function fitStage(){
+  const vw = viewport.clientWidth - 6;
+  const vh = viewport.clientHeight - 6;
+  const scale = Math.min(vw / 1280, vh / 720, 1.18);
+  stage.style.transform = `scale(${Math.max(0.32, scale)})`;
 }
-window.go = d => show(idx + d);
-window.setPreset = (p, btn) => {
-  document.body.classList.remove('preset-b','preset-c');
-  if(p !== 'a') document.body.classList.add('preset-' + p);
-  btn.parentNode.querySelectorAll('.btn').forEach(b => b.classList.remove('on'));
-  btn.classList.add('on');
+window.addEventListener('resize', fitStage);
+fitStage();
+
+/* ==========================================================================
+   2. MORPHING SLIDE ENGINE + AUDIO AUTO-STOP ON SLIDE CHANGE
+   ========================================================================== */
+const slides = [...document.querySelectorAll('.slide')];
+const morphArt = document.getElementById('morphArt');
+const artImgs = [...morphArt.querySelectorAll('img')];
+const allAudios = [...document.querySelectorAll('audio')];
+let idx = 0;
+
+function pauseAllExamAudio(){
+  allAudios.forEach(a => { if(!a.paused) a.pause(); });
+}
+
+function showSlide(i){
+  const nextIdx = (i + slides.length) % slides.length;
+  if(nextIdx !== idx) pauseAllExamAudio();
+  idx = nextIdx;
+
+  slides.forEach((s, n) => s.classList.toggle('active', n === idx));
+  const cur = slides[idx];
+
+  const isCover = cur.dataset.cover === '1';
+  const pos = cur.dataset.pos || 'hidden';
+  stage.classList.toggle('is-cover', isCover);
+  stage.classList.toggle('has-corner', pos === 'corner');
+
+  if(!isCover){
+    document.getElementById('shNum').textContent = cur.dataset.num || '';
+    document.getElementById('shKicker').textContent = cur.dataset.kicker || '';
+    document.getElementById('shTitle').textContent = cur.dataset.title || '';
+    document.getElementById('shSub').textContent = cur.dataset.sub || '';
+    const sb = document.getElementById('shBadge');
+    sb.textContent = cur.dataset.badge || '';
+    sb.className = 'sh-badge' + (cur.dataset.bstyle ? ' ' + cur.dataset.bstyle : '');
+  }
+
+  morphArt.dataset.pos = pos;
+  const targetArt = 'art-' + (cur.dataset.art || 'cover');
+  artImgs.forEach(img => img.classList.toggle('show', img.id === targetArt));
+  if(cur.dataset.cap){
+    document.getElementById('artCapTitle').textContent = cur.dataset.cap;
+    const tags = (cur.dataset.tags || '').split('|').filter(Boolean);
+    document.getElementById('artCapTags').innerHTML = tags.map(t => `<span class="art-tag">${t}</span>`).join('');
+  }
+
+  const drift = (idx % 4) * 34;
+  document.getElementById('mCircle1').style.transform = `translate(${-drift}px, ${drift * 0.5}px)`;
+  document.getElementById('mCircle2').style.transform = `translate(${drift * 0.7}px, ${-drift * 0.4}px)`;
+
+  document.getElementById('cnt').textContent = `${idx + 1} / ${slides.length}`;
+  document.getElementById('progFill').style.width = `${((idx + 1) / slides.length) * 100}%`;
+  updateChapterHighlight();
+}
+
+const chapterStarts = [0, 1, 4, 6, 8, 9, 12, 14, 16];
+function updateChapterHighlight(){
+  const btns = [...document.querySelectorAll('#chapTabs .ctrl-btn')];
+  let activeChap = 0;
+  chapterStarts.forEach((st, ci) => { if(idx >= st) activeChap = ci; });
+  btns.forEach((b, ci) => b.classList.toggle('on', ci === activeChap));
+}
+
+window.go = d => showSlide(idx + d);
+window.jumpTo = n => showSlide(n);
+
+document.addEventListener('keydown', e => {
+  if(e.target.tagName === 'SELECT' || e.target.tagName === 'INPUT') return;
+  if(e.key === 'ArrowRight' || e.key === ' ') { e.preventDefault(); go(1); }
+  if(e.key === 'ArrowLeft') { e.preventDefault(); go(-1); }
+  if(e.key === 'f' || e.key === 'F') { e.preventDefault(); toggleFs(); }
+});
+
+// Touch Swipe Navigation for iPad / Mobile
+let touchStartX = null;
+stage.addEventListener('touchstart', e => { if(e.touches.length === 1) touchStartX = e.touches[0].clientX; }, {passive:true});
+stage.addEventListener('touchend', e => {
+  if(touchStartX === null) return;
+  const dx = e.changedTouches[0].clientX - touchStartX;
+  if(Math.abs(dx) > 48) go(dx < 0 ? 1 : -1);
+  touchStartX = null;
+}, {passive:true});
+
+/* ==========================================================================
+   3. LANGUAGE SYNC (FR | FR·VI | FR·EN), PRESETS, KEY REVEAL, 0.8x AUDIO, FULLSCREEN
+   ========================================================================== */
+const LANG_KEY = 'ws-lang-delf-a1-demo';
+let curLang = 'vi';
+try{
+  const saved = JSON.parse(localStorage.getItem(LANG_KEY));
+  if(saved === 'off' || saved === 'fr') curLang = 'fr';
+  else if(saved === 'vi' || saved === 'en') curLang = saved;
+}catch(e){}
+
+const UI_TXT = {
+  fr: { keyOn:'Corrigé : Oui', keyOff:'Corrigé : Non', sepia:'Sépia', mOn:'Musique : Oui', mOff:'Musique : Non', fs:'Plein écran', prev:'← Préc.', next:'Suiv. →' },
+  vi: { keyOn:'Đáp án: Bật', keyOff:'Đáp án: Ẩn', sepia:'Dịu mắt', mOn:'Nhạc: Bật', mOff:'Nhạc: Tắt', fs:'Toàn màn hình', prev:'← Trước', next:'Tiếp →' },
+  en: { keyOn:'Key: On', keyOff:'Key: Off', sepia:'Sepia', mOn:'Music: On', mOff:'Music: Off', fs:'Fullscreen', prev:'← Prev', next:'Next →' }
 };
-document.addEventListener('keydown', e => { if(e.key==='ArrowRight') go(1); if(e.key==='ArrowLeft') go(-1); });
+let musicPlaying = false;
+
+function refreshTopbarText(){
+  const t = UI_TXT[curLang] || UI_TXT.vi;
+  const hidden = document.body.classList.contains('hide-key');
+  document.getElementById('btnKey').textContent = hidden ? t.keyOff : t.keyOn;
+  document.getElementById('btnEye').textContent = t.sepia;
+  document.getElementById('btnMusic').textContent = musicPlaying ? t.mOn : t.mOff;
+  document.getElementById('btnFs').textContent = t.fs;
+  document.getElementById('btnPrev').textContent = t.prev;
+  document.getElementById('btnNext').textContent = t.next;
+}
+
+window.setLang = mode => {
+  curLang = mode;
+  try{ localStorage.setItem(LANG_KEY, JSON.stringify(mode === 'fr' ? 'off' : mode)); }catch(e){}
+  document.body.classList.remove('lang-fr', 'lang-vi', 'lang-en');
+  document.body.classList.add('lang-' + mode);
+  document.querySelectorAll('.seg-btn[data-lang]').forEach(b => b.classList.toggle('on', b.dataset.lang === mode));
+  document.querySelectorAll('#chapTabs [data-vi]').forEach(b => { b.textContent = b.dataset[mode] || b.dataset.fr; });
+  refreshTopbarText();
+};
+
+window.setPreset = p => {
+  document.body.classList.remove('preset-b', 'preset-c');
+  if(p !== 'a') document.body.classList.add('preset-' + p);
+};
+
+window.toggleKey = () => {
+  const hidden = document.body.classList.toggle('hide-key');
+  document.getElementById('btnKey').classList.toggle('on', !hidden);
+  refreshTopbarText();
+};
+
+let globalSlow = false;
+function syncRates(){
+  const r = globalSlow ? 0.8 : 1.0;
+  allAudios.forEach(a => { a.playbackRate = r; });
+  document.querySelectorAll('.spd-chip').forEach(c => {
+    c.textContent = globalSlow ? '0.8×' : '1.0×';
+    c.classList.toggle('slow', globalSlow);
+  });
+  const gb = document.getElementById('btnSlow');
+  gb.textContent = globalSlow ? 'Audio 0.8×' : 'Audio 1.0×';
+  gb.classList.toggle('on', globalSlow);
+}
+window.toggleGlobalSlow = () => { globalSlow = !globalSlow; syncRates(); };
+window.toggleAudioRate = () => { globalSlow = !globalSlow; syncRates(); };
+
+window.toggleEyeCare = () => {
+  const on = document.body.classList.toggle('eye-care');
+  document.getElementById('btnEye').classList.toggle('on', on);
+};
+
+window.toggleFs = () => {
+  if(!document.fullscreenElement) document.documentElement.requestFullscreen?.();
+  else document.exitFullscreen?.();
+};
+document.addEventListener('fullscreenchange', () => {
+  document.getElementById('btnFs').classList.toggle('on', !!document.fullscreenElement);
+  setTimeout(fitStage, 60);
+});
+
+window.checkCloze = sel => {
+  sel.classList.remove('correct', 'wrong');
+  if(!sel.value) return;
+  sel.classList.add(sel.value === sel.dataset.ans ? 'correct' : 'wrong');
+};
+
+/* ==========================================================================
+   4. LO-FI STUDY MUSIC SYNTHESIZER (Auto-ducks during FEI exam audio)
+   ========================================================================== */
+let audioCtx = null, masterGain = null, musicTimer = null, noiseNode = null, droneOscs = [];
+let userVol = 0.38, isDucked = false;
+
+function initAudio(){
+  if(!audioCtx){
+    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+    masterGain = audioCtx.createGain();
+    masterGain.gain.value = userVol * 0.22;
+    masterGain.connect(audioCtx.destination);
+  }
+  if(audioCtx.state === 'suspended') audioCtx.resume();
+}
+
+function stopEngines(){
+  if(musicTimer){ clearInterval(musicTimer); musicTimer = null; }
+  if(noiseNode){ try{ noiseNode.stop(); noiseNode.disconnect(); }catch(e){} noiseNode = null; }
+  droneOscs.forEach(o => { try{ o.stop(); o.disconnect(); }catch(e){} });
+  droneOscs = [];
+}
+
+function playWarmNote(freq, dur, vol = 0.13, type = 'sine'){
+  if(!musicPlaying || !audioCtx || !masterGain) return;
+  const now = audioCtx.currentTime;
+  const osc = audioCtx.createOscillator(), g = audioCtx.createGain(), lpf = audioCtx.createBiquadFilter();
+  osc.type = type; osc.frequency.setValueAtTime(freq, now);
+  lpf.type = 'lowpass'; lpf.frequency.setValueAtTime(900, now);
+  g.gain.setValueAtTime(0.0001, now);
+  g.gain.exponentialRampToValueAtTime(vol, now + 0.08);
+  g.gain.exponentialRampToValueAtTime(0.0001, now + dur);
+  osc.connect(lpf); lpf.connect(g); g.connect(masterGain);
+  osc.start(now); osc.stop(now + dur + 0.05);
+}
+
+function startTrack(track){
+  stopEngines(); initAudio();
+  if(track === 'rhodes'){
+    const chords = [[174.61,220,261.63,329.63],[164.81,196,246.94,293.66],[146.83,174.61,220,261.63],[130.81,164.81,196,246.94]];
+    const mel = [392, 440, 329.63, 349.23, 293.66];
+    let step = 0;
+    const playStep = () => {
+      chords[step % 4].forEach((f, i) => setTimeout(() => playWarmNote(f, 3.1, 0.11, 'triangle'), i * 55));
+      setTimeout(() => playWarmNote(mel[step % mel.length], 2.0, 0.065, 'sine'), 900);
+      step++;
+    };
+    playStep(); musicTimer = setInterval(playStep, 3200);
+  } else if(track === 'rain'){
+    const bufSize = audioCtx.sampleRate * 2, buf = audioCtx.createBuffer(1, bufSize, audioCtx.sampleRate), data = buf.getChannelData(0);
+    let b0=0,b1=0,b2=0;
+    for(let i=0;i<bufSize;i++){ const w=Math.random()*2-1; b0=0.997*b0+w*0.029; b1=0.985*b1+w*0.032; b2=0.950*b2+w*0.048; data[i]=(b0+b1+b2)*0.18; }
+    const src = audioCtx.createBufferSource(); src.buffer = buf; src.loop = true;
+    const lpf = audioCtx.createBiquadFilter(); lpf.type = 'lowpass'; lpf.frequency.value = 640;
+    const rg = audioCtx.createGain(); rg.gain.value = 0.34;
+    src.connect(lpf); lpf.connect(rg); rg.connect(masterGain); src.start(); noiseNode = src;
+    const penta = [261.63, 293.66, 329.63, 392, 440, 523.25];
+    musicTimer = setInterval(() => playWarmNote(penta[Math.floor(Math.random()*penta.length)], 2.8, 0.085, 'sine'), 2400);
+  } else {
+    [130.81, 196, 246.94].forEach((f, i) => {
+      const osc = audioCtx.createOscillator(), lpf = audioCtx.createBiquadFilter(), g = audioCtx.createGain();
+      osc.type = 'sine'; osc.frequency.value = f; lpf.type = 'lowpass'; lpf.frequency.value = 420;
+      g.gain.value = i === 0 ? 0.14 : 0.08;
+      osc.connect(lpf); lpf.connect(g); g.connect(masterGain); osc.start(); droneOscs.push(osc);
+    });
+  }
+}
+
+function updateGain(){
+  if(!masterGain || !audioCtx) return;
+  masterGain.gain.setTargetAtTime(Math.max(0.0001, (isDucked ? 0.025 : 0.22) * userVol), audioCtx.currentTime, 0.25);
+}
+
+window.toggleMusic = () => {
+  musicPlaying = !musicPlaying;
+  const btn = document.getElementById('btnMusic');
+  if(musicPlaying){ startTrack(document.getElementById('musicTrack').value); updateGain(); btn.classList.add('active-blue'); }
+  else { stopEngines(); btn.classList.remove('active-blue'); }
+  refreshTopbarText();
+};
+window.changeTrack = () => { if(musicPlaying) startTrack(document.getElementById('musicTrack').value); };
+window.setMusicVol = v => { userVol = v / 100; updateGain(); };
+
+allAudios.forEach(a => {
+  a.addEventListener('play', () => {
+    allAudios.forEach(other => { if(other !== a && !other.paused) other.pause(); });
+    a.playbackRate = globalSlow ? 0.8 : 1.0;
+    isDucked = true; updateGain();
+  });
+  a.addEventListener('pause', () => { isDucked = allAudios.some(x => !x.paused); updateGain(); });
+  a.addEventListener('ended', () => { isDucked = allAudios.some(x => !x.paused); updateGain(); });
+});
+
+setLang(curLang);
+showSlide(0);
 </script>
 </body>
 </html>
